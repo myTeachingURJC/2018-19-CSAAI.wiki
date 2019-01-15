@@ -4,8 +4,10 @@
 
 * **Grado**: [Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 * **Curso**: 3
-* **Semester**: 2Q
-* **Credits**: 
+* **Cuatrimestre**: 2Q
+* **Teoría**: Martes, de 9 a 11h
+* **Laboratorio**: Miércoles, de 9 a 11h
+* **Créditos**: 
 * **Descripción**: 
 
 # Contenidos

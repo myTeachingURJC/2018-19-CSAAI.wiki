@@ -7,8 +7,8 @@
 * **Cuatrimestre**: 2Q
 * **Teoría**: Martes, de 9 a 11h
 * **Laboratorio**: Miércoles, de 9 a 11h
-* **Créditos**: 
-* **Descripción**: 
+* **Créditos**: 6
+* **Descripción**: Profundizar en el campo de los servicios multipledias a través de Internet, centrándonos en las tecnologías de Cliente: Javascript, HTML y CSS
 
 # Contenidos
 

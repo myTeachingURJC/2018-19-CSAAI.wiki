@@ -23,7 +23,8 @@ Algunos hitos importante que han llevado a la web actual
 
 * **1983**: Protocolo IP (32 bits), TCP  (Red abierta. [RFC](https://es.wikipedia.org/wiki/Request_for_Comments))
 * **1985**: Creación de la [FSF](https://en.wikipedia.org/wiki/Free_Software_Foundation) por **Richard Stallman**
-* **1991**: Nacimiento de Linux (Linus Torvalds)
+* **1991**: Nacimiento de [Linux](https://en.wikipedia.org/wiki/Linux) (Linus Torvalds). Actualmente todos los supercomputares en el top 500 usan el Sistema Operativo GNU/Linux. Móviles Android. Prácticamente todos los servidores y ruters de intenrnet llevan Linux
+* **1992**: Tim Berners-Lee: HTTP, HTML, URL
 
 ## Web
 
@@ -32,6 +33,7 @@ Algunos hitos importante que han llevado a la web actual
 ## Tecnologías en el lado del servidor
 
 ## Introducción a HTML
+
 
 ## El rincón friki
 

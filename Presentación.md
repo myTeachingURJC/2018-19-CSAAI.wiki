@@ -1,6 +1,8 @@
 # Sesión 0: Presentación
 
-Clase de presentación de la asignatura. Tiempo estimado: 20 minutos
+* **Profesor**: Juan González-Gómez (Obijuan). Despacho D013, Departamental III. Campus de Fuenlabrada. URJC
+
+Clase de **presentación** de la asignatura. Tiempo estimado: 20 minutos
 
 ## De qué va esta asignatura
 
@@ -15,6 +17,26 @@ Los **usuarios** usamos **servicios** proporcionados por terceros a través de *
 * jueves de 9 a 11h: Práctica. Aula xxxx
 
 ## Contenido
+
+# Contenidos
+
+### Bloque I: Introducción
+
+* **Tema 1**. Introducción
+* **Tema 2**. Protocolos: HTTP
+
+### Bloque II: Web cliente
+
+* **Tema 3**. HTML5
+* **Tema 4**. CSS
+* **Tema 5**. Javascript
+* **Tema 6**. Elementos de audio y vídeo
+
+### Bloque III: Multimedia
+
+* **Tema 7**. Codificación multimedia
+* **Tema 8**. Comunicación multimedia
+* **Tema 9**. Streaming
 
 ## Evaluación
 

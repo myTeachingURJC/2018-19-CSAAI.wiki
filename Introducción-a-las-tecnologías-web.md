@@ -6,6 +6,8 @@
 * [Historia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#historia)
 * [La WEB](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#la-web)
 
+(TODO)
+
 ## Escenario
 
 Partimos del siguiente **escenario**. Tenemos un teléfono móvil (u otro dispositivo) y accedemos a la web de la [wikipedia](https://es.wikipedia.org/wiki/Wikipedia:Portada). En pocos segundos vemos en nuestra pantalla su página principal. ¿Qué es todo lo que ha pasado para que eso sea posible?

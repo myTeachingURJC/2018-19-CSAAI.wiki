@@ -59,7 +59,7 @@ Algunos **hitos importante** que han llevado a la web actual
 
 ## Descarga
 
-* [Dispositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/slides/T1-intro.pdf). Profesor Jose María Cañas
+* [Diapositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/slides/T1-intro.pdf). Profesor Jose María Cañas
 
 # Autor
 

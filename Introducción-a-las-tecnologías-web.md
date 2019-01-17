@@ -29,10 +29,12 @@ Algunos **hitos importante** que han llevado a la web actual
 * **1994**: Creación del consorcio [W3C](https://es.wikipedia.org/wiki/World_Wide_Web_Consortium). Director: Tim Berners-Lee. Recomendaciones y estándares de la WEB
 * **1995**: Comienza la [guerra de los navegadores](https://es.wikipedia.org/wiki/Guerra_de_navegadores)
 * **2000**: [Burbuja .com](https://es.wikipedia.org/wiki/Burbuja_puntocom). Entra en escena [Google](https://es.wikipedia.org/wiki/Google)
+* **2004**: Firefox, Facebook, Arduino
+* **2005**: Youtube
+* **2008**: Github
+* **2015**: FPGAs Libres (Opinión pesornal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
 
-(TODO)
-
-## Web
+## La Web
 
 (TODO)
 

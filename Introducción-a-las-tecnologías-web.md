@@ -28,17 +28,25 @@ Algunos **hitos importante** que han llevado a la web actual
 * **1991**: [Tim Berners-Lee](https://es.wikipedia.org/wiki/Tim_Berners-Lee): Primer nodo web en el **CERN**
 * **1994**: Creación del consorcio [W3C](https://es.wikipedia.org/wiki/World_Wide_Web_Consortium). Director: Tim Berners-Lee. Recomendaciones y estándares de la WEB
 
+(TODO)
 
 ## Web
 
+(TODO)
+
 ## Tecnologías en el lado del cliente
+
+(TODO)
 
 ## Tecnologías en el lado del servidor
 
+(TODO)
+
 ## Introducción a HTML
 
+(TODO)
 
 ## El rincón friki
 
-
+(TODO)
 

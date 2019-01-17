@@ -1,18 +1,22 @@
 # Sesión 1: Introducción a las tecnologías web
 
-(TODO)
-
 ## Contenido
 
 * [Escenario](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#escenario)
 
 ## Escenario
 
-TODO
+Partimos del siguiente **escenario**. Tenemos un teléfono móvil (u otro dispositivo) y accedemos a la web de la [wikipedia](https://es.wikipedia.org/wiki/Wikipedia:Portada). En pocos segundos vemos en nuestra pantalla su página principal. ¿Qué es todo lo que ha pasado para que eso sea posible?
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-01.png)
 
+En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capas** o **niveles**. En cada uno de ellos se resuelve un problema concreto
+
 ## Historia
+
+Algunos hitos importante que han llevado a la web actual
+
+* **1970**: Arpanet. Departamento de defensa. Creación de una red segura capaz de sobrevivir a ataques nucleares
 
 ## Web
 

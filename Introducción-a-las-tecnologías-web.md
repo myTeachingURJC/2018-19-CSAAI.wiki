@@ -16,7 +16,12 @@ En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capa
 
 Algunos hitos importante que han llevado a la web actual
 
-* **1970**: Arpanet. Departamento de defensa. Creación de una red segura capaz de sobrevivir a ataques nucleares
+* **1970**: Arpanet. Departamento de defensa. Creación de una red segura capaz de sobrevivir a ataques nucleares. Ideas claves
+  * Red descentralizada
+  * Multiples caminos entre puntos
+  * División de mensajes en fragmentos
+
+* **1983**: Protocolo IP (32 bits), TCP  (Red abierta RFC)
 
 ## Web
 

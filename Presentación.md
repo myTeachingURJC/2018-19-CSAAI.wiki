@@ -8,8 +8,7 @@ Clase de **presentación** de la asignatura. Tiempo estimado: 20 minutos
 
 Los **usuarios** usamos **servicios** proporcionados por terceros a través de **internet**. Podemos ver películas (Netflix...), jugar a videojuegos (Fortnite), subir nuestros vídeos (Youtube), acceder a información (Wikipedia)...En esta asignatura veremos los **fundamentos** de la tecnología con la que construir tales servicios. Nos centraremos sobre todo en las **tecnologías Web** del lado del **cliente**
 
-(Dibujo)
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/Presentaci%C3%B3n/Intro-01.png)
 
 ## Organización
 

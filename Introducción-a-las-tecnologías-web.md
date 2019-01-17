@@ -4,6 +4,7 @@
 
 * [Escenario](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#escenario)
 * [Historia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#historia)
+* [La WEB](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#la-web)
 
 ## Escenario
 
@@ -32,7 +33,7 @@ Algunos **hitos importante** que han llevado a la web actual
 * **2004**: Firefox, Facebook, Arduino
 * **2005**: Youtube
 * **2008**: Github
-* **2015**: FPGAs Libres (Opinión pesornal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
+* **2015**: FPGAs Libres (Opinión personal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
 
 ## La Web
 

@@ -21,7 +21,8 @@ Algunos hitos importante que han llevado a la web actual
   * Multiples caminos entre puntos
   * División de mensajes en fragmentos
 
-* **1983**: Protocolo IP (32 bits), TCP  (Red abierta RFC)
+* **1983**: Protocolo IP (32 bits), TCP  (Red abierta. [RFC](https://es.wikipedia.org/wiki/Request_for_Comments))
+* **1985**: Creación de la [FSF](https://es.wikipedia.org/wiki/Free_Software_Foundation) por Richard Stallman
 
 ## Web
 

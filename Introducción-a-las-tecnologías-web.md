@@ -8,8 +8,9 @@
 
 ## Escenario
 
-(Dibujo)
+TODO
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-01.png)
 
 ## Historia
 

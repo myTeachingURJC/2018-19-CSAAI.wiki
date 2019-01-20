@@ -189,9 +189,9 @@ En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 * Modificar el documento
 * Mostrar el auto-completado
 
-### Tutoriales del W3C
+### Tutoriales del W3C-School
 
-(TODO)
+Para sobre **HTML** de manera práctica, y familiarizarse con las diferentes etiquetas, utilizaremos [este tutorial de HTML del W3shool](https://www.w3schools.com/html/default.asp). Está en inglés, pero es muy didáctico y sencillo, con muchísimos ejercicios para practicar
 
 # El rincón friki
 

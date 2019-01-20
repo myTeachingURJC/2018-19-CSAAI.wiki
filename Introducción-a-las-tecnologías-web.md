@@ -198,6 +198,9 @@ Para sobre **HTML** de manera práctica, y familiarizarse con las diferentes eti
 Al final de las clases de teoría, os enseñaré cosas que considero interesantes, aunque no estén relacionadas directametne con la asignatura. Es contenido que **NO** entra en el examen, simplemente os lo enseño como **curiosidad**, para despertar vuestro interés
 
 * [Freecad 0.18](https://www.freecadweb.org/). Programa de diseño 3D, libre y multiplataforma. La versión **estable** es la 0.17, pero en breve se liberará la 0.18, que está en la fase final. Esta **vesión de desarrollo** se puede [descargar desde aquí](https://github.com/FreeCAD/FreeCAD/releases/)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki-01.png)
+
 * Elemento hola mundo: Ficha de casino. Diseñaremos en directo una ficha de casino, para veáis lo simple que es. Estos diseños 3D luego se imprimen en una impresora 3D
 * Diseño con primitiva básica: cilindro. Descarga de fichero: [ficha-casino.FCStd](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki/ficha-casino.FCStd)
 * Diseño de un anillo básico: Usaremos dos cilindros y una resta. Descarga de fichero: [anillo.fcstd](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki/anillo.fcstd)

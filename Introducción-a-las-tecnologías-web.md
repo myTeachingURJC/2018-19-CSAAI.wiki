@@ -53,7 +53,9 @@ En los servidores hay un fichero especial, **index.html**, que contiene la pági
 
 ### Formato URL
 
-(TODO)
+El **formato** general de las URLs es
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-03.png)
 
 ### Funcionamiento
 

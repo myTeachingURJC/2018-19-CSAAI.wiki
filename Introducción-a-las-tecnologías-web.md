@@ -95,6 +95,17 @@ Es importante ver que los documentos C y D **NO se han descargado** en el client
 
 ### Ventajas/Inconvenientes
 
+¿Por qué usar tecnologías web?
+
+* **Ventajas**:
+  * Multidispositivo: Nos permiten acceder a ellas desde cualquier dispositivo: móvil, tablet, ordenador...
+  * No hay que instalar nada: Usamos el navegador
+  * Actualización de contenido/funcionalidad inmediata
+  * Muy fácil de usar
+* **Inconvenientes**:
+  * Dependencia de Internet
+
+
 ### Páginas dinámicas
 
 ## Tecnologías en el lado del cliente

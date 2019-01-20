@@ -197,11 +197,11 @@ Para sobre **HTML** de manera práctica, y familiarizarse con las diferentes eti
 
 Al final de las clases de teoría, os enseñaré cosas que considero interesantes, aunque no estén relacionadas directametne con la asignatura. Es contenido que **NO** entra en el examen, simplemente os lo enseño como **curiosidad**, para despertar vuestro interés
 
-* Freecad 0.17
-* Elemento hola mundo: Ficha de casino
+* [Freecad 0.18](https://www.freecadweb.org/). Programa de diseño 3D, libre y multiplataforma. La versión estable es la 0.17, pero en breve se liberará la 0.18, que está en la fase final
+* Elemento hola mundo: Ficha de casino. Diseñaremos en directo una ficha de casino, para veáis lo simple que es. Estos diseños 3D luego se imprimen en una impresora 3D
 * Tomar medidas
 * Hacerla
-* ¡Hacer un anillo!
+* ¡Hacer un anillo!. Otro ejemplo: Cómo hacer un anillo básico
 
 # Descargas
 

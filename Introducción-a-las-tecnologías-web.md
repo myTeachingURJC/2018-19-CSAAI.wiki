@@ -64,8 +64,6 @@ Ejemplo de funcionamiento (Simulación en la pizarra). Acceso a una web que tien
 
 ¿Qué es lo que ocurre desde que se introduce la URL en el navegador?
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-04.png)
-
 Las **Fases** son:
 
 * **Fase 1**: El **usuario** introduce la URL en el navegador. Esta URL puede estar abreviada: www.urjc.es
@@ -73,6 +71,7 @@ Las **Fases** son:
 * **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **GET** del protocolo **HTTP**
 * **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-04.png)
 
 
 ### Ventajas/Inconvenientes

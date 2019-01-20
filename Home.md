@@ -6,7 +6,7 @@
 * **Curso**: 3
 * **Cuatrimestre**: 2Q
 * **Teoría**: Martes, de 9 a 11h (Aula L2100 Laboratorios II)
-* **Laboratorio**: Miércoles, de 9 a 11h
+* **Laboratorio**: Jueves, de 9 a 11h (L3.208 Laboratorios III)
 * **Créditos**: 6
 * **Descripción**: Estudiar el campo de los servicios multipledia a través de Internet, centrándonos en las **tecnologías de Cliente**: Javascript, HTML y CSS
 

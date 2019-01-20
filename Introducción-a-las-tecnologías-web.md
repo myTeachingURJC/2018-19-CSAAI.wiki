@@ -78,6 +78,8 @@ Las **Fases** son:
 * **Fase 7**: El servidor devuelve la imagen A y se almacena en el cliente
 * **Fase 8**: El navegador muestra la imagen
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-05.png)
+
 ### Ventajas/Inconvenientes
 
 ### Páginas dinámicas

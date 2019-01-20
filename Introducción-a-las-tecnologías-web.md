@@ -91,7 +91,7 @@ Es importante ver que los documentos C y D **NO se han descargado** en el client
 
 #### Ejercicio 1
 
-¿Qué ocurre si el usuario pincha en el enlace hacia el documento C?
+¿Qué ocurre si el usuario pincha en el enlace hacia el **documento C**?
 
 ### Ventajas/Inconvenientes
 

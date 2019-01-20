@@ -73,6 +73,10 @@ Las **Fases** son:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-04.png)
 
+* **Fase 5**: El navegador abre el fichero index.html y lo analiza. Muestra al usuario su contenido
+* **Fase 6**: El navegador detecta que hay una imagen (A). Pide al servidor el fichero con esa imagen
+* **Fase 7**: El servidor devuelve la imagen A y se almacena en el cliente
+* **Fase 8**: El navegador muestra la imagen
 
 ### Ventajas/Inconvenientes
 

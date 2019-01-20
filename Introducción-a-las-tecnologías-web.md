@@ -167,11 +167,27 @@ El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos e
 
 ### Estructura del documento hola mundo
 
-(Dibujo árbol)
+El código html, al ser estructurado, lo procesa el navegador (o cualquier otro programa) y crea un **árbol** en memoria, para representarlo
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-07.png)
+
+Al ser ahora una **estructura de datos**, nuestros programas lo pueden **recorrer** para extrar la información, o para añadir elementos nuevos
+
+Otra forma de representarlo es la siguiente, en la que se muestras los diferentes **ámbitos**. Así, la cadena "Capítulo 1" está en el **ámbito H1**, que está dentro del **ámbito BODY** que a su vez está dentro del **ámbito HTML**
+
+### Demostración
+
+En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
+
+* Abrir el hola mundo en el editor Atom
+* Mostrar el documento en la previsualización del Atom
+* Mostrar el documento en el Navegador
+* Modificar el documento
+* Mostrar el auto-completado
+
+### Tutoriales del W3C
 
 (TODO)
-
-(Representación de los ámbitos)
 
 # El rincón friki
 

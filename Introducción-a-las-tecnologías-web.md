@@ -39,6 +39,10 @@ Algunos **hitos importante** que han llevado a la web actual
 
 ## La Web
 
+La web es una **colección de documentos** enlazados a través de [hiperenlaces](https://es.wikipedia.org/wiki/Hiperenlace)
+
+(Dibujo)
+
 (TODO)
 
 ## Tecnologías en el lado del cliente

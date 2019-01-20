@@ -14,6 +14,8 @@
 * [Páginas dinámicas](#p%C3%A1ginas-din%C3%A1micas)
 * [Tecnologías en el lado del cliente](#tecnolog%C3%ADas-en-el-lado-del-cliente)
 * [Tecnologías en el lado del servidor](#tecnolog%C3%ADas-en-el-lado-del-servidor)
+* [Introducción a HTML](#introducci%C3%B3n-a-html)
+*
 
 ## Escenario
 
@@ -135,11 +137,11 @@ Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 
 (TODO)
 
-## El rincón friki
+# El rincón friki
 
 (TODO)
 
-## Descarga
+# Descarga
 
 * [Diapositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/slides/T1-intro.pdf). Profesor Jose María Cañas
 

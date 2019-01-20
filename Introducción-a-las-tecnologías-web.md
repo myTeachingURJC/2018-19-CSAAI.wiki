@@ -105,16 +105,30 @@ Es importante ver que los documentos C y D **NO se han descargado** en el client
 * **Inconvenientes**:
   * Dependencia de Internet
 
-
 ### Páginas dinámicas
+
+* Inicialmente, las páginas eran documentos inmutables
+* Actualmente se pueden generar al vuelo, a partir de plantillas, antes de entregarlas al cliente
 
 ## Tecnologías en el lado del cliente
 
-(TODO)
+Las veremos en esta asignatura
+
+* **HTML**: Contenido. Define la Estructura
+* **CSS**: Estilo del contenido (tipo de letra, colores...)
+* **Javascript**: Acciones
 
 ## Tecnologías en el lado del servidor
 
-(TODO)
+Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
+
+* Node .js
+* webRTC
+* Python, Django
+* Ruby
+* Servlets
+* PHP
+* CGI
 
 # Introducción a HTML
 

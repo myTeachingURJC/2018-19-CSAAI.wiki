@@ -147,7 +147,23 @@ El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos e
 
 ### Documento HTML hola mundo
 
-(TODO)
+```html
+<!DOCTYPE html>
+<!-- Esto es un comentario -->
+
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo HTML</title>
+  </head>
+
+  <body>
+    <h1>Capítulo 1</h1>
+    <p>En un lugar de la URJC...</p>
+  </body>
+</html>
+
+```
 
 ### Estructura del documento hola mundo
 

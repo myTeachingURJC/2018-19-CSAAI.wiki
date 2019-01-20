@@ -8,6 +8,7 @@
 * [Historia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#historia)
 * [La WEB](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#la-web)
   * [Formato URL](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#formato-url)
+  * [Funcionamiento](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#funcionamiento)
 
 
 (TODO)
@@ -58,6 +59,8 @@ El **formato** general de las URLs es
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-03.png)
 
 ### Funcionamiento
+
+
 
 ### Ventajas/Inconvenientes
 

@@ -203,6 +203,9 @@ Al final de las clases de teoría, os enseñaré cosas que considero interesante
 
 * Elemento hola mundo: Ficha de casino. Diseñaremos en directo una ficha de casino, para veáis lo simple que es. Estos diseños 3D luego se imprimen en una impresora 3D
 * Diseño con primitiva básica: cilindro. Descarga de fichero: [ficha-casino.FCStd](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki/ficha-casino.FCStd)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki-02.png)
+
 * Diseño de un anillo básico: Usaremos dos cilindros y una resta. Descarga de fichero: [anillo.fcstd](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/friki/anillo.fcstd)
 
 # Descargas

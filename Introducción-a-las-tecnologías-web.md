@@ -16,7 +16,7 @@
 * [Tecnologías en el lado del servidor](#tecnolog%C3%ADas-en-el-lado-del-servidor)
 * [Introducción a HTML](#introducci%C3%B3n-a-html)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
-* [Descargas]()
+* [Descargas](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#descargas)
 
 ## Escenario
 
@@ -142,7 +142,7 @@ Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 
 (TODO)
 
-# Descarga
+# Descargas
 
 * [Diapositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/slides/T1-intro.pdf). Profesor Jose María Cañas
 

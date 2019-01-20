@@ -142,7 +142,7 @@ El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos e
 
 ¿Por qué queremos que los documentos estén estructurados?
 * **Dar estilo a las partes** (Ej. que los apartados principales tengan tipo de letra xxxx)
-* **Procesamiento mediante algoritmo*s*: los documentos estructurados se convierten en estructuras de datos (árboles) que podemos recorrer usando lenguajes de programación
+* **Procesamiento mediante algoritmos**: los documentos estructurados se convierten en estructuras de datos (árboles) que podemos recorrer usando lenguajes de programación
 
 ### Documento HTML hola mundo
 

@@ -197,7 +197,11 @@ Para sobre **HTML** de manera práctica, y familiarizarse con las diferentes eti
 
 Al final de las clases de teoría, os enseñaré cosas que considero interesantes, aunque no estén relacionadas directametne con la asignatura. Es contenido que **NO** entra en el examen, simplemente os lo enseño como **curiosidad**, para despertar vuestro interés
 
-(TODO)
+* Freecad 0.17
+* Elemento hola mundo: Ficha de casino
+* Tomar medidas
+* Hacerla
+* ¡Hacer un anillo!
 
 # Descargas
 

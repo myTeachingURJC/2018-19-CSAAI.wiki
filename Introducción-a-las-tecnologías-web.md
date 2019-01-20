@@ -136,7 +136,25 @@ Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 
 # Introducción a HTML
 
+Veremos una **mini-introducción** a **HTML** para empezar a practicar en el laboratorio. Más adelante volveremos a ello en las sesiones de teroría
+
+El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos estructurados**
+
+¿Por qué queremos que los documentos estén estructurados?
+* **Dar estilo a las partes** (Ej. que los apartados principales tengan tipo de letra xxxx)
+* **Procesamiento mediante algoritmo*s*: los documentos estructurados se convierten en estructuras de datos (árboles) que podemos recorrer usando lenguajes de programación
+
+### Documento HTML hola mundo
+
 (TODO)
+
+### Estructura del documento hola mundo
+
+(Dibujo árbol)
+
+(TODO)
+
+(Representación de los ámbitos)
 
 # El rincón friki
 

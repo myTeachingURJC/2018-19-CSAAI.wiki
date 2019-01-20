@@ -62,9 +62,18 @@ El **formato** general de las URLs es
 
 Ejemplo de funcionamiento (Simulación en la pizarra). Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D)
 
-(Dibujo)
-
 ¿Qué es lo que ocurre desde que se introduce la URL en el navegador?
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-04.png)
+
+Las **Fases** son:
+
+* **Fase 1**: El **usuario** introduce la URL en el navegador. Esta URL puede estar abreviada: www.urjc.es
+* **Fase 2**: El **navegador** convierta la URL en el formato correcto: http://www.urjc.es:80/
+* **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **GET** del protocolo **HTTP**
+* **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente
+
+
 
 ### Ventajas/Inconvenientes
 

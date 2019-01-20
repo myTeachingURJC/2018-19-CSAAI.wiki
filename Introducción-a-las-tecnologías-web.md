@@ -1,10 +1,14 @@
 # Sesión 1: Introducción a las tecnologías web
 
+* **Tiempo**: 50min + 50min
+
 ## Contenido
 
 * [Escenario](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#escenario)
 * [Historia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#historia)
 * [La WEB](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#la-web)
+  * [Formato URL](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#formato-url)
+
 
 (TODO)
 

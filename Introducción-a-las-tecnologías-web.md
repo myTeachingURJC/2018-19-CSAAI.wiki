@@ -41,9 +41,21 @@ Algunos **hitos importante** que han llevado a la web actual
 
 La web es una **colección de documentos** enlazados a través de [hiperenlaces](https://es.wikipedia.org/wiki/Hiperenlace)
 
-(Dibujo)
+Cada **recurso** queda unívocamente **definido** por su [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme) (Localizador de recurso)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-02.png)
+
+En los servidores hay un fichero especial, **index.html**, que contiene la página principal. Está escrito en **lenguaje HTML**
+
+### Formato URL
 
 (TODO)
+
+### Funcionamiento
+
+### Ventajas/Inconvenientes
+
+### Páginas dinámicas
 
 ## Tecnologías en el lado del cliente
 

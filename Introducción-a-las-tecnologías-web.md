@@ -84,7 +84,7 @@ Se repite el proceso con la **imagen B**. Al analizar el index.html, el navigado
 
 Así quedaría después de haberse **completado** el acceso a la página
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-06.png)
 
 Es importante ver que los documentos C y D **NO se han descargado** en el cliente. Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
 

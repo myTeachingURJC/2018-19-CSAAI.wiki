@@ -80,6 +80,18 @@ Las **Fases** son:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-05.png)
 
+Se repite el proceso con la **imagen B**. Al analizar el index.html, el navigador ha detectado que se está usando otra imagen (B). Se **solicita** al servidor, se **almacena** en la máquina cliente y se muestra en **pantalla**. Por último, en el index.html hay un **enlace** a otro documento html (C), que tiene una imagen (D). Ese documento es un enlace, por lo que **NO** se solicita el documento al servidor (ni la imagen de la que depende)
+
+Así quedaría después de haberse **completado** el acceso a la página
+
+(Dibujo)
+
+Es importante ver que los documentos C y D **NO se han descargado** en el cliente. Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
+
+#### Ejercicio 1
+
+¿Qué ocurre si el usuario pincha en el enlace hacia el documento C?
+
 ### Ventajas/Inconvenientes
 
 ### Páginas dinámicas

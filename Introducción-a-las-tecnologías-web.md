@@ -175,6 +175,8 @@ Al ser ahora una **estructura de datos**, nuestros programas lo pueden **recorre
 
 Otra forma de representarlo es la siguiente, en la que se muestras los diferentes **ámbitos**. Así, la cadena "Capítulo 1" está en el **ámbito H1**, que está dentro del **ámbito BODY** que a su vez está dentro del **ámbito HTML**
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-08.png)
+
 ### Demostración
 
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador

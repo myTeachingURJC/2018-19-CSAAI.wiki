@@ -60,7 +60,11 @@ El **formato** general de las URLs es
 
 ### Funcionamiento
 
+Ejemplo de funcionamiento (Simulación en la pizarra). Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D)
 
+(Dibujo)
+
+¿Qué es lo que ocurre desde que se introduce la URL en el navegador?
 
 ### Ventajas/Inconvenientes
 

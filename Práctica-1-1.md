@@ -20,7 +20,7 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
  
 * **Haz un fork** del repositorio [2018-19-CSAAI-mi-CV](https://github.com/myTeachingURJC/2018-19-CSAAI-mi-CV). Tu CV lo colocaremos en otro repositorio diferente para configurarlo como una página web de github. Este repositorio plantilla contiene una página web "Hola mundo", ya configurada. [Pinchando en este enlace la podrás ver](https://myteachingurjc.github.io/2018-19-CSAAI-mi-CV/)
 
-* **Configura tu repositorio 2018-19-CSAAI-mi-CV** como una página web. Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajio de **Sources**, que por defecto está a **None**:
+* **Configura tu repositorio 2018-19-CSAAI-mi-CV** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajio de **Sources**, que por defecto está a **None**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-02.png)
 

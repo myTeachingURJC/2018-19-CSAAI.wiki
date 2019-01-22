@@ -10,6 +10,6 @@ Adicionalmente, **cuelga** la página en los **servidores de github** para que e
 
 ## Herramientas
 
-Las **herramientas** que usaremos serán el editor **Atom**, el navegador **Firefox** y **Github**
+Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
 
 

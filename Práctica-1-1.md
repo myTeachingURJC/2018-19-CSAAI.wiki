@@ -1,6 +1,11 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
+* **Objetivos de la sesión**:
+  * Tener cuenta en github y los repositorios con las plantillas bajados, listos para usarse
+  * Aprender las herramientas básicas
+  * Tener el "hola mundo" accesible como página web de github
+  * Aprender un poco de html haciendo los primeros tutoriales del w3school
 
 ## Enunciado Práctica 1
 

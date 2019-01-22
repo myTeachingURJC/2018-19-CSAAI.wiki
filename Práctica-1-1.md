@@ -28,9 +28,11 @@ Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-01.png)
 
-* **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
+* **Puesta en marcha** del "hola mundo" en HTML. Aprenderemos a manejar las herramientas para hacer nuestro hola mundo en local. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
 
-(TODO)
+* **Manejo básico de github** desde Atom.  Github se puede utilizar desde la línea de comandos. Sin embargo, el editor Atom permite gestionarlo desde su Interfaz gráfica. Lo aprenderemos. Como ejemplo modificaremos el "Hola mundo" cambiando su contenido y subiéndolo a github
+
+* **Aprender HTML**. Lo primero es familiarizarse con el lenguaje HTML, y aprender las cosas básicas. La mejor manera es practicando. Se recomienda usar estos [Tutoriales del w3school](https://www.w3schools.com/html/default.asp), que son muy simples y fáciles de hacer. **¡Manos a la obra!** 
 
 # Autor
 

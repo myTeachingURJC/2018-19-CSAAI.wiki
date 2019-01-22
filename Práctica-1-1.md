@@ -15,3 +15,5 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 ## Actividades
 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
+
+* **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)

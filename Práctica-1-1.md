@@ -24,9 +24,9 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-02.png)
 
-Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te aparece un mensaje con fondo verde indicándola la URL desde al cual podrás ver tu página html
+Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te aparece un mensaje con fondo verde indicándola la **URL** desde al cual podrás ver tu **página html**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-03.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-01.png)
 
 * **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
 

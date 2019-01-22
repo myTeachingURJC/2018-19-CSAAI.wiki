@@ -9,4 +9,4 @@
 
 ## Sesiones de Prácticas
 
-L0: Lenguaje HTML
+[L0: Práctica 1-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Pr%C3%A1ctica-1-1)

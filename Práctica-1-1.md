@@ -18,6 +18,8 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
 
+(TODO)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

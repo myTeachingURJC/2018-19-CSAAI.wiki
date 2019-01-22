@@ -17,8 +17,16 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
 * **Haz un fork** del repositorio [2018-19-CSAAI](https://github.com/myTeachingURJC/2018-19-CSAAI-practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
+ 
+* **Haz un fork** del repositorio [2018-19-CSAAI-mi-CV](https://github.com/myTeachingURJC/2018-19-CSAAI-mi-CV). Tu CV lo colocaremos en otro repositorio diferente para configurarlo como una página web de github. Este repositorio plantilla contiene una página web "Hola mundo", ya configurada. [Pinchando en este enlace la podrás ver](https://myteachingurjc.github.io/2018-19-CSAAI-mi-CV/)
 
-* **Haz un fork** cccc
+* **Configura tu repositorio 2018-19-CSAAI-mi-CV** como una página web. Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajio de **Sources**, que por defecto está a **None**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-02.png)
+
+Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te aparece un mensaje con fondo verde indicándola la URL desde al cual podrás ver tu página html
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-03.png)
 
 * **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
 

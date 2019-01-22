@@ -6,7 +6,7 @@
 
 Crea tu currículum en una **página web estática**, utilizando **HTML**. Deberás darle estilo usando una **hoja de estilo** (CSS), e intenta aplicar alguno de los **efectos** definidos en CSS3
 
-Adicionalmente, cuelga la página en los servidores de github para que esté accesible
+Adicionalmente, **cuelga** la página en los **servidores de github** para que esté accesible
 
 ## Herramientas
 

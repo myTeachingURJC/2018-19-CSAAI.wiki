@@ -16,6 +16,10 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
+* **Haz un fork** del repositorio [2018-19-CSAAI](https://github.com/myTeachingURJC/2018-19-CSAAI-practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
+
+* **Haz un fork** cccc
+
 * **Puesta en marcha** del "hola mundo" en HTML. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
 
 (TODO)

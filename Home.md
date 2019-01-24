@@ -37,7 +37,7 @@
 
 # Estudiantes
 
-* [Nieves Canas Martín](https://github.com/nievescanas)
+* [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
 
 TODO
 

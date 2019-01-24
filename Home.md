@@ -38,6 +38,7 @@
 # Estudiantes
 
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
+* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
 
 TODO
 

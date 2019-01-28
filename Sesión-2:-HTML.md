@@ -256,9 +256,9 @@ Este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-12.png)
 
-Y esta la **estructura**
+Y esta es la **estructura**
 
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-13.png)
 
 ### Creando secciones genéricas
 

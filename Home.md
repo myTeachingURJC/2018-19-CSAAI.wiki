@@ -43,6 +43,8 @@
 * [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
 * [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
 * [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
+* [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/))
+* [Isaac Merchan Blanco](https://github.com/im3r20) ([CV-pendiente](https://im3r20.github.io/2018-19-CSAAI-mi-CV/)) No configurado como página web
 * [Jose Bonoko](https://github.com/JoseBonoko) ([CV](https://JoseBonoko.github.io/2018-19-CSAAI-mi-CV/))
 * [Javier Jiménez Ramiro](https://github.com/jjimenezr) ([CV](https://jjimenezr.github.io/2018-19-CSAAI-mi-CV/))
 * [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/))
@@ -50,7 +52,7 @@
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)     
 
 * [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
-
+  
 
 TODO
 

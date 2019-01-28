@@ -236,6 +236,8 @@ Y esta es la **estructura**:
 
 Las **imágenes** se añaden con la **etiqueta img**. Mediante el **atributo src** indicamos el **fichero** a mostrar. Puede ser una **URL**. Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**
 
+Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que **la imagen no se pueda renderizar** por el motivo que sea
+
 ```html
 <!DOCTYPE html>
 <html lang="s" dir="ltr">

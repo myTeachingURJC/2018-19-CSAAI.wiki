@@ -40,6 +40,13 @@
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
 * [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
 
+
+* [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/))
+* [Javier Benavente Heras ](https://github.com/jbenaventeheras) (CV-Pendiente)
+* [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)     
+
+* [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
+
 TODO
 
 # Autor

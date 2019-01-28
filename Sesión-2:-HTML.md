@@ -197,7 +197,7 @@ Y el **árbol** de la estructura:
 
 Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambiar sus **propiedades**. En algunas etiquetas hay que usar **atributos obligatoriamente**, como en el caso de las **imágenes** y los **enlaces**
 
-### Enlaces
+### Links
 
 
 (TODO)

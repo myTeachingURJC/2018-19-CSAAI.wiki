@@ -277,8 +277,11 @@ Todas las etiquetas HTML definen elementos que se pueden **clasificar** en **dos
 
 ### Creando secciones genéricas
 
-(Elementos bloque y en línea)
-(Creando secciones: div y span)
+Para **estructurar mejor** nuestros documentos HTML, podemos definir **secciones genéricas**. Disponemos de **dos elementos** para ello:
+* **Div**: Definición de una sección genérica de **tipo bloque**. Es un **contenedor**: dentro de él podemos usar otros elementos de tipo bloque 
+* **span**: Definición de una sección genérica de **tipo inline**
+
+(TODO)
 
 ### Agrupando e identificando elementos
 

@@ -5,8 +5,10 @@
 ## Contenido
 
 * [El rincón friki](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML#el-rinc%C3%B3n-friki)
-* [Autor](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML#autor)
-* [Créditos](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML#creditos)
+* [Autor](#autor)
+* [Créditos](#creditos)
+* [Licencia](#licencia)
+* []
 
 ## Escenario
 

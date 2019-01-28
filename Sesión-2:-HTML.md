@@ -2,6 +2,8 @@
 
 * **Tiempo**: 50min + 50min
 
+* **NOTA**: En vez del continuar con el TEMA 2, Vamos a pasar directamente al TEMA 3 (HTML) para poder hacer las prácticas lo antes posible. Volveremos al TEMA 2 (protocolo HTTP) al terminar el bloque de HTML, CSS y Javascript
+
 ## Contenido
 
 (TODO)
@@ -12,6 +14,16 @@
 * [Créditos](#creditos)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
+
+## HTML: Estructurando los documentos
+
+ Retomamos la clase desde donde lo dejamos: habíamos visto el "hola mundo" en HTML. Lo más importante es tener en la cabeza que **HTML** nos permite **estructurar la información**. Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**:
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2018-19-CSAAI/master/wiki/S01-intro-web/figura-07.png)
+
+
+
+Partimos
 
 ## HTML5
 

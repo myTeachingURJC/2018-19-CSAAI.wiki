@@ -102,7 +102,7 @@ Se **renderizaría** de la siguiente manera:
 
 Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo hacia abajo)
 
-(Estructura del árbol)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-04.png)
 
 ## HTML5
 

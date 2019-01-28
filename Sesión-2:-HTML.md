@@ -190,6 +190,12 @@ Y el **árbol** de la estructura:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-08.png)
 
+## Etiquetas básicas con atributos
+
+Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambiar sus **propiedades**. En algunas etiquetas hay que usar **atributos obligatoriamente**, como en el caso de las **imágenes** y los **enlaces**
+
+### Enlaces
+
 
 (TODO)
 

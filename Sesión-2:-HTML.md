@@ -110,18 +110,19 @@ Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo 
 Las **listas** nos permiten colocar **texto en líneas separadas**. Pueden ser **listas ordenadas** o **no ordenadas**. Para las primeras usamos las etiquetas: 
 
 ```html
-<ol>Lista ordenada..</ol>
+<ol></ol>
 ```
 mientras que para las segundas:
 
 ```html
-<ul>Lista no ordenada</ul>
+<ul></ul>
 ```
 Los elementos colocados **dentro de la lista**, ordenadas o sin ordenar, se sitúan con la etiqueta:
 
 ```html
  <li>Elemento de la lista</li>
 ```
+Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 
 **Ejemplo** de uso de listas ordenadas y no ordenadas
 

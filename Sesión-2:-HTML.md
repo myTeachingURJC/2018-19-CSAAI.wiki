@@ -65,10 +65,7 @@ Al **visualizarlo** en un navegador, obtenemos lo siguiente:
 
 El **árbol** que representa la estructura tendría esta pinta:
 
-(Dibujo)
-
-(Sólo se ha dibujado desde el cuerpo hacia abajo)
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-02.png)
 
 ## HTML5
 

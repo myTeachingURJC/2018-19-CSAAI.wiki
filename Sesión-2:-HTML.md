@@ -31,6 +31,7 @@
 
 # Descargas
 
+* [Dispositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/slides/html5-apis.pdf). Profesor Jose María Cañas
 
 # Autor
 

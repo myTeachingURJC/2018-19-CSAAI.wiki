@@ -227,6 +227,10 @@ El **renderizado** quedaría así:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-09.png)
 
+Y esta es la **estructura**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-11.png)
+
 (TODO)
 
 ## HTML5

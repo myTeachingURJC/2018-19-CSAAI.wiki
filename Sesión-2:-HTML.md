@@ -162,6 +162,33 @@ Y la **estructura** del documento tiene la siguiente pinta
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-06.png)
 
+### Botones
+
+Los botones se definen con la etiqueta **button**. Los usaremos junto a javascript para generar eventos al ser apretados, y esos evento a su vez ejecutarán un cierto código
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Botones</title>
+  </head>
+  <body>
+    <p>Botones</p>
+    <button>Botón 1</button>
+    <button>Botón 2</button>
+  </body>
+</html>
+```
+
+Este es el **renderizado** de los botones:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-07.png)
+
+Y el **árbol** de la estructura:
+
+
+
 
 (TODO)
 

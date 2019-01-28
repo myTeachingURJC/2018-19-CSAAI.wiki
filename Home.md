@@ -52,13 +52,12 @@
 * [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/))
 * [Javier Benavente Heras ](https://github.com/jbenaventeheras) (CV-Pendiente)
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)     
-
-* [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
-   
-      
-
-
-TODO
+* [Ignacio García](https://github.com/Igarcias117) ([CV](https://Igarcias117.github.io/2018-19-CSAAI-mi-CV/))
+* [Iván Miguel Molinero](https://github.com/ivanmiguelmolinero) ([CV](https://ivanmiguelmolinero.github.io/2018-19-CSAAI-mi-CV/))
+* [Ignacio lópez Peñalver](https://github.com/ignaciolp) ([CV](https://ignaciolp.github.io/2018-19-CSAAI-mi-CV/))
+* [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/))
+* [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/))
+* [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/))
 
 # Autor
 

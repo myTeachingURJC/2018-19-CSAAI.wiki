@@ -40,9 +40,14 @@
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
 * [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
 
-* [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
-* [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
-* [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
+
+
+* [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente) (Repositorio pendiente)
+* [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/))
+* [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/))
+* [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/))
+* [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/))
+* [Alejandro Peña Rodríguez](https://github.com/aprguez) ([CV](https://aprguez.github.io/2018-19-CSAAI-mi-CV/))
 * [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/))
 * [Isaac Merchan Blanco](https://github.com/im3r20) ([CV-pendiente](https://im3r20.github.io/2018-19-CSAAI-mi-CV/)) No configurado como página web
 * [Jose Bonoko](https://github.com/JoseBonoko) ([CV](https://JoseBonoko.github.io/2018-19-CSAAI-mi-CV/))
@@ -52,7 +57,9 @@
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)     
 
 * [](https://github.com/) ([CV](https://.github.io/2018-19-CSAAI-mi-CV/))
-  
+   
+      
+
 
 TODO
 

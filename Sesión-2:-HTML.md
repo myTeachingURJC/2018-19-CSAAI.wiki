@@ -309,7 +309,9 @@ En el **renderizado** podemos ver el resultado. Todos los texto se ven con el **
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-14.png)
 
-(TODO)
+Este es el árbol son su **estructura**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-15.png)
 
 ### Agrupando e identificando elementos
 

@@ -96,7 +96,11 @@ Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunq
 </html>
 ```
 
-(Screenshot renderizado)
+Se **renderizaría** de la siguiente manera:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-03.png)
+
+Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo hacia abajo)
 
 (Estructura del árbol)
 

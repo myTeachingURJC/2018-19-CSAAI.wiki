@@ -188,7 +188,7 @@ Este es el **renderizado** de los botones:
 
 Y el **árbol** de la estructura:
 
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-08.png)
 
 
 (TODO)

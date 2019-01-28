@@ -264,7 +264,7 @@ Y esta es la **estructura**
 
 ### Elementos bloque y en línea
 
-Todas las etiquetas HTML definen elementos que se pueden clasificar en dos tipos:
+Todas las etiquetas HTML definen elementos que se pueden **clasificar** en **dos tipos**:
 
 * **Elementos bloque**: Empiezan en una línea nueva y tienden a ocupar todo el ancho que puedan
   * **Encabezados**: h1, h2...h6

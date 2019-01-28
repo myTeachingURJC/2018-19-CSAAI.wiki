@@ -362,7 +362,16 @@ Y esta es la **estructura**
 
 ### Comentarios
 
-(Comentarios)
+Como en cualquier lenguaje de programación, se pueden colocar comentarios (¡y se deben!) para dar explicaciones y hacer más legible el código. Los cometarios son ignorados por el navegador
+
+```html
+<!-- Este es un comentario en una línea -->
+<!-- Este es un comentario en
+     Varias líneas. Dentro puede haber código html que queremos
+     desactivar, como por ejemplo el siguiente encabezado
+    <h1>Encabezado 1</h1>
+-->
+```
 
 ## Nuevo en HTML5
 

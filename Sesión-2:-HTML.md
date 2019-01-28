@@ -281,6 +281,34 @@ Para **estructurar mejor** nuestros documentos HTML, podemos definir **secciones
 * **Div**: Definición de una sección genérica de **tipo bloque**. Es un **contenedor**: dentro de él podemos usar otros elementos de tipo bloque 
 * **span**: Definición de una sección genérica de **tipo inline**
 
+En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro de otra, y **dos secciones de tipo inline** dentro del bloque 2. 
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Secciones genéricas</title>
+  </head>
+  <body>
+    <div>
+      Bloque 1
+      <div>
+        bloque 1.1
+      </div>
+    </div>
+    <div>
+      Bloque 2
+      <span>(Inline 1)</span>
+      <span>(Inline 2)</span>
+    </div>
+  </body>
+</html>
+```
+En el **renderizado** podemos ver el resultado. Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno particular para cada elemento. Los **tres bloques div** están en **tres líneas separadas**. Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-14.png)
+
 (TODO)
 
 ### Agrupando e identificando elementos

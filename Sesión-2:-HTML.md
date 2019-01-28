@@ -106,6 +106,30 @@ Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo 
 
 ### Listas
 
+Las **listas** nos permiten colocar **texto en líneas separadas**. Pueden ser **listas ordenadas** o **no ordenadas**. Para las primeras usamos las etiquetas: **<ol></ol>** mientras que para las segundas **<ul></ul>**.  Los elementos colocados dentro de la lista, ordenadas o sin ordenar, se sitúan en con la etiqueta **<li></li>**
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Listas</title>
+  </head>
+  <body>
+    <h2>Lista ordenada. Pasos:</h2>
+    <ol>
+      <li>Conectarse al servidor</li>
+      <li>Solicitar documento</li>
+      <li>Esperar respuesta</li>
+    </ol>
+    <h2>Lista no ordenada. Comprar:</h2>
+    <li>Leche</li>
+    <li>Café</li>
+    <li>Pan</li>
+  </body>
+</html>
+```
+
 (TODO)
 
 ## HTML5

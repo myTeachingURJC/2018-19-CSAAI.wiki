@@ -236,6 +236,10 @@ Y esta es la **estructura**:
 
 (TODO)
 
+(Elementos bloque y en línea)
+(Creando secciones: div y span)
+(Identificando bloques: id. Agrupando bloques): agrupación e identificación de elementos
+
 ## HTML5
 
 * Nuevo en HTML5

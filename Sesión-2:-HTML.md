@@ -67,6 +67,34 @@ El **árbol** que representa la estructura tendría esta pinta:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-02.png)
 
+### Párrafos
+
+Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la misma línea
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Párrafos</title>
+  </head>
+  <body>
+    <p>Es es un párrafo. Puede ser todo lo extenso que se quiera
+    Aunque en el HTML lo coloquemos en varias
+    líneas, en el renderizado se coloca según el tamaño
+    de la pantalla del navegador</p>
+
+    <p>Este es otro párrafo.
+      Se coloca separado del anterior</p>
+
+    <p>Este párrafo tiene 3 líneas
+     Pero el navegador las coloca juntas
+     Otra líneas
+     Y otra</p>
+  </body>
+</html>
+```
+
 ## HTML5
 
 * Nuevo en HTML5

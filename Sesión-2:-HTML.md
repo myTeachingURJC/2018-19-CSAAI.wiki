@@ -264,7 +264,16 @@ Y esta es la **estructura**
 
 ### Elementos bloque y en línea
 
-(TODO)
+Todas las etiquetas HTML definen elementos que se pueden clasificar en dos tipos:
+
+* **Elementos bloque**: Empiezan en una línea nueva y tienden a ocupar todo el ancho que puedan
+  * **Encabezados**: h1, h2...h6
+  * **Listas**: ol, ul, li
+  * **Párrafos**: p
+* **Elementos en línea** (inline): Se colocan a continuación del elemento anterior y tienen a ocupar la mínima anchura
+  * **Botones**: button
+  * **Imágenes**: img
+  * **Enlaces**: a
 
 ### Creando secciones genéricas
 

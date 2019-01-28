@@ -315,6 +315,24 @@ Este es el árbol son su **estructura**:
 
 ### Agrupando e identificando elementos
 
+Para **referenciar** un elmento **HTML** usamos el **atributo id**. Este identificador **debe ser único**: no puede haber dos elementos con el mismo identificador. Lo usaremos por ejemplo para **identificar a cada botón**, o a cada elemento de la interfaz gráfica. También para **dar un estilo único a un elemento**
+
+```html
+<div id="seccion2">...</div)
+```
+
+El atributo **class** nos permite **agrupar** dos o más elementos, de forma que los podemos **referenciar** a todos a la vez usando un **único nombre**. Esto es muy útil si por ejemplo queremos dar **el mismo estilo a dos o más secciones**
+
+```html
+<div class="grupo1">...</div>
+...
+<div class="grupo1">...</div>
+```
+En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y dos están **agrupadas**
+
+```html
+```
+
 (Identificando bloques: id. Agrupando bloques): agrupación e identificación de elementos
 
 ### Comentarios

@@ -15,9 +15,9 @@
 * [Etiquetas básicas con atributos](#etiquetas-b%C3%A1sicas-con-atributos)
   * [Links](#links)
   * [Imágenes](#im%C3%A1genes)
-  * [Elementos bloque y en línea](#elementos-bloque-y-en-l%C3%ADnea)
-  * [Creando secciones genéricas](#creando-secciones-gen%C3%A9ricas)
-
+* [Elementos bloque y en línea](#elementos-bloque-y-en-l%C3%ADnea)
+* [Creando secciones genéricas](#creando-secciones-gen%C3%A9ricas)
+* [Agrupando e identificando elementos](#agrupando-e-identificando-elementos)
 
 (TODO)
 

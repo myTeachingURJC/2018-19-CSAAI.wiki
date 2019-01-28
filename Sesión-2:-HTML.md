@@ -352,7 +352,11 @@ En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y do
 
 El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. Esto nos permitiría, por ejemplo, ponerles a las dos el mismo estilo de letra. La **sección 2** se identifica como **S2**
 
-(Renderizado)
+Así quedaría el **renderizado**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-16.png)
+
+Y esta es la **estructura**
 
 (Arbol)
 

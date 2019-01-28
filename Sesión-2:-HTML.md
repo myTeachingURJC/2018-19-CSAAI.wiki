@@ -13,7 +13,19 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Escenario
+## HTML5
+
+* Nuevo en HTML5
+* Nuevas etiquetas y API: Estructura
+* Multimedia: Audio + video (Antes flash de Adobe)
+* SVG, Canvas, WebGL
+* Geolocalización (API)
+* CSS3
+* Webworkers: scripts en JS que corren en segundo plano
+* Almacenamiento temporal
+* Appcache
+* Interfaz Drag and Drop
+* Electrón: Aplicaciones web de escritorio!
 
 
 # El rincón friki

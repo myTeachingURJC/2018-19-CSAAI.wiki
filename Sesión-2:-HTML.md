@@ -331,9 +331,30 @@ El atributo **class** nos permite **agrupar** dos o más elementos, de forma que
 En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y dos están **agrupadas**
 
 ```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Id y class</title>
+  </head>
+  <body>
+    <h2 class="Grupo1" id="E1">Encabezado</h2>
+    <div class="Grupo1" id="S1">
+      Sección 1
+    </div>
+    <div id="S2">
+      Sección 2
+    </div>
+    <p>Párrafo</p>
+  </body>
+</html>
 ```
 
-(Identificando bloques: id. Agrupando bloques): agrupación e identificación de elementos
+El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. Esto nos permitiría, por ejemplo, ponerles a las dos el mismo estilo de letra. La **sección 2** se identifica como **S2**
+
+(Renderizado)
+
+(Arbol)
 
 ### Comentarios
 

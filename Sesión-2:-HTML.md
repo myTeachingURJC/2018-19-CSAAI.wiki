@@ -18,9 +18,7 @@
 * [Elementos bloque y en línea](#elementos-bloque-y-en-l%C3%ADnea)
 * [Creando secciones genéricas](#creando-secciones-gen%C3%A9ricas)
 * [Agrupando e identificando elementos](#agrupando-e-identificando-elementos)
-
-(TODO)
-
+* [Comentarios](#comentarios)
 * [El rincón friki](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)

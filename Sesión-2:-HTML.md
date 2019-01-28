@@ -26,7 +26,7 @@
 El tener el documento representando en una **estructura de datos** en memoria nos permite:
 
 * Crear programas (en javascript) para **recorrer este árbol**, encontrando la información que necesitemos, o procesando los datos
-* **Añadir contenido** dinámico al árbol**
+* **Añadir contenido** dinámico al árbol
 * **Asociar un estilo** a las diferentes partes del árbol
 
 

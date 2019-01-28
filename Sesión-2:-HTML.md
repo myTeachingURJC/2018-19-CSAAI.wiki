@@ -160,7 +160,8 @@ Queda **renderizado** de la siguiente manera:
 
 Y la **estructura** del documento tiene la siguiente pinta
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-06.png)
+
 
 (TODO)
 

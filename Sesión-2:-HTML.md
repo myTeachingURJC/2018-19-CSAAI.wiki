@@ -59,6 +59,16 @@ Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., 
   </body>
 </html>
 ```
+Al **visualizarlo** en un navegador, obtenemos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-01.png)
+
+El **árbol** que representa la estructura tendría esta pinta:
+
+(Dibujo)
+
+(Sólo se ha dibujado desde el cuerpo hacia abajo)
+
 
 ## HTML5
 

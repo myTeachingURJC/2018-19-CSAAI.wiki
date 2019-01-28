@@ -234,6 +234,22 @@ Y esta es la **estructura**:
 
 ### Imágenes
 
+Las **imágenes** se añaden con la **etiqueta img**. Mediante el **atributo src** indicamos el **fichero** a mostrar. Puede ser una **URL**. Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Imágenes</title>
+  </head>
+  <body>
+    <h2>Universidad Rey Juan Carlos</h2>
+    <img src="urjc-logo.png" alt="Imagen: Logo URJC">
+  </body>
+</html>
+```
+
 (TODO)
 
 ### Creando secciones genéricas

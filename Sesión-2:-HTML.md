@@ -236,25 +236,29 @@ Y esta es la **estructura**:
 
 (TODO)
 
+### Creando secciones genéricas
+
 (Elementos bloque y en línea)
 (Creando secciones: div y span)
+
+### Agrupando e identificando elementos
+
 (Identificando bloques: id. Agrupando bloques): agrupación e identificación de elementos
+
+### Comentarios
+
 (Comentarios)
 
-## HTML5
+## Nuevo en HTML5
 
-* Nuevo en HTML5
-* Nuevas etiquetas y API: Estructura
 * Multimedia: Audio + video (Antes flash de Adobe)
-* SVG, Canvas, WebGL
+* SVG, **Canvas**, WebGL
 * Geolocalización (API)
 * CSS3
 * Webworkers: scripts en JS que corren en segundo plano
 * Almacenamiento temporal
 * Appcache
 * Interfaz Drag and Drop
-* Electrón: Aplicaciones web de escritorio!
-
 
 # El rincón friki
 

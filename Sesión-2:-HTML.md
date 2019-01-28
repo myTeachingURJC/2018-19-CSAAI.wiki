@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/Portada/Portada.png)
+
 # Sesión 2: HTML
 
 * **Tiempo**: 50min + 50min

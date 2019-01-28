@@ -15,6 +15,7 @@
 * [Etiquetas básicas con atributos](#etiquetas-b%C3%A1sicas-con-atributos)
   * [Links](#links)
   * [Imágenes](#im%C3%A1genes)
+  * [Creando secciones genéricas](#creando-secciones-gen%C3%A9ricas)
 
 
 (TODO)

@@ -8,6 +8,7 @@
 
 * [HTML: Estructurando documentos](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML#html-estructurando-los-documentos)
 * [Etiquetas básicas](#etiquetas-b%C3%A1sicas)
+  * [Encabezados](#encabezados)
 
 (TODO)
 

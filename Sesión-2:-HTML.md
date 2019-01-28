@@ -231,6 +231,8 @@ Y esta es la **estructura**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-11.png)
 
+### Imágenes
+
 (TODO)
 
 ## HTML5

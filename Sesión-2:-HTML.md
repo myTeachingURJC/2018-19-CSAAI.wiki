@@ -203,7 +203,7 @@ Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-10.png)
 
-Se colocan en los **mismos sitios** donde se colocaría **texto**. Se colocan unos a continuación de otros. Para que estén en líneas diferentes se deben poner en párrafos diferentes
+Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defecto se renderizan unos a continuación de otros. Para que estén en líneas diferentes se deben poner en párrafos diferentes
 
 ```html
 <!DOCTYPE html>

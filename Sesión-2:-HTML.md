@@ -358,7 +358,7 @@ Así quedaría el **renderizado**
 
 Y esta es la **estructura**
 
-(Arbol)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-17.png)
 
 ### Comentarios
 

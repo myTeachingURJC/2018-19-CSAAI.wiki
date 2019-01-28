@@ -261,6 +261,10 @@ Y esta es la **estructura**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-13.png)
 
+### Elementos bloque y en línea
+
+(TODO)
+
 ### Creando secciones genéricas
 
 (Elementos bloque y en línea)

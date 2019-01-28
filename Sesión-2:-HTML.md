@@ -252,6 +252,12 @@ Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que
 </html>
 ```
 
+Este es el **renderizado**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-12.png)
+
+Y esta la **estructura**
+
 (TODO)
 
 ### Creando secciones genéricas

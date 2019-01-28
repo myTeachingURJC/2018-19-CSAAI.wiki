@@ -29,6 +29,34 @@ El tener el documento representando en una **estructura de datos** en memoria no
 * **Añadir contenido** dinámico al árbol
 * **Asociar un estilo** a las diferentes partes del árbol
 
+## Etiquetas básicas
+
+Veremos algunas de las **etiquetas** más importantes de HTML
+
+### Encabezados
+
+Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., **h6**. Hay por tanto 6 niveles de encabezamiento. La **etiqueta h1** representa un **encabezado más general**: Capítulo, Tema... Mientras que **h6** es el encabezado **más profundo**
+
+* **Ejemplo 2**: [02-basic-headings.html](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/examples/02-basic-headings.html)
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Encabezado</title>
+  </head>
+  <body>
+    <h1>Encabezado H1</h1>
+    <h2>Encabezado H2</h2>
+    <h3>Encabezado h3</h3>
+    <h4>Encabezado h4</h4>
+    <h5>Encabezado h5</h5>
+    <h6>Encabezado h6</h6>
+    <p>Párrafo...</p>
+  </body>
+</html>
+```
 
 ## HTML5
 

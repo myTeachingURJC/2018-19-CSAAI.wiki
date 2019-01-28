@@ -70,7 +70,7 @@ El **árbol** que representa la estructura tendría esta pinta:
 
 ### Párrafos
 
-Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la misma línea
+Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la **misma línea**
 
 ```html
 <!DOCTYPE html>
@@ -95,6 +95,10 @@ Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunq
   </body>
 </html>
 ```
+
+(Screenshot renderizado)
+
+(Estructura del árbol)
 
 ## HTML5
 

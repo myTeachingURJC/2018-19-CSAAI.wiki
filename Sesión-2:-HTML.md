@@ -12,6 +12,7 @@
   * [Párrafos](#p%C3%A1rrafos)
   * [Listas](#listas)
   * [Botones](#botones)
+* [Etiquetas básicas con atributos](#etiquetas-b%C3%A1sicas-con-atributos)
 
 (TODO)
 

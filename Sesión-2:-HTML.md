@@ -104,6 +104,10 @@ Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-04.png)
 
+### Listas
+
+(TODO)
+
 ## HTML5
 
 * Nuevo en HTML5

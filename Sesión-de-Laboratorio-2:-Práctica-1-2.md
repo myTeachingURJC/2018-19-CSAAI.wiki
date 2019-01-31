@@ -3,7 +3,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 31-Enero-2019
 * **Objetivos de la sesión**:
-  * Seguir aprendiendo html con los [tutoriales del w3school](https://www.w3schools.com/html/)
+  * Seguir aprendiendo html con los [tutoriales del w3school](https://www.w3schools.com/html/). Hacer hincapié en el manejo de encabezados (h1,h2...), párrafos (p), enlaces (a), Imágenes (img), listas (ol,ul,li) y secciones genéricas (div, span)
   * Aplicar lo aprendido para la construcción de la estructura de tu cv
   * Practicar con github
 * **Nota**: Esta será la última sesión de HTML. En la próxima practicaremos con los estilos y css

@@ -53,7 +53,7 @@ Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., 
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Listas</title>
@@ -143,7 +143,7 @@ Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Listas</title>
@@ -176,7 +176,7 @@ Los botones se definen con la etiqueta **button**. Los usaremos junto a javascri
 
 ```html
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Botones</title>
@@ -211,7 +211,7 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Enlaces</title>
@@ -243,7 +243,7 @@ Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Imágenes</title>
@@ -286,7 +286,7 @@ En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro 
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Secciones genéricas</title>
@@ -333,7 +333,7 @@ En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y do
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Id y class</title>

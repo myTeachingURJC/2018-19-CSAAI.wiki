@@ -220,7 +220,7 @@ p {
 ```
 El **resultado** es el siguiente:
 
-(foto)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-05.png)
 
 
 (TODO)

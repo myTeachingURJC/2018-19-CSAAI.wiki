@@ -159,7 +159,10 @@ La **hoja de estilo** es un conjunto de **reglas** que indican **cómo represent
 
 La **sintáxis de las reglas** es la siguiente:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-04.png)
+
+Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
+
 
 (TODO)
 

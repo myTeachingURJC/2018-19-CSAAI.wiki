@@ -48,7 +48,25 @@ background-color: lightblue;
 
 ## Dando estilo en las etiquetas HTML
 
+Empezamos por el ejemplo "Hola Mundo", que sólo define un encabezado h1 y un párrafo dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo** y un **color azul** a las **letras del párrafo**
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 1</title>
+  </head>
+
+  <!-- Estilo añadido al cuerpo del documento -->
+  <body style="background-color: lightblue;">
+    <h1>Encabezado H1</h1>
+
+    <!-- Estilo añadido a este párrafo -->
+    <p style="color:blue">Párrafo</p>
+  </body>
+</html>
+```
 
 (TODO)
 

@@ -155,6 +155,11 @@ p {
 ```
 # Hoja de estilo
 
+La **hoja de estilo** es un conjunto de **reglas** que indican **cómo representar el contenido**. El estándar recibe el nombre de [CSS](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que significa **Hojas de estilo en cascada**
+
+La **sintáxis de las reglas** es la siguiente:
+
+(Dibujo)
 
 (TODO)
 

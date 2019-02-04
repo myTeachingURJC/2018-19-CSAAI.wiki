@@ -80,6 +80,8 @@ El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color
 
 Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: NO SE DEBEN MEZCLAR
 
+## Dando estilo en la cabecera del HTML
+
 (TODO)
 
 # El rincón friki

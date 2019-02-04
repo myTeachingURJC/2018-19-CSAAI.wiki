@@ -33,6 +33,10 @@ El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque 
 * **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido
 * Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado)
 
+# Estilo y propiedades
+
+
+
 (TODO)
 
 # El rincón friki

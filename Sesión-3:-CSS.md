@@ -11,6 +11,7 @@
 * [Estilo y propiedades](#estilo-y-propiedades)
   * [Dando estilo en las etiquetas html](#dando-estilo-en-las-etiquetas-html)
   * [Dando estilo en la cabecera del HTML](#dando-estilo-en-la-cabecera-del-html)
+  * [Dando estidlo desde una hoja de estilo externa](#dando-estilo-desde-una-hoja-de-estilo-externa)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

@@ -83,6 +83,36 @@ Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE US
 
 ## Dando estilo en la cabecera del HTML
 
+Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **cabeza del HTML**. En ella se establecen los **valores** de las **propiedades** usando los **selectores**, que veremos más adelante
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 1</title>
+
+    <!-- Definición del estilo -->
+    <style>
+
+     body {
+       background-color: lightblue;
+     }
+
+     p {
+       color:blue;
+     }
+
+    </style>
+  </head>
+
+  <body>
+    <h1>Encabezado H1</h1>
+    <p style="">Párrafo</p>
+  </body>
+</html>
+```
+
 (TODO)
 
 # El rincón friki

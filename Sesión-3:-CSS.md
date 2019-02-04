@@ -114,6 +114,7 @@ Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **
 ```
 El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta otra forma de asignar estilo, aunque es mejor que la anterior opciónn, TAMBIÉN **SE DEBE EVITAR**, por el mismo motivo: dentro del fichero HTML estamos mezclando estructura con estilo
 
+## Dando estilo desde una hoja de estilo externa
 
 (TODO)
 

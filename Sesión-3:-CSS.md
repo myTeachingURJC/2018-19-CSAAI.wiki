@@ -225,6 +225,59 @@ El **resultado** es el siguiente:
 
 ## Selección por identificador único (id)
 
+Se aplica el estilo sólo a la etiqueta que tiene un **identificador** igual al del selector. Se usa el **símbolo #** delante del identificador. En este ejemplo se ha identificado un párrafo con la cadena **"especial"**.  Mediante el **selector #especial** cambiamos el estilo de ese párrafo únicamente
+
+Este es el **fichero HTML**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 5</title>
+    <!--Hoja de estilo externa -->
+    <link rel="stylesheet" type="text/css" href="05-sel-id.css">
+  </head>
+
+  <body>
+    <h1>Encabezado H1</h1>
+    <p>Párrafo 1</p>
+    <p>Párrafo 2</p>
+    <p id="especial">Párrafo 3</p>
+    <h2>Encabezado h2</h2>
+  </body>
+</html>
+```
+
+Y esta es la **hoja de estilo** definida:
+
+```css
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  background-color: yellow;
+  color: green;
+}
+
+p {
+  background-color: orange;
+}
+
+/* Estilo Solo para el párrafo "especial" */
+#especial {
+  background-color: green;
+  color: white;
+}
+
+```
+Todos los **párrafos** tienen como color de su fondo **naranja**, salvo el párrafo "especial" que lo tiene **verde**
+Así es como se **renderiza** la página
+
+(foto)
+
+
 (TODO)
 
 # El rincón friki

@@ -111,7 +111,7 @@ Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **
 
   <body>
     <h1>Encabezado H1</h1>
-    <p style="">Párrafo</p>
+    <p>Párrafo</p>
   </body>
 </html>
 ```
@@ -135,7 +135,7 @@ Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del do
 
   <body>
     <h1>Encabezado H1</h1>
-    <p style="">Párrafo</p>
+    <p>Párrafo</p>
   </body>
 </html>
 ```

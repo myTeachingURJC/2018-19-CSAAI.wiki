@@ -9,6 +9,7 @@
 * [Introducción](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#introducci%C3%B3n)
 * [Regla de diseño: separar el contenido del estilo](#regla-de-dise%C3%B1o-separar-el-contenido-del-estilo)
 * [Estilo y propiedades](#estilo-y-propiedades)
+  * [Dando estilo en las etiquetas html](#dando-estilo-en-las-etiquetas-html)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

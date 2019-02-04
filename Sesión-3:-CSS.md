@@ -20,10 +20,6 @@
 
 (TODO)
 
-# Descargas
-
-* Dispositivas de apoyo. Profesor Jose María Cañas
-
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

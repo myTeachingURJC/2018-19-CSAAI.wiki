@@ -280,6 +280,49 @@ Así es como se **renderiza** la página
 
 ## Selección de un grupo
 
+Todas las etiquetas que pertecezcan a la **misma clase**, definida con el **atributo class**, se seleccionan con un selector que comienza por un **punto** seguido del **nombre de la clase**. En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **clase "migrupo"**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 6</title>
+    <!--Hoja de estilo externa -->
+    <link rel="stylesheet" type="text/css" href="06-sel-class.css">
+  </head>
+
+  <body>
+    <h1 class="migrupo">Encabezado H1</h1>
+    <p>Párrafo 1</p>
+    <p>Párrafo 2</p>
+    <p>Párrafo 3</p>
+    <h2 class="migrupo">Encabezado h2</h2>
+  </body>
+</html>
+```
+
+Ahora aplicamos esta **hoja de estilo**. Queremos que los encabezados de la **clase "migrupo"** tengan el mismo estilo: fondo azul y letras blancas
+
+```css
+body {
+  background-color: lightblue;
+}
+
+.migrupo {
+  background-color: blue;
+  color: white
+}
+
+p {
+  background-color: orange;
+}
+
+```
+Este es el **renderizado** en el navegador
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-07.png)
+
 (TODO)
 
 # El rincón friki

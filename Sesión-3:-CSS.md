@@ -275,8 +275,7 @@ p {
 Todos los **párrafos** tienen como color de su fondo **naranja**, salvo el párrafo "especial" que lo tiene **verde**
 Así es como se **renderiza** la página
 
-(foto)
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-06.png)
 
 (TODO)
 

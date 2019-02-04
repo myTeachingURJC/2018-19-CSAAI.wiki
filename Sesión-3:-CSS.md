@@ -48,7 +48,8 @@ background-color: lightblue;
 
 ## Dando estilo en las etiquetas HTML
 
-Empezamos por el ejemplo **Hola Mundo**, que sólo define un encabezado h1 y un párrafo dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo** y un **color azul** a las **letras del párrafo**
+Empezamos por el ejemplo **Hola Mundo**, que sólo define un encabezado h1 y un párrafo dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo** y un **color azul** a las **letras del párrafo**. Esto lo hacemos desde el atributo **style** de las etiquetas
+
 
 ```html
 <!DOCTYPE html>
@@ -67,6 +68,10 @@ Empezamos por el ejemplo **Hola Mundo**, que sólo define un encabezado h1 y un 
   </body>
 </html>
 ```
+El **renderizado** quedaría así:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-02.png)
+
 
 (TODO)
 

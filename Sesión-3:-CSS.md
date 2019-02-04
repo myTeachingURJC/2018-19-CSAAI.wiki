@@ -172,7 +172,7 @@ Hay **diferentes tipos** de selectores. Veremos algunos de ellos
 
 El que hemos estado usando hasta es el básico: selección por etiqueta. Especificamos como selector la etiqueta HTML sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
 
-```
+```html
 <!DOCTYPE html>
 <html lang="es" dir="ltr">
   <head>

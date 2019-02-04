@@ -78,7 +78,7 @@ La **estrutura** la representamos con su **estilo**, para que sea más fácil en
 
 El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color del fondo del resto de los elementos, h1 y p, **NO** se ha modificado. Sin embargo también se ponen en azul porque lo **heredan** del cuerpo. El color de las letras situadas en el cuerpo es negro (color por defecto), pero como hemos cambiado la del párrafo, se pone de color azul
 
-Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal **de la separación entre estructura y estilo: NO SE DEBEN MEZCLAR
+Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: NO SE DEBEN MEZCLAR
 
 (TODO)
 

@@ -15,6 +15,7 @@
 * [Hoja de estilo](#hoja-de-estilo)
   * [Selectores](#selectores)
     * [Selección por etiqueta](#selecci%C3%B3n-por-etiqueta)
+    * [Selección por identificador único](#selecci%C3%B3n-por-identificador-%C3%BAnico-id)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

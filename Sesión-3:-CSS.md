@@ -13,6 +13,7 @@
   * [Dando estilo en la cabecera del HTML](#dando-estilo-en-la-cabecera-del-html)
   * [Dando estilo desde una hoja de estilo externa](#dando-estilo-desde-una-hoja-de-estilo-externa)
 * [Hoja de estilo](#hoja-de-estilo)
+  * [Selectores](#selectores)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

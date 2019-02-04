@@ -323,6 +323,16 @@ Este es el **renderizado** en el navegador
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-07.png)
 
+# Reglas de aplicación del estilo
+
+(TODO)
+
+# Modelo de caja
+
+(TODO)
+
+# Diseo de la página (layout)
+
 (TODO)
 
 # El rincón friki

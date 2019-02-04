@@ -23,6 +23,10 @@ Con **CSS** definimos **el estilo** con el que queremos que se **muestre la info
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-01.png)
 
+## Regla de diseño: Separar el contenido del estilo
+
+
+
 (TODO)
 
 # El rincón friki

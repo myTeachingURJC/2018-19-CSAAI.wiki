@@ -20,7 +20,7 @@ Con **HTML** definimos la **estructura** de nuestros documentos, para almacenar 
 
 Con **CSS** definimos **el estilo** con el que queremos que se **muestre la información** al usuario: colores, tipo de letra, tamaños, animaciones, colocación de los elementos, etc.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-01.png
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-01.png)
 
 (TODO)
 

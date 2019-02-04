@@ -179,7 +179,9 @@ Hay **diferentes tipos** de selectores. Veremos algunos de ellos
 
 ## Selección por etiqueta
 
-El que hemos estado usando hasta es el básico: selección por etiqueta. Especificamos como selector la etiqueta HTML sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
+El que hemos estado usando hasta es el básico: selección por etiqueta. Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
+
+Como ejemplo usaremos este **fichero HTML**:
 
 ```html
 <!DOCTYPE html>
@@ -199,6 +201,27 @@ El que hemos estado usando hasta es el básico: selección por etiqueta. Especif
   </body>
 </html>
 ```
+
+y se define su **estilo** en esta hoja. Se le da un color al fondo del cuerpo, otro a los encabezados H1 y otro a los párrafos
+
+```css
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  background-color: yellow;
+  color: green;
+}
+
+p {
+  background-color: orange;
+}
+```
+El **resultado** es el siguiente:
+
+(foto)
+
 
 (TODO)
 

@@ -119,7 +119,7 @@ El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta o
 
 Esta es la forma buena: utilizar una **hoja de estilo externa**. De esta forma, la separación entre contenido y estilo es muy clara. Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**
 
-Para cargar la hoja de estilo se usa la **etiqeuta link** desde la cabeza del documento HTML
+Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. Se especifica el archivo mediante el **atributo href**. En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/examples/03-hello.css)
 
 ```html
 <!DOCTYPE html>
@@ -137,7 +137,7 @@ Para cargar la hoja de estilo se usa la **etiqeuta link** desde la cabeza del do
   </body>
 </html>
 ```
-La **hoja de estilo** tiene es la siguiente:
+La **hoja de estilo** es la siguiente ([03-hello.css](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/examples/03-hello.css)):
 
 ```css
 /* Ejemplo de hoja de estilo */

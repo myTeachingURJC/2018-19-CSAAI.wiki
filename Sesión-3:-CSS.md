@@ -277,6 +277,8 @@ Así es como se **renderiza** la página
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-06.png)
 
+## Selección de un grupo
+
 (TODO)
 
 # El rincón friki

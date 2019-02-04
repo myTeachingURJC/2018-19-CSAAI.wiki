@@ -39,7 +39,7 @@ El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque 
 
 El **estilo** se define dando **valores** a las **propiedades** de los **elementos**. Una propiedad es por ejemplo **color**. Así, de manera genérica (luego vemos los detalles), para cambiar el color de la letra de un elelmento hay que asignar un valor a la **propiedad color**. Para cambiar su fondo, asignamos un valor a la **propiedad background-color**
 
-```
+```css
 color: blue;
 background-color: lightblue;
 ```

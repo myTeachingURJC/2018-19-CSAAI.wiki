@@ -74,7 +74,7 @@ El **renderizado** quedaría así:
 
 La **estrutura** la representamos con su estilo, para que sea más fácil entender algunos conceptos:
 
-!][(https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-03.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-03.png)
 
 (TODO)
 

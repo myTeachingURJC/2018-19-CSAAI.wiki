@@ -44,7 +44,7 @@ color: blue;
 background-color: lightblue;
 ```
 
-**¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes:
+**¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**
 
 ## Dando estilo en las etiquetas HTML
 

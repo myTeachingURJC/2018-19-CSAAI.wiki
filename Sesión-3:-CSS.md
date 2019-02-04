@@ -14,7 +14,11 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## TODO
+## Introducción
+
+Con **HTML** definimos la **estructura** de nuestros documentos, para almacenar el **contenido de forma estructurada**. A partir de este código el navegador crea **una estructura de datos** en forma de **árbol**, lo que permite que nuestros programas puedan acceder al contenido y cambiar las propiedades de sus contenedores
+
+Con **CSS** definimos **el estilo** con el que queremos que se **muestre la información** al usuario: colores, tipo de letra, tamaños, animaciones, colocación de los elementos, etc.
 
 # El rincón friki
 

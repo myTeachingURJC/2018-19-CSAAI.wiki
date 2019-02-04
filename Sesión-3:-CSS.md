@@ -163,6 +163,7 @@ La **sintáxis de las reglas** es la siguiente:
 
 Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
 
+# Selectores
 
 (TODO)
 

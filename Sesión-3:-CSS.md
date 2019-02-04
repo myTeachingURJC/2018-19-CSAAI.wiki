@@ -331,6 +331,8 @@ Este es el **renderizado** en el navegador
 
 (TODO)
 
+* [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
+
 # Diseo de la página (layout)
 
 (TODO)

@@ -165,6 +165,14 @@ La **sintáxis de las reglas** es la siguiente:
 
 Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
 
+Al **aplicar** las reglas pueden surgir dos problemas:
+
+* Que se apliquen **diferentes reglas** (contradictorias) a los **mismos elementos**. Por ejemplo, que en una regla se diga que la letra de un párrafo es negra y en otra roja. Esto se soluciona conociendo las **prioridades**: Unas reglas tiene más preferencia que otras
+
+* Que haya **elementos sin reglas**. En ese caso **heredan** el estilo de otro ámbito
+
+En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento
+
 # Selectores
 
 Hay **diferentes tipos** de selectores. Veremos algunos de ellos

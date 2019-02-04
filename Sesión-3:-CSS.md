@@ -45,7 +45,7 @@ background-color: lightblue;
 
 **¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes:
 
-## Estilo inline
+## Dando estilo en las etiquetas HTML
 
 
 

@@ -117,6 +117,43 @@ El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta o
 
 ## Dando estilo desde una hoja de estilo externa
 
+Esta es la forma buena: utilizar una **hoja de estilo externa**. De esta forma, la separación entre contenido y estilo es muy clara. Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**
+
+Para cargar la hoja de estilo se usa la **etiqeuta link** desde la cabeza del documento HTML
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 3</title>
+    <!--Hoja de estilo externa -->
+    <link rel="stylesheet" type="text/css" href="03-hello.css">
+  </head>
+
+  <body>
+    <h1>Encabezado H1</h1>
+    <p style="">Párrafo</p>
+  </body>
+</html>
+```
+La **hoja de estilo** tiene es la siguiente:
+
+```css
+/* Ejemplo de hoja de estilo */
+
+/* Estilo para el cuerpo del HTML */
+body {
+  background-color: lightblue;
+}
+
+/* Estilo para las etiquetas de tipo h1 */
+p {
+  color: blue;
+}
+```
+
+
 (TODO)
 
 # El rincón friki

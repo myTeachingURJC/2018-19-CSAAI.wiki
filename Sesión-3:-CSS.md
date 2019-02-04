@@ -14,6 +14,7 @@
   * [Dando estilo desde una hoja de estilo externa](#dando-estilo-desde-una-hoja-de-estilo-externa)
 * [Hoja de estilo](#hoja-de-estilo)
   * [Selectores](#selectores)
+    * [Selección por etiqueta](#selecci%C3%B3n-por-etiqueta)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

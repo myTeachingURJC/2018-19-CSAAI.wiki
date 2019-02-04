@@ -166,6 +166,31 @@ Se colocan una a continuación de la siguiente. El **selector** es el que permit
 
 # Selectores
 
+Hay **diferentes tipos** de selectores. Veremos algunos de ellos
+
+## Selección por etiqueta
+
+El que hemos estado usando hasta es el básico: selección por etiqueta. Especificamos como selector la etiqueta HTML sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
+
+```
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 4</title>
+    <!--Hoja de estilo externa -->
+    <link rel="stylesheet" type="text/css" href="04-sel-etiqueta.css">
+  </head>
+
+  <body>
+    <h1>Encabezado H1</h1>
+    <p>Párrafo 1</p>
+    <p>Párrafo 2</p>
+    <h2>Encabezado h2</h2>
+  </body>
+</html>
+```
+
 (TODO)
 
 # El rincón friki

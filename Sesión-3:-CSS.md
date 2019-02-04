@@ -26,7 +26,12 @@ Con **CSS** definimos **el estilo** con el que queremos que se **muestre la info
 
 ## Regla de diseño: Separar el contenido del estilo
 
+El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque en el resultado final lo vemos todo junto. Hacer esta separación tiene las siguientes **ventajas**:
 
+* Conceptualmente **son cosas diferentes**. Se tratan por separado
+* **Mayor facilidad** para realizar cambios: se puede añadir contenido sin tener que preocuparse por el formato final
+* **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido
+* Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado)
 
 (TODO)
 

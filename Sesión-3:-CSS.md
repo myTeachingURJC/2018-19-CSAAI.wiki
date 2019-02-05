@@ -378,6 +378,46 @@ Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-1.png)
 
+## Regla 2: Inline es INmodificable
+
+El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero html, tiene **prioridad** sobre el estilo aplicado en la **hoja de estilo**.  O visto de otra manera, si definimos el estilo en las etiquetas, no podremos modificarlo con ninguna hoja de estilo
+
+* **Ejemplo** de uso de la regla. Tenemos este código html, donde se ha definido que el párrafo sea de color azul 
+
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Regla 2</title>
+    <link rel="stylesheet" href="R2.css">
+  </head>
+
+  <body>
+    <!-- Este estilo gana al definido en la hoja de estilo -->
+    <p style="color:blue;">Párrafo</p>
+  </body>
+</html>
+```
+
+Usamos esta **hoja de estilo**:
+
+```css
+/* R2: El INLINE es INMODIFICBLE */
+
+/* Color del texto de los parrafos */
+p {
+  color: green;
+}
+
+/* Si el color se ha cambiado directamente en el html, en la etiqueta p
+   No podemos hacer nada desde la hoja de estilo */
+```
+
+El **resultado** obtenido es este: El párrafo será azul
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-2.png)
 
 
 (TODO)

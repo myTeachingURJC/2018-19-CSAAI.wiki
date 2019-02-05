@@ -344,7 +344,7 @@ Dado el siguiente documento **HTML**:
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Regla 5</title>
+    <title>Ejercicio 1</title>
     <link rel="stylesheet" href="Ej-01.css">
   </head>
 

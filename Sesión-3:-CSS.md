@@ -331,6 +331,52 @@ Este es el **renderizado** en el navegador
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-07.png)
 
+## Ejercicio 1
+
+Dado el siguiente documento **HTML**:
+
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Regla 5</title>
+    <link rel="stylesheet" href="Ej-01.css">
+  </head>
+
+  <body>
+    <h3 id="unico">Soy único</h3>
+    <h1 class="resaltado">Ola ke ase</h1>
+    <h2 class="resaltado"> css o ke ase</h2>
+    <p>De qué color soy?</p>
+  </body>
+</html>
+```
+Y dada esta **hoja de estilo**
+
+```css
+#unico {
+  color: red;
+}
+
+.resaltado {
+  color: orange;
+}
+
+p {
+  color: blue;
+}
+```
+
+¿En qué colores aparecen los textos en la web?
+
+### Solución
+
+El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. Su estilo lo determina el selector de clase **.resaltado**. Por tanto los encabezados **h1** y **h2** salen en color **naranja**.  Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-1.png)
+
 # Reglas de aplicación del estilo
 
 A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. Es importante conocerlas

@@ -372,7 +372,7 @@ p {
 
 ¿En qué colores aparecen los textos en la web?
 
-### Solución
+### Solución al ejercicio 1
 
 El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. Su estilo lo determina el selector de clase **.resaltado**. Por tanto los encabezados **h1** y **h2** salen en color **naranja**.  Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**
 

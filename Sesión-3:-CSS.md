@@ -326,6 +326,57 @@ Este es el **renderizado** en el navegador
 
 # Reglas de aplicación del estilo
 
+A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. Es importante conocerlas
+
+## Regla 1: El último será el primero
+
+Cuando se aplican valores **contradictorios** a la misma propiedad de un elemento, el **último estilo** definido es el que prevalece. En este ejemplo se están aplicando los **colores azul** y **verde** a un **mismo párrafo**. ¿Cual prevalece?
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Regla 1</title>
+    <link rel="stylesheet" href="R1.css">
+  </head>
+
+  <body>
+    <h1>Encabezado H1</h1>
+
+    <!-- Prueba de la Regla 1 -->
+    <!-- Que estilo gana? -->
+    <!-- R1: El último será el primero -->
+    <p style="color:blue; color:green">Párrafo</p>
+  </body>
+</html>
+```
+Aplicando la regla 1, será el color verde. Siempre gana el último definido
+
+Lo mismo ocurre en las **hojas de estilo**. Si aplicamos esta hoja al código anterior, que define dos colores diferentes para el encabezado h1, prevalece el color definido en la **última regla**:
+
+```css
+/* R1: El último será el primero */
+
+/* Se define el color del texto para etiquetas h1 */
+h1 {
+  color: green;
+}
+
+/* Se define otro color del testo para etiquetas h1
+   Hay contradiccion entre las dos relas
+   ¿Cual gana? */
+h1 {
+  color: orange;
+}
+
+/* Aplicando la regla R1, el color de h1 es naranja */
+```
+
+Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
+
+(Foto)
+
 (TODO)
 
 # Modelo de caja

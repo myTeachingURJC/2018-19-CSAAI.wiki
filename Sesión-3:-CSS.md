@@ -655,6 +655,15 @@ determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **
 
 ### Solución ejercicio 2
 
+El texto **P1** está dentro de una **etiqueta p**, cuyo estilo está definido en la hoja de estilos (azul). Pero por otro lado estamos definiendo su estilo dentro de la **propia etiqueta**: rojo. Aplicando la regla R1, gana el color rojo. **P1 sale en rojo**
+
+El texto **P2** está dentro otra etiqueta p, que le asigna el color azul. Pero por otro lado el selector #quien le asigna el color naranja. ¿Quién gana? Aplicando la regla 5, gana el selector #quien. **P2 sale en naranja**
+
+El texto **P2** es otra etiqueta p, por lo que se le asigna el color azul. Pero también pertenece a la clase "cual", cuyo color lo define el **selector .cual**, es el verde. Aplicando la regla 5, gana el selector de clase. **P3 sale en verde**
+
+Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está definido sin contradicciones. Sólo se aplica ese estilo. **P4 sale en azul**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-2.png)
 
 (TODO)
 

@@ -420,6 +420,43 @@ El **resultado** obtenido es este: El párrafo será azul
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-2.png)
 
+## Regla 3: El que no tiene, hereda
+
+Si **NO** está definido un **estilo de un elmeento**, lo **heredará** del elemento que lo contiene. En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Regla 3</title>
+    <link rel="stylesheet" href="R3.css">
+  </head>
+
+  <body>
+    <div>
+      <p>Párrafo. ¿De qué color soy?</p>
+    </div>
+  </body>
+</html>
+```
+
+Esta es la **hoja de estilo** aplicada. El párrafono no tiene estilo definido. Tampoco el bloque div. Pero el cuerpo sí
+
+```css
+/* R3: El que no tiene hereda */
+
+/* Color del texto de los elementos del cuerpo */
+body {
+  color: green;
+}
+
+```
+
+El color de la letra del párrafo será **verde**, porque al no tener estilo propio lo herede de sus contenedores
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-3.png)
+
 
 (TODO)
 

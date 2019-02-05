@@ -599,6 +599,9 @@ Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase*
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-5.png)
 
+## Ejercicio 2
+
+
 
 (TODO)
 

@@ -27,6 +27,7 @@
   * [Regla 4: El que no tiene hereda del más cercano](#regla-4-el-que-no-tiene-hereda-del-m%C3%A1s-cercano)
   * [Regla 5: Primero yo, luego mi clase y luego el resto](#regla-5-primero-yo-luego-mi-clase-y-luego-el-resto)
   * [Ejercicio 2](#ejercicio-2)
+    * [Solución al ejercicio 2](#soluci%C3%B3n-ejercicio-2)
 * [Modelo de caja](#modelo-de-caja)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

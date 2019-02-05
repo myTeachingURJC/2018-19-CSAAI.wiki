@@ -665,6 +665,10 @@ Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está de
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-2.png)
 
+Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo que se hereda de su contenedor más próximo, que en este caso es el bloque DIV. El color de **P4** será por tanto **amarillo**
+
+Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpor, que es rosa. **P4 saldrá en rosa**
+
 (TODO)
 
 # Modelo de caja

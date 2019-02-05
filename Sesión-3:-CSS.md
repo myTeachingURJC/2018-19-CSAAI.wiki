@@ -459,6 +459,50 @@ El color de la letra del párrafo será **verde**, porque al no tener estilo pro
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-3.png)
 
 
+## Regla 4: El que no tiene hereda del más cercano
+
+Si un elemento **NO** tiene un estilo definido, lo **hereda del elemento superior más cercano** que  lo contiene, y que sí tiene estilo definido
+
+Usamos la misma estructura del ejemplo anterior: un **párrafo** dentro de un **bloque div** que a su vez está dentro del **cuerpo**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Regla 4</title>
+    <link rel="stylesheet" href="R4.css">
+  </head>
+
+  <body>
+    <div>
+      <p>Párrafo. ¿De qué color soy?</p>
+    </div>
+  </body>
+</html>
+``` 
+
+Aplicamos esta **hoja de estilo**. Ahora el **bloque div sí tiene estilo definido**, por tanto se heredará de él (y no del cuerpo como en el ejemplo anterior)
+
+```css
+/* R4: El que no tiene hereda del más cercano */
+
+div {
+  color: orange;
+}
+
+/* Color del texto de los elementos del cuerpo */
+body {
+  color: green;
+}
+```
+
+El **resultado** es este:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-4.png)
+
+## Regla 5: Primero yo, luego mi clase y luego el resto
+
 (TODO)
 
 # Modelo de caja

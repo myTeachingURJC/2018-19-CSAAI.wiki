@@ -3,6 +3,7 @@
 # Sesión 3: CSS
 
 * **Tiempo**: 50min + 50min
+* **Objetivos**: Aprender los conceptos básicos de estilo, usando el estándar CSS, para empezar a practicarlo en el laboratorio
 
 ## Contenido
 

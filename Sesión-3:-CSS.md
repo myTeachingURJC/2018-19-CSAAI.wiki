@@ -669,8 +669,6 @@ Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo
 
 Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
 
-(TODO)
-
 # Modelo de caja
 
 (TODO)

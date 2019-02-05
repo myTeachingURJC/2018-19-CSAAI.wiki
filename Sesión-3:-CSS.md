@@ -602,6 +602,57 @@ Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase*
 
 ## Ejercicio 2
 
+Dado el siguiente **código HTML**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="Ej-02.css">
+  </head>
+
+  <body>
+    <div>
+      <p style="color:red;">P1</p>
+      <p id="quien">P2</p>
+      <p class="cual">P3</p>
+      <p>P4</p>
+    </div>
+  </body>
+</html>
+```
+
+al que se le aplica la siguiente hoja de estilos:
+
+```css
+#quien {
+  color: orange;
+}
+
+.cual {
+  color: green;
+}
+
+/* Regla de estilo 1 */
+p {
+  color: blue;
+}
+
+/* Regla de estilo 2 */
+div {
+  color: yellow;
+}
+
+body {
+  color: pink;
+}
+```
+
+determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. ¿Cual sería el color de P4 si se elimina la regla de estilo 1?. ¿Cuál sería el color de P4 si se eliminan las reglas de estilo 1 y 2?
+
+### Solución ejercicio 2
 
 
 (TODO)

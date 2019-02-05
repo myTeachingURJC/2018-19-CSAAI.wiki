@@ -625,7 +625,7 @@ Dado el siguiente **código HTML**:
 </html>
 ```
 
-al que se le aplica la siguiente hoja de estilos:
+al que se le aplica la siguiente **hoja de estilo**:
 
 ```css
 #quien {

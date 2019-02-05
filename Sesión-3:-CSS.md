@@ -667,7 +667,7 @@ Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está de
 
 Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo que se hereda de su contenedor más próximo, que en este caso es el bloque DIV. El color de **P4** será por tanto **amarillo**
 
-Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpor, que es rosa. **P4 saldrá en rosa**
+Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
 
 (TODO)
 

@@ -19,6 +19,7 @@
     * [Selección de un grupo](#selecci%C3%B3n-de-un-grupo)
 * [Reglas de aplicación del estilo](#reglas-de-aplicaci%C3%B3n-del-estilo)
   * [Regla 1: El último será el primero](#regla-1-el-%C3%BAltimo-ser%C3%A1-el-primero)
+  * [Regla 2: Inline es INmodificable](#regla-2-inline-es-inmodificable)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

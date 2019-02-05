@@ -21,6 +21,7 @@
   * [Regla 1: El último será el primero](#regla-1-el-%C3%BAltimo-ser%C3%A1-el-primero)
   * [Regla 2: Inline es INmodificable](#regla-2-inline-es-inmodificable)
   * [Regla 3: El que no tiene, hereda](#regla-3-el-que-no-tiene-hereda)
+  * [Regla 4: El que no tiene hereda del más cercano](#regla-4-el-que-no-tiene-hereda-del-m%C3%A1s-cercano)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

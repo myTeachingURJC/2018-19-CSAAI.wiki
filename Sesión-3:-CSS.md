@@ -376,7 +376,9 @@ h1 {
 
 Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
-(Foto)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-1.png)
+
+
 
 (TODO)
 

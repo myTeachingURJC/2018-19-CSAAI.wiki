@@ -39,7 +39,7 @@
 
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/))
 * [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
-* [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente) (Repositorio pendiente)
+* [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente)
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/))
 * [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/))

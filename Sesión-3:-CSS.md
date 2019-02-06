@@ -851,8 +851,29 @@ Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toc
 
 ## Dando margen a los párrafos
 
+Ya por último vamos a dar un valor de 10px a los márgenes de los párrafos, para que sus bordes no se toquen:
 
-(TODO)
+```css
+/* Propiedades de la caja del cuerpo */
+body {
+  padding: 5px;  /* relleno */
+  margin: 10px;  /* Margen */
+  border: solid;
+  border-color: red;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 10px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
+
+El **renderizado** queda de la siguiente manera:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-08.png)
 
 ## Más sobre el modelo de caja
 

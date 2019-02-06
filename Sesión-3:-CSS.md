@@ -675,7 +675,11 @@ Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlo
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-01.png)
 
-Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores. Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
+Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
+
+## Activando el borde
+
+ Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
 
 ```html
 <!DOCTYPE html>
@@ -739,6 +743,8 @@ Modificamos el **HTML** para incluir un párrafo adicional, que se colocará deb
 Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-03.png)
+
+
 
 (TODO)
 

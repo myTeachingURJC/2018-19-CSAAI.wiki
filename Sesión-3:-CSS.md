@@ -715,6 +715,10 @@ p {
 }
 ```
 
+Este es el aspecto al **renderizarlo**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-02.png)
+
 (TODO)
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
@@ -741,6 +745,7 @@ p {
   clear: both;
 }
 ```
+
 
 
 

@@ -825,12 +825,37 @@ Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el ro
 
 ## Dando relleno al cuerpo
 
+Ahora añadimos relleno al cuerpo. La hoja de estilo queda:
+
+```css
+/* Propiedades de la caja del cuerpo */
+body {
+  padding: 5px;  /* relleno */
+  margin: 10px;  /* Margen */
+  border: solid;
+  border-color: red;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 0px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
+Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toca a los azules de los párrafos. Aunque todavía los azules sí se tocan entre sí (porque no tienen margen)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-07.png)
+
+## Danto relleno a los párrafos
+
+
 (TODO)
 
-(Dando relleno al cuerpo)  
-(Dando márgenes a los párrafos)
+## Más sobre el modelo de caja
 
-* [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
+En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**
 
 # Diseo de la página (layout)
 

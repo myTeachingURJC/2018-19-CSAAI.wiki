@@ -675,6 +675,8 @@ Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlo
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-01.png)
 
+Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
+
 (TODO)
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)

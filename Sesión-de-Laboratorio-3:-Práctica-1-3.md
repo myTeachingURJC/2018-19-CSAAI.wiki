@@ -6,7 +6,13 @@
   * Practicar con los estilos (css)
   * Aplicar el estilo a nuestro CV
 
-#
+## Actividades guiadas
+
+(TODO)
+
+## Actividades NO guiadas
+
+  * Seguir practicando con **css** usando los [tutoriales de W3School](https://www.w3schools.com/css/default.asp)
 
 # Autor
 

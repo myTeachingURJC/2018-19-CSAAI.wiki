@@ -8,7 +8,17 @@
 
 ## Actividades guiadas
 
-(TODO)
+**Guión** para el profesor:
+
+* Practicar con el modelo de caja. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
+  * Escenario inicial: un párrafo dentro del cuerpo, con todo desactivado
+  * Activar el borde del párrafo
+  * Añadir relleno
+  * Activar el borde del cuerpo
+  * Dar margen al cuerpo
+  * Dar relleno al cuerpo
+  * Dar márgenes a los párrafos
+* 
 
 ## Actividades NO guiadas
 

@@ -715,7 +715,7 @@ p {
 }
 ```
 
-Este es el aspecto al **renderizarlo**
+Este es el aspecto al **renderizarlo**. El **borde** está tocando las paredes del navegador porque no hemos puesto margen. Y el texto interior está lo más cerca posible del borde
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-02.png)
 

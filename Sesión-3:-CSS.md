@@ -765,6 +765,10 @@ p {
   border-color: blue;
 }
 ```
+Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos está **más alejado** de los bordes
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-04.png)
+
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
 

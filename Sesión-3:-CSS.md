@@ -796,6 +796,13 @@ Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-05.png)
 
+## Dando margen al cuerpo
+
+(TODO)
+
+(Dando relleno al cuerpo)  
+(Dando márgenes a los párrafos)
+
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
 
 # Diseo de la página (layout)

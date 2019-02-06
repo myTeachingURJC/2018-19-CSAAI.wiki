@@ -769,6 +769,27 @@ Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-04.png)
 
+## Activando el borde del cuerpo
+
+El **cuerpo** es otro elemento html, que también se representa con el **modelo de caja**. Modificamos el estilo para hacer **visible el borde del cuerpo**, y le damos el **color rojo** para resaltarlo
+
+```css
+/* Propiedades de la caja del cuerpo */
+body {
+  padding: 0px;
+  margin: 0px;
+  border: solid;
+  border-color: red;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 0px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
 

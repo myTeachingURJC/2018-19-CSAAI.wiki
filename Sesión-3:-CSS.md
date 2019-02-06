@@ -691,6 +691,29 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
 </html>
 ```
 
+En la **hoja de estilo** ponemos a cero las propiedades de la **caja del cuerpo**: margen 0, relleno 0 y borde deshabilitado. Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo
+
+```css
+/* Ponemos a cero todas las propiedades del cuerpo */
+/* Sin marge, sin relleno y sin borde              */
+body {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+/*  Propiedades de la caja del párrafo
+    Ponemos todo a cero, pero activamos el borde
+    para verlo. Y lo ponemos de color azul
+*/
+p {
+  margin: 0px;
+  padding:0px;
+  border:solid;
+  border-color: blue;
+}
+```
+
 (TODO)
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
@@ -718,28 +741,7 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
 }
 ```
 
-En la **hoja de estilo** ponemos a cero las propiedades de la **caja del cuerpo**: margen 0, relleno 0 y borde deshabilitado. Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo
 
-```css
-/* Ponemos a cero todas las propiedades del cuerpo */
-/* Sin marge, sin relleno y sin borde              */
-body {
-  padding: 0px;
-  margin: 0px;
-  border: none;
-}
-
-/*  Propiedades de la caja del párrafo
-    Ponemos todo a cero, pero activamos el borde
-    para verlo. Y lo ponemos de color azul
-*/
-p {
-  margin: 0px;
-  padding:0px;
-  border:solid;
-  border-color: blue;
-}
-```
 
 # El rincón friki
 

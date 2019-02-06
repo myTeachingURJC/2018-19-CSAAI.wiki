@@ -675,7 +675,21 @@ Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlo
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-01.png)
 
-Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
+Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores. Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Test</title>
+    <link rel="stylesheet" type="text/css" href="box-test1.css">
+  </head>
+  <body>
+  <p>Esudiando el modelo de caja de un párrafo</p>
+  </body>
+</html>
+```
 
 (TODO)
 

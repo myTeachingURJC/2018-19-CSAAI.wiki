@@ -673,6 +673,7 @@ Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del 
 
 Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-01.png)
 
 (TODO)
 

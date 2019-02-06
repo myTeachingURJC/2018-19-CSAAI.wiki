@@ -31,6 +31,7 @@
 * [Modelo de caja](#modelo-de-caja)
   * [Activando el borde](#activando-el-borde)
   * [Añadiendo relleno](#a%C3%B1adiendo-relleno)
+  * [Activando el borde del cuerpo](#activando-el-borde-del-cuerpo)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

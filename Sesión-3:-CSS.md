@@ -848,7 +848,7 @@ Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toc
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-07.png)
 
-## Danto relleno a los párrafos
+## Dando relleno a los párrafos
 
 
 (TODO)

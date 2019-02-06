@@ -30,6 +30,7 @@
     * [Solución al ejercicio 2](#soluci%C3%B3n-ejercicio-2)
 * [Modelo de caja](#modelo-de-caja)
   * [Activando el borde](#activando-el-borde)
+  * [Añadiendo relleno](#a%C3%B1adiendo-relleno)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

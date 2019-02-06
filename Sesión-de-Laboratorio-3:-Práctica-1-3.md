@@ -10,7 +10,7 @@
 
 **Guión** para el profesor:
 
-* Practicar con el modelo de caja. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
+* Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
   * Escenario inicial: un párrafo dentro del cuerpo, con todo desactivado
   * Activar el borde del párrafo
   * Añadir relleno
@@ -18,7 +18,7 @@
   * Dar margen al cuerpo
   * Dar relleno al cuerpo
   * Dar márgenes a los párrafos
-* 
+* Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
 
 ## Actividades NO guiadas
 

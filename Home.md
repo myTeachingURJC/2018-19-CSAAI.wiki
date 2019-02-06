@@ -19,8 +19,8 @@
 
 ### Bloque II: Web cliente
 
-* **Tema 3**. HTML5
-* **Tema 4**. CSS
+* **Tema 3**. [HTML5](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML)
+* **Tema 4**. [CSS](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS)
 * **Tema 5**. Javascript
 * **Tema 6**. Elementos de audio y vídeo
 

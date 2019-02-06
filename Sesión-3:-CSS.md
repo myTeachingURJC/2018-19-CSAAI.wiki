@@ -682,7 +682,8 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Test</title>
+    <title>harset="utf-8">
+    <title>Modelo de caja del párrafo</title>
     <link rel="stylesheet" type="text/css" href="box-test1.css">
   </head>
   <body>

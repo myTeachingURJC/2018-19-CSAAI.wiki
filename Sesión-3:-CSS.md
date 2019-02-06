@@ -687,7 +687,7 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
     <link rel="stylesheet" type="text/css" href="box-test1.css">
   </head>
   <body>
-  <p>Esudiando el modelo de caja de un párrafo</p>
+  <p>Estudiando el modelo de caja de un párrafo</p>
   </body>
 </html>
 ```

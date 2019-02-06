@@ -23,6 +23,7 @@
 ## Actividades NO guiadas
 
   * Seguir practicando con **css** usando los [tutoriales de W3School](https://www.w3schools.com/css/default.asp)
+  * Para el **diseño del cv** mirar esta parte del tutorial: [Layout](https://www.w3schools.com/css/css_website_layout.asp)
 
 # Autor
 

@@ -33,6 +33,7 @@
   * [Añadiendo relleno](#a%C3%B1adiendo-relleno)
   * [Activando el borde del cuerpo](#activando-el-borde-del-cuerpo)
   * [Dando margen al cuerpo](#dando-margen-al-cuerpo)
+  * [Dando relleno al cuerpo](#dando-relleno-al-cuerpo)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

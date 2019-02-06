@@ -880,7 +880,7 @@ El **renderizado** queda de la siguiente manera:
 
 En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**
 
-# Diseo de la página (layout)
+# Diseño de la página (layout)
 
 (TODO)
 * [Float](https://www.w3schools.com/css/css_float.asp)

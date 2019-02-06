@@ -748,7 +748,23 @@ Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
 
 ## Añadiendo relleno
 
-(TODO)
+Modificamos el **estilo** del párrafo para incluir un **relleno de 10 píxeles**:
+
+```css
+body {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 0px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
 

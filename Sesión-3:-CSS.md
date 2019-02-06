@@ -719,6 +719,27 @@ Este es el aspecto al **renderizarlo**. El **borde** está tocando las paredes d
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-02.png)
 
+Modificamos el **HTML** para incluir un párrafo adicional, que se colocará debajo del anterior
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Modelo de caja del párrafo</title>
+    <link rel="stylesheet" type="text/css" href="box-test2.css">
+  </head>
+  <body>
+  <p>Estudiando el modelo de caja de un párrafo</p>
+  <p>Este es otro párrafo, que se coloca debajo del anterior</p>
+  </body>
+</html>
+
+```
+Como no los **márgenes están a 0**, los bordes de ambos párrafos se tocan
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-03.png)
+
 (TODO)
 
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)

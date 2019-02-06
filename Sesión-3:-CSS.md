@@ -792,6 +792,10 @@ p {
 }
 ```
 
+Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las paredes de la ventana del navegador y a los bordes azules de los párrafos
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-05.png)
+
 * [Box model](https://www.w3schools.com/css/css_boxmodel.asp)
 
 # Diseo de la página (layout)

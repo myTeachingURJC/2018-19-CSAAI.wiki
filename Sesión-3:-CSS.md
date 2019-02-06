@@ -36,7 +36,7 @@
   * [Dando relleno al cuerpo](#dando-relleno-al-cuerpo)
   * [Dando margen a los párrafos](#dando-margen-a-los-p%C3%A1rrafos)
   * [Más sobre el modelo de caja](#m%C3%A1s-sobre-el-modelo-de-caja)
-* (TODO)
+* [Diseño de la página (layout)](#dise%C3%B1o-de-la-p%C3%A1gina-layout)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)

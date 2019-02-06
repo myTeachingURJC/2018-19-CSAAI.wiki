@@ -13,3 +13,4 @@
 
 [L0: Práctica 1-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Pr%C3%A1ctica-1-1)  
 [L1: Práctica 1-2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-2:-Pr%C3%A1ctica-1-2)
+[L2: Práctica 1-3](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-3:-Pr%C3%A1ctica-1-3)

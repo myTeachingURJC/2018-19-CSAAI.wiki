@@ -799,6 +799,31 @@ Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las
 
 ## Dando margen al cuerpo
 
+El borde rojo del cuerpo lo **separamos** de las pareces de la ventana del navegador dando valores al **margen**. Modificamos la **hoja de estilo**:
+
+```css
+/* Propiedades de la caja del cuerpo */
+body {
+  padding: 0px;
+  margin: 10px;  /* Margen */
+  border: solid;
+  border-color: red;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 0px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
+Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el rojo ya no toca a los del navegador
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-06.png)
+
+## Dando relleno al cuerpo
+
 (TODO)
 
 (Dando relleno al cuerpo)  

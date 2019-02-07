@@ -1,0 +1,24 @@
+# CSS
+
+## Diseño de la página (layout)
+
+(TODO)
+* [Float](https://www.w3schools.com/css/css_float.asp)
+* [Layout](https://www.w3schools.com/css/css_website_layout.asp)
+
+```css
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+```

@@ -61,6 +61,7 @@
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/))
 * [Alejandro Núñez Dóniga](https://github.com/anunezd) ([CV](https://anunezd.github.io/2018-19-CSAAI-mi-CV/))
 * [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/))
+* [Jose Manuel Barja](https://github.com/josemanuelbarja) ([CV](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-CV/))
 
 # Autor
 

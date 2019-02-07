@@ -60,7 +60,7 @@
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/))
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/))
 * [Alejandro Núñez Dóniga](https://github.com/anunezd) ([CV](https://anunezd.github.io/2018-19-CSAAI-mi-CV/))
-* [Pedro Magaña Torres](https://github.com/anunezd/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/))
+* [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/))
 
 # Autor
 

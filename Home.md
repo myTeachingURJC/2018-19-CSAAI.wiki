@@ -58,6 +58,7 @@
 * [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/))
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/))
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/))
+* [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/))
 
 # Autor
 

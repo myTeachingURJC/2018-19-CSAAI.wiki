@@ -16,7 +16,7 @@ La calculadora deberá tener al menos tres ficheros: uno con el HTML, otro con e
 
 * Lectura de un botón, y muestra de su valor en consola
 * Lectura del botón y muestra su valor en un párrafo (u otro elemento)
-
+* [Utilizar los tutoriales de W3school](https://www.w3schools.com/js/)
 
 # Autor
 

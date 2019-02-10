@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/Portada/Portada.png)
 
 # Sesión 4: Javascript
 

@@ -16,8 +16,9 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+## Guión para el profesor
 
+(TODO)
 
 
 # El rincón friki

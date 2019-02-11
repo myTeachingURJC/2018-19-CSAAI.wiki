@@ -47,12 +47,13 @@ En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte de
 
 El programa **hola mundo** en Javascript es el siguiente:
 
-```
+```javascript
 console.log("¡¡Hola Mundo!!")
 ```
 
-Al ejecutarlo muestra el mensaje "¡¡Hola mundo!!" en la consola del navegador
+Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**. Esto nos abre una console con el **intérprete de Javascript** listo. Hay podemos escribir nuestro código javascript para probarlo
 
+(Animación)
 
 (TODO)
 

@@ -9,6 +9,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Usos de Javascript](#usos-de-javascript)
+* [JS en el cliente](#js-en-el-cliente)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

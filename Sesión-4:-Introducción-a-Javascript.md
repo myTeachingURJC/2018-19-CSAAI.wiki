@@ -282,7 +282,54 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediento a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [https://es.wikipedia.org/wiki/Document_Object_Model](DOM): **Modelo de Objetos del documento**
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**
+
+### Ejemplo 1: Leyendo un párrafo
+
+Partimos de este **fichero HTML** donde hay un párrafo identificado como "test". Vamos a leerlo desde javascript
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 1</title>
+    <!-- Código javascript -->
+    <script src="ejemplo-1.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="test">Esto es un párrafo de prueba</p>
+  </body>
+</html>
+```
+
+El **nodo raiz** del documento HTML es el objeto **document**, que tiene una serie de **propiedades** y **métodos** que podemos usar para navegar por los elemento HTML, leerlos y modificarlos. Para localizar el párrafo identificado como **"test"** usamos el método **getElementById('test')**. El texto contenido en un elemento HTML es accesible mediante la **propiedad innerHTML**
+
+Este es el código **javascript** de ejemplo, que se invoca una vez cargada la página. Lo primero que hacemos es **localizar** el párrafo test, y luego **imprimimos su texto**
+
+```javascript
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  //-- Leer el párrafo identificado como test
+  test = document.getElementById('test')
+
+  //-- Mostrar en la consola el contenido del párrafo
+  //-- (es la propiedad innerHTML)
+  console.log("Párrafo test leido. Dice:")
+  console.log(test.innerHTML)
+}
+```
+
+Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-09.png)
+
+Efectivamente, al ejecutarse el código javascript, ha impreso en la consolalo mismo que había en el párrafo en el HTML
 
 (TODO)
 

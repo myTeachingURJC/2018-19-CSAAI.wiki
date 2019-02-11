@@ -131,6 +131,10 @@ Al **ejecutarlo** y abrir la **consola** vemos esto
 
 Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javacript en un fichero separado
 
+#### Javascript en un fichero externo
+
+
+
 (TODO)
 
 

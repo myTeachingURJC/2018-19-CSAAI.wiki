@@ -166,7 +166,7 @@ Al **ejecutarlo** y ver la **consola** obtenemos lo siguinte
 
 ### Punto de entrada al cargar la página: main
 
-Para evitar problemas, conviene que nuestro **código javascript** se **ejecute** una vez que se ha **cargado** la página. Esto lo logramos haciendo que se llame a una **función de nuestro código** cuando ocurre el **evento load**, que indica que la página ya está cargada. Esta primera función de entrada la denominaremos **main()**, y la llamamos usando el atributo **onload** en la etiqueta **body**
+Para evitar problemas, conviene que nuestro **código javascript** se **ejecute** una vez que se **ha cargado la página**. Esto lo logramos haciendo que se llame a una **función de nuestro código** cuando ocurre el **evento load**, que indica que la página ya está cargada. Esta primera función de entrada la denominaremos **main()**, y la llamamos usando el atributo **onload** en la etiqueta **body**
 
 ```html
 <!DOCTYPE html>

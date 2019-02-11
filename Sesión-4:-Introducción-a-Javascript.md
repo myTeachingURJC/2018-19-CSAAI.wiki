@@ -11,6 +11,7 @@
 * [Usos de Javascript](#usos-de-javascript)
 * [JS en el cliente](#js-en-el-cliente)
   * [Programa hola mundo](#programa-hola-mundo)
+  * [Ejecutando JS desde nuestros documentos HTML](#ejecutando-js-desde-nuestros-documentos-html)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

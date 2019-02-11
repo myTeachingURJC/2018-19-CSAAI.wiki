@@ -60,6 +60,7 @@ Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escri
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-02.png)
 
+### Ejecutando JS desde nuestros documentos HTML
 
 (TODO)
 

@@ -92,6 +92,13 @@ Esto significa que cada vez que se genere el **evento click** sobre este **párr
 
 Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
 
+Para probarlo lo **abrimos en el navegador**, y sacamos la **consola**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-03.png)
+
+Al hacer **click** sobre el párrafo y sobre el enlace obtenemos los mensajes en la consola
+
+(Animación)
 
 (TODO)
 

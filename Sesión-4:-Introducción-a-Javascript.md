@@ -51,9 +51,14 @@ El programa **hola mundo** en Javascript es el siguiente:
 console.log("¡¡Hola Mundo!!")
 ```
 
-Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**. Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escribimos nuestro código javascript para probarlo
+Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
 
-(Animación)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-01.gif)
+
+Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escribimos nuestro código javascript para probarlo
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-02.png)
+
 
 (TODO)
 

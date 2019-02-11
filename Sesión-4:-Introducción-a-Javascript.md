@@ -40,6 +40,8 @@ Los **usos** son:
 
 ## JS en el cliente
 
+En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**
+
 (TODO)
 
 

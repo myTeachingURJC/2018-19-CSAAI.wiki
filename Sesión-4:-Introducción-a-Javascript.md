@@ -332,6 +332,74 @@ Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
 
 Efectivamente, al ejecutarse el código javascript, ha impreso en la consolalo mismo que había en el párrafo en el HTML
 
+## Eventos
+
+Javascript es un **lenguaje orientado a eventos**, pensado para **ejecutar acciones** cada vez que ocurren cosas, como un click del ratón, la pulsación de una tecla, la carga de una página, etc
+
+Las funciones que atienden a esos eventos se denominan **manejadores**. Los elementos HTML tiene unos atributos para definir estos manejadores. Ya conocemos dos: **onclick** y **onload**
+
+### Ejemplo 2: Detectando un click
+
+Vamos a **configurar un manejador** para que cada vez que se haga **click** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. El **código HTML** es el siguiente (es similar al del ejemplo 1)
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 2</title>
+    <!-- Código javascript -->
+    <script src="ejemplo-2.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="test">Esto es un párrafo de prueba</p>
+  </body>
+</html>
+```
+El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador
+
+```javascript
+//-- Manejador del evento click sobre el párrafo test
+//-- Cada vez aue se hace click en el se invoca a esta funcion
+function manejador_parrafo()
+{
+  console.log("Click sobre el párrafo...")
+}
+
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("En función main()...")
+
+  //-- Leer el párrafo identificado como test
+  test = document.getElementById('test')
+
+  //-- Configurar el manejador para el evento de
+  //-- pulsación de botón: que se ejecute la
+  //-- funcion manejador_parrafo()
+  test.onclick = manejador_parrafo;
+
+}
+```
+**FIJATE** en la línea:
+
+```javascript
+test.onclick = manejador_parrafo;
+```
+Estamos usando la **función manejador_parrafo** como un **objeto**, y por eso NO usamos manejador_parrafo() con los paréntesis al final. Si se ponen los paréntesis lo que se hace es llamar a la función primero y asignar a onclick el valor devuelto por ella. Es un **ERROR MUY COMUN**
+
+Lo **ejecutamos** en el navegador y **abrimos la consola**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-10.png)
+
+En esta **animación** lo vemos en funcionamiento. Se hace un click **4 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
+
+(Animacionn)
+
 (TODO)
 
 

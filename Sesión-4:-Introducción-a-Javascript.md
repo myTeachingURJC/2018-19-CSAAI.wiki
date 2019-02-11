@@ -17,6 +17,7 @@
     * [Javascript en un fichero externo](#javascript-en-un-fichero-externo)
   * [Punto de entrada al cargar la página: main()](#punto-de-entrada-al-cargar-la-p%C3%A1gina-main)
   * [Plantilla para nuestros proyectos](#plantilla-para-nuestros-proyectos)
+* [Accediendo a los elementos HTML](#accediento-a-los-elementos-html)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

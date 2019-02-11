@@ -282,6 +282,8 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediento a los elementos HTML
 
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [https://es.wikipedia.org/wiki/Document_Object_Model](DOM): **Modelo de Objetos del documento**
+
 (TODO)
 
 

@@ -105,7 +105,31 @@ Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACER
 
 El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas **<script>** y **</script>**. En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Hello-02</title>
+  </head>
+  <body>
+    <p>Esto es un párrafo</p>
 
+    <!-- Aquí ponemos el código javascript -->
+    <script>
+      console.log("Mensaje 1....")
+      console.log("Mensaje 2....")
+      //-- Resto de código javascript...
+    </script>
+
+  </body>
+</html>
+```
+Al **ejecutarlo** y abrir la **consola** vemos esto
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-05.png)
+
+Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javacript en un fichero separado
 
 (TODO)
 

@@ -404,6 +404,8 @@ En esta **animación** lo vemos en funcionamiento. Se hace un click **4 veces**.
 
 Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo
 
+### Ejemplo 3: Manejador compacto
+
 (TODO)
 
 

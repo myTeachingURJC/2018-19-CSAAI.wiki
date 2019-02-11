@@ -244,7 +244,7 @@ Esta plantilla carga una **hoja de estilos** y un **código javascript** desde f
 
 El resto del fichero HTML lo haremos como hasta ahora: colocando etiquetas con sus identificadores **id** y agrupándolas en clases con **class**
 
-La hoja de estilos usada en la plantilla es esta:
+La **hoja de estilos** usada en la plantilla es esta:
 
 ```css
 body {
@@ -261,7 +261,7 @@ p {
 
 ```
 
-y el codigo javascript este:
+y el **codigo javascript** este:
 
 ```javascript
 

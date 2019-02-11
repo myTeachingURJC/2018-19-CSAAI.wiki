@@ -212,6 +212,73 @@ Lo **ejecutamos** y abrimos la **consola**:
 
 ### Plantilla para nuestros proyectos
 
+Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. La **plantilla HTML** es la siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Plantilla</title>
+
+    <!-- Hoja de estilo -->
+    <link rel="stylesheet" href="plantilla.css">
+
+    <!-- Código javascript -->
+    <script src="plantilla.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <h2>Proyecto plantilla</h2>
+    <p>Plantilla mínima para nuestros proyecos, que tendrán un fichero HTML,
+       uno CSS para la hoja de estilo, y otro para el código JS. Todos
+       por separado
+      </p>
+  </body>
+</html>
+```
+
+Esta plantilla carga una **hoja de estilos** y un **código javascript** desde ficheros exteriores. Llama a la **función main()** cuando ha terminado de cargar la página
+
+El resto del fichero HTML lo haremos como hasta ahora: colocando etiquetas con sus identificadores **id** y agrupándolas en clases con **class**
+
+La hoja de estilos usada en la plantilla es esta:
+
+```css
+body {
+  background-color: lightblue;
+}
+
+h2 {
+  color:blue;
+}
+
+p {
+  color: green;
+}
+
+```
+
+y el codigo javascript este:
+
+```javascript
+
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("Aquí comienza tu código JS...")
+  console.log("¡Que comiencen los juegos del JS!")
+}
+
+```
+
+Al **ejecutarlo** en el navegador y **abrir** la consola** vemos estos:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-08.png)
+
 (TODO)
 
 

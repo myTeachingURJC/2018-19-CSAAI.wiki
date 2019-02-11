@@ -13,7 +13,7 @@
   * [Programa hola mundo](#programa-hola-mundo)
   * [Ejecutando JS desde nuestros documentos HTML](#ejecutando-js-desde-nuestros-documentos-html)
     * [Desde las etiquetas HTML](#desde-las-etiquetas-html)
-    * [Usando la etiqueta script](#usando-la-etiqueta-script)
+    * [Usando la etiqueta <script>](#usando-la-etiqueta-script)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

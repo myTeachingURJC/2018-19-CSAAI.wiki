@@ -63,6 +63,27 @@ Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escri
 
 ### Ejecutando JS desde nuestros documentos HTML
 
+Existen **tres formas** de enlazar nuestro código javascript con el HTML
+
+#### Desde las etiquetas HTML
+
+El código javascript lo podemos empotrar directamente en las etiquetas HTML. Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **click** de ratón (onclick).  Por otro lado podemos ejecutarlo al **pinchar sobre un enlace**. En este documento se muestran ambas posibilidades:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Hello-01</title>
+  </head>
+  <body>
+    <p onclick="console.log('Pulsado sobre Párrafo')">Haz click aquí....</p>
+    <a href="javascript:console.log('Pulsado sobre enlace')">Haz click aqui....</a>
+  </body>
+</html>
+```
+
+
 (TODO)
 
 

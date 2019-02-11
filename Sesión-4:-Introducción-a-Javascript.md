@@ -209,7 +209,7 @@ Lo **ejecutamos** y abrimos la **consola**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-07.png)
 
-
+### Plantilla para nuestros proyectos
 
 (TODO)
 

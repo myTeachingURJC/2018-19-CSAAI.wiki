@@ -134,7 +134,34 @@ Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** col
 
 #### Javascript en un fichero externo
 
+Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamjos el **atributo src** de la etiqueta <script> para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **hello-03.js**
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Hello-03</title>
+    <script src="hello-03.js"></script>
+  </head>
+  <body>
+    <p>Esto es un párrafo del ejemplo 3</p>
+  </body>
+</html>
+```
+
+El **código javascript** es el siguiente:
+
+```javascript
+// Programa javascript fuera del HTML
+console.log("Estoy fuera del HTML")
+console.log("Se recomienda hacerlo así")
+console.log("-----")
+```
+
+Al **ejecutarlo** y ver la **consola** obtenemos lo siguinte
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-06.png)
 
 (TODO)
 

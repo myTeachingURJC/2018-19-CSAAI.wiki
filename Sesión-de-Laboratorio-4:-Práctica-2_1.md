@@ -6,7 +6,7 @@
 
 Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: suma, resta, producto y división, y el **botón de =** para calcular el resultado 
 
-Créate el repositorio **2018-19-CSAAI-mi-calculadora** y 
+Créate el repositorio **2018-19-CSAAI-mi-calculadora** y modifica sus propiedades para que pueda servir páginas web (igual que hiciste con la página del CV). La calculadora debe funcionar al conectarse a ese enlace (usa el index.html para la estructura)
 
 
 ## Actividades guiadas

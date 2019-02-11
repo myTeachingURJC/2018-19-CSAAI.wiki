@@ -15,6 +15,7 @@
     * [Desde las etiquetas HTML](#desde-las-etiquetas-html)
     * [Usando la etiqueta <script>](#usando-la-etiqueta-script)
     * [Javascript en un fichero externo](#javascript-en-un-fichero-externo)
+    * [Punto de entrada al cargar la página: main()](#punto-de-entrada-al-cargar-la-p%C3%A1gina-main)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

@@ -100,6 +100,10 @@ Al hacer **click** sobre el párrafo y sobre el enlace obtenemos los mensajes en
 
 Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
 
+
+#### Usando la etiqueta <script> 
+
+
 (TODO)
 
 

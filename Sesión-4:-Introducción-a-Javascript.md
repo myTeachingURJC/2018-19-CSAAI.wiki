@@ -21,6 +21,7 @@
   * [Ejemplo 1: Leyendo un párrafo](#ejemplo-1-leyendo-un-p%C3%A1rrafo)
 * [Eventos](#eventos)
   * [Ejemplo 2: Detectando un click](#ejemplo-2-detectando-un-click)
+  * [Ejemplo 3: Manejador compacto](#ejemplo-3-manejador-compacto)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

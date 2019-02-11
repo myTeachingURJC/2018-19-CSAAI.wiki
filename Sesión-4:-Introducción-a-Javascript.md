@@ -163,6 +163,53 @@ Al **ejecutarlo** y ver la **consola** obtenemos lo siguinte
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-06.png)
 
+### Punto de entrada al cargar la página: main
+
+Para evitar problemas, conviene que nuestro **código javascript** se **ejecute** una vez que se ha **cargado** la página. Esto lo logramos haciendo que se llame a una **función de nuestro código** cuando ocurre el **evento load**, que indica que la página ya está cargada. Esta primera función de entrada la denominaremos **main()**, y la llamamos usando el atributo **onload** en la etiqueta **body**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Main 1</title>
+    <!-- Código javascript -->
+    <script src="main-1.js"></script>
+  </head>
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p>Párrafo del ejemplo MAIN 1</p>
+  </body>
+</html>
+
+```
+
+Observa la siguiente línea. Es ahí donde enlazamos con el código en javascript: **nuestro punto de entrada**
+
+```
+<body onload="main()">
+```
+
+En el **fichero** javascript **externo** definimos la función **main()**
+
+```javascript
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("La página ya está cargada")
+  console.log("Ahora es seguro ejecutar el código js")
+}
+
+```
+
+Lo **ejecutamos** y abrimos la **consola**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-07.png)
+
+
+
 (TODO)
 
 

@@ -83,6 +83,14 @@ El código javascript lo podemos empotrar directamente en las etiquetas HTML. Po
   </body>
 </html>
 ```
+Dentro del cuerpo se han definido un **párrafo** y un **enlace**. En el párrafo se ha cambiado el valor del atributo **onclick**:
+
+```
+onclick="console.log('Pulsado sobre Párrafo')"
+```
+Esto significa que cada vez que se genere el **evento click** sobre este **párrafo**, se ejecutará el código javascript que está entrecomillado
+
+Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
 
 
 (TODO)

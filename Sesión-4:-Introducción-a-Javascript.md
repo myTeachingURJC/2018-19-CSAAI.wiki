@@ -38,6 +38,7 @@ Los **usos** son:
 * **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos)
 * **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
 
+## JS en el cliente
 
 (TODO)
 

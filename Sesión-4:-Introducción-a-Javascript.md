@@ -398,7 +398,9 @@ Lo **ejecutamos** en el navegador y **abrimos la consola**
 
 En esta **animación** lo vemos en funcionamiento. Se hace un click **4 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
 
-(Animacionn)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-11.gif)
+
+Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo
 
 (TODO)
 

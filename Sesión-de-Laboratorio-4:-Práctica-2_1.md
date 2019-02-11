@@ -1,7 +1,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 14-Febrero-2019
 * **Objetivos de la sesión**:
-  * 
+  
 
 ## Actividades guiadas
 

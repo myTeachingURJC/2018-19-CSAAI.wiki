@@ -407,6 +407,12 @@ Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra
 
 ### Ejemplo 3: Manejador compacto
 
+* fuction() = {} 
+* () => {} 
+* escritura en un párrafo
+* preparar contexto (creación de objetos literales) 
+* contador de clicks
+
 (TODO)
 
 

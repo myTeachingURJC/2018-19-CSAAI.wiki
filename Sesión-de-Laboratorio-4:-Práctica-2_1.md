@@ -2,6 +2,12 @@
 * **Fecha**: Jueves, 14-Febrero-2019
 * **Objetivos de la sesión**:
   
+## Enunciado Práctica 2
+
+Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: suma, resta, producto y división, y el **botón de =** para calcular el resultado 
+
+Créate el repositorio **2018-19-CSAAI-mi-calculadora** y 
+
 
 ## Actividades guiadas
 

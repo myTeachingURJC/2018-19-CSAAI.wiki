@@ -279,6 +279,8 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-08.png)
 
+## Accediento a los elementos HTML
+
 (TODO)
 
 

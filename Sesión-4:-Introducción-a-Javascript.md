@@ -7,7 +7,7 @@
 
 ## Contenido
 
-* [Introducción](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#introducci%C3%B3n)
+* [Introducción](#introducci%C3%B3n)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
@@ -16,7 +16,12 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Guión para el profesor
+## Introducción
+
+* Sintáxis derivada de C y Java. No tiene nada que ver con Java
+* Aparición 1995. Netscape. Lenguaje de scripts para navegadores
+* 1997 sale el primer estándar: ECMAScript 
+* Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2018](https://octoverse.github.com/projects#languages))
 
 (TODO)
 

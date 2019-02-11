@@ -18,6 +18,7 @@
   * [Punto de entrada al cargar la página: main()](#punto-de-entrada-al-cargar-la-p%C3%A1gina-main)
   * [Plantilla para nuestros proyectos](#plantilla-para-nuestros-proyectos)
 * [Accediendo a los elementos HTML](#accediento-a-los-elementos-html)
+  * [Ejemplo 1: Leyendo un párrafo](#ejemplo-1-leyendo-un-p%C3%A1rrafo)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

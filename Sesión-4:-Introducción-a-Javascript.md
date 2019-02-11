@@ -26,6 +26,19 @@
 
 ## Usos de Javascript
 
+Hay un **nucleo de js** común a todos los usos: la propia definición del lenguaje (ECMAscript 6)
+
+Los **usos** son:
+
+* **JS en cliente**. Se ejecuta en el navegador
+  * Interactuar con el navegador
+  * Interactuar con los documentos HTML
+  * Dibujar en la página
+  * El código se ejecuta **dentro del navegador**
+* **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos)
+* **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
+
+
 (TODO)
 
 

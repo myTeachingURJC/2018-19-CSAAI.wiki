@@ -43,6 +43,17 @@ Los **usos** son:
 
 En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**
 
+### Programa Hola Mundo
+
+El programa **hola mundo** en Javascript es el siguiente:
+
+```
+console.log("¡¡Hola Mundo!!")
+```
+
+Al ejecutarlo muestra el mensaje "¡¡Hola mundo!!" en la consola del navegador
+
+
 (TODO)
 
 

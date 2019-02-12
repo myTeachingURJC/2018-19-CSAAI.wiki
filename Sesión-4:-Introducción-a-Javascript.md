@@ -465,10 +465,63 @@ Una vez que hemos localizado el **elemento html**, no sólo podemos **leer sus p
 
 ### Ejemplo 5: Escribiendo texto en un párrafo
 
-haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre otro párrafo
+Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre otro párrafo. En el **HTML** definimos **dos párrafos**, identificados como **test1** y **test2**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 5</title>
+    <!-- Código javascript -->
+    <script src="ejemplo-5.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="test1">Este es el párrafo test1</p>
+    <p id="test2">Haz click aquí para modificar el párrafo 1</p>
+  </body>
+</html>
+```
+Desde el código javascript definimos el **manejador** para que se ejecute al hacer **click** sobre el **párrafo 2**. Dentro del manejador, obtenemos el elemento párrafo 1 y cambiamos su texto asignando uno nuevo a través de la propiedad **innerHTML**
+
+```javascript
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("En función main()...")
+
+  //-- Leer el elemento párrafo test2
+  test2 = document.getElementById('test2')
+
+  //-- Configurar el manejador para el evento de
+  //-- pulsación de botón
+  test2.onclick = () => {
+    console.log("Click sobre el párrafo 2...")
+
+    //-- Obtener el elemento párrafo 1 para modificarlo
+    test1 = document.getElementById('test1')
+
+    //-- Cambiar su texto
+    test1.innerHTML = "¡TEXTO CAMBIADO!"
+  }
+
+}
+```
+Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en el párrafo inferior, el texto del párrafo superior cambia:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-12.png) 
+
+En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la página aparece el **texto original**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-13.gif)
 
 
-* escritura en un párrafo
+
+(TODO)
 * preparar contexto (creación de objetos literales) 
 * contador de clicks
 

@@ -433,12 +433,33 @@ La **función manejador_párrafo()** ha desaparecido, y se ha incluido directame
     console.log("Click sobre el párrafo...")
   }
 ```
+
 El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace click sobre el párrafono, se ejecuta el código console.log("Click sobre el párrafo..."). La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer click en el párrafo
 
+### Ejemplo 4:  Notación () => 
+
+Existe todavía otra notación más compacta para definir los manejadores, que nos ahorra escribir la palabra clave **function**. Este ejemplo es igual que los dos anteriores, pero usando esta nueva notación
+
+```javascript
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("En función main()...")
+
+  //-- Leer el párrafo identificado como test
+  test = document.getElementById('test')
+
+  //-- Configurar el manejador para el evento de
+  //-- pulsación de botón
+  test.onclick = () => {
+    console.log("Click sobre el párrafo...")
+  }
+}
+```
 
 
 
-* () => {} 
 * escritura en un párrafo
 * preparar contexto (creación de objetos literales) 
 * contador de clicks

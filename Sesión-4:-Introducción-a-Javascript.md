@@ -407,7 +407,37 @@ Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra
 
 ### Ejemplo 3: Manejador compacto
 
-* fuction() = {} 
+En Javascript se usan tanto los eventos, que no hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
+
+```javascript
+//-- Punto de entrada: una vez cargada la página se llama a esta
+//-- funcion: ahí comienza nuestro programa principal
+function main()
+{
+  console.log("En función main()...")
+
+  //-- Leer el párrafo identificado como test
+  test = document.getElementById('test')
+
+  //-- Configurar el manejador para el evento de
+  //-- pulsación de botón
+  test.onclick = function () {
+    console.log("Click sobre el párrafo...")
+  }
+}
+```
+La **función manejador_párrafo()** ha desaparecido, y se ha incluido directamente en la asignación a test.onclick:
+
+```javascript
+  test.onclick = function () {
+    console.log("Click sobre el párrafo...")
+  }
+```
+El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace click sobre el párrafono, se ejecuta el código console.log("Click sobre el párrafo..."). La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer click en el párrafo
+
+
+
+
 * () => {} 
 * escritura en un párrafo
 * preparar contexto (creación de objetos literales) 

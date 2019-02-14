@@ -14,6 +14,7 @@ Créate el repositorio **2018-19-CSAAI-mi-cal** y modifica sus propiedades para 
 ### Preparar práctica 2
 
 * Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-mi-calc**
+* **¡Importante!**. Al crear el repo inicialízalo con un README
 * Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
 ### Hola mundo en Javascript

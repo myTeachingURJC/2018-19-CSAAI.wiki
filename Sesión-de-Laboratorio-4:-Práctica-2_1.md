@@ -13,8 +13,8 @@ Créate el repositorio **2018-19-CSAAI-mi-cal** y modifica sus propiedades para 
 
 ### Preparar práctica 2
 
-* Créate en el github un repositorio con este nombre:  2018-19-CSAII-mi-calc
-* Cambia las propiedades del repo para que sea accesible como un página web
+* Créate en el github un repositorio con este nombre:  **2018-19-CSAII-mi-calc**
+* Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
 ### Hola mundo en Javascript
 * Abrir navegador. Abrir la consola. Probar el hola mundo

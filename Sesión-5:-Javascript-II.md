@@ -18,6 +18,12 @@
 ## Introducción
 
 (TODO)
+* Arrays
+* Objectos
+* JSON
+* Setinterval
+* Prototipos
+* 
 
 # El rincón friki
 

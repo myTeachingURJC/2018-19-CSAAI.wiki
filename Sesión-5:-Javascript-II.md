@@ -139,6 +139,70 @@ La **función de retrollamada** del botón ahora sólo tiene que llamar al méto
 Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meter dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
 
 #### Añadiendo un botón de decremento
+Ahora queremos añadir un nuevo botón para decrementar el contador cada vez que se pulse. Por un lado modificamos el HTML para añadir el nuevo elemento:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Contador 03</title>
+    <!-- Código javascript -->
+    <script src="counter-03.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="display">0</p>
+    <button type="button" id="boton_inc">INC</button>
+    <button type="button" id="boton_dec">DEC</button>
+  </body>
+</html>
+```
+
+En el **código javascript** añadimos el nuevo elemento dentro del objeto **gui** y establecemos una **nueva función de retrollamada** que invocará a **counter.inc(-1)**. El **objeto contador queda exactamente igual**: lo hemos podido reutilizar
+
+```javascript
+function main()
+{
+
+  //-- Crear objeto gui, con los elementos de la interfaz gráfica
+  //-- Al tenerlo agrupado podemos pasarlo como parámetro o asignarselo
+  //-- a otro objeto
+  var gui = {
+    display: document.getElementById('display'),
+    boton_inc: document.getElementById('boton_inc'),
+    boton_dec: document.getElementById('boton_dec')
+  }
+
+  //-- Objeto contador: contiene el valor y el método para incrementarse
+  var counter = {
+    valor : 0,
+    inc : function (value) {
+      this.valor += value;
+      gui.display.innerHTML = this.valor;
+    }
+  };
+
+  //-- Acciones: Incrmentar contador
+  gui.boton_inc.onclick = () => {
+    counter.inc(1)
+  }
+
+  //-- Decrementar contador
+  gui.boton_dec.onclick = () => {
+    counter.inc(-1)
+  }
+
+}
+```
+
+En la interfaz aparecen ahora los **dos botones**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-03.png)
+
+Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y decrementamos el contador
 
 
 

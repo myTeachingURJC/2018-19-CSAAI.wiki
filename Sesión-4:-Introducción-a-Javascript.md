@@ -520,6 +520,12 @@ En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-13.gif)
 
+# Descarga
+* Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
+  * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
+  * [Javascript DOM](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/javascript-dom.pdf)
+  * [Javascript eventos](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/js%20eventos.pdf)
+
 # El rincón friki
 
 * Format SVG. Programa [Inkscape](https://inkscape.org/es/)

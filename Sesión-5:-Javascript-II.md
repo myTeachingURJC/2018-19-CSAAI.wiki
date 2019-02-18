@@ -8,6 +8,7 @@
 ## Contenido
 
 * [Contando clicks](#contando-clicks)
+* [Creando objectos](#creando-objetos)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

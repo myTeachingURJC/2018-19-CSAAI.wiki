@@ -71,7 +71,7 @@ Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríam
 
 Y en este **animación** lo vemos en **acción**:
 
-(Foto)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
 (TODO)
 * Arrays

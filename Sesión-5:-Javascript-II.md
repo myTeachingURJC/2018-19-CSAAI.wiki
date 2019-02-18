@@ -204,6 +204,9 @@ En la interfaz aparecen ahora los **dos botones**:
 
 Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y decrementamos el contador
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-4.gif)
+
+## Constructores
 
 
 (TODO)

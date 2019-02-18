@@ -26,7 +26,7 @@
 * [Modificando elementos HTML](#modificando-elementos-html)
   * [Ejemplo 5: Escribiendo texto en un párrafo](#ejemplo-5-escribiendo-texto-en-un-p%C3%A1rrafo)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
-* [Descargas](#descargas)
+* [Descargas](#descarga)
 * [Autor](#autor)
 * [Créditos](#creditos)
 * [Licencia](#licencia)

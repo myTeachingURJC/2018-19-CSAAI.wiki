@@ -73,6 +73,69 @@ Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
+## Creando objetos
+
+Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**
+
+Partimos del ejemplo anterior del **contador** y lo rehacemos de la siguiente manera. Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo por el objeto gui lo podemos pasar como parámetro a otras funciones
+
+Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo
+
+El **fichero HTML** sigue siendo el mismo que antes:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Contador 02</title>
+    <!-- Código javascript -->
+    <script src="counter-02.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="display">0</p>
+    <button type="button" id="boton">INC</button>
+  </body>
+</html>
+```
+
+El nuevo **javascript** es el siguiente:
+
+```javascript
+function main()
+{
+
+  //-- Crear objeto gui, con los elementos de la interfaz gráfica
+  //-- Al tenerlo agrupado podemos pasarlo como parámetro o asignarselo
+  //-- a otro objeto
+  var gui = {
+    display: document.getElementById('display'),
+    boton: document.getElementById('boton')
+  }
+
+  //-- Objeto contador: contiene el valor y el método para incrementarse
+  var counter = {
+    valor : 0,
+    inc : function (value) {
+      this.valor += value;
+      gui.display.innerHTML = this.valor;
+    }
+  };
+
+  //-- Acciones
+  gui.boton.onclick = () => {
+    counter.inc(1)
+  }
+}
+```
+
+La función de retrollamada del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se decremente, sin más que cambiar el parámetro por -1
+
+Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meter dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+
 (TODO)
 * Arrays
 * Objectos

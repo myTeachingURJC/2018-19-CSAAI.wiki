@@ -307,6 +307,10 @@ y en esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-06.gif)
 
+### Cronometrando con setinterval
+
+
+
 (TODO)
 * Arrays
 * JSON

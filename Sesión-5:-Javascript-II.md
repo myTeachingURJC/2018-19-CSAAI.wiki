@@ -207,7 +207,9 @@ Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-4.gif)
 
-## Constructores
+### Constructores
+
+El **objeto contador** lo hemos declarado como un **objeto literal**: sólo hay uno. Se suele hacer así cuando hay que estructurar un elemento que es único. Sin embargo, lo normal es tener que crear **varios objetos**. Modificaremos el ejemplo anterior para tener **2 contadores**, cada uno controlador por sus 2 teclas de incremento y decremento. Los constructores se definen como funciones, y se crean usando var y la palabra reservada new
 
 
 (TODO)

@@ -69,7 +69,7 @@ Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríam
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-01.png)
 
-Y en este **animación** lo vemos en **acción**:
+Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 

@@ -66,7 +66,9 @@ Primero obtenemos todos los elementos de la **interfaz gráfica** que necesitamo
 
 Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríamos lo siguiente:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-01.png)
 
+Y en este **animación** lo vemos en **acción**:
 
 (Foto)
 

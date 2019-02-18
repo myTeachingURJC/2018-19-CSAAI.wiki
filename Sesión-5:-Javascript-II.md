@@ -15,7 +15,60 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+## Contando clicks
+
+Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**. En el fichero **HTML** tenemos un párrafo que hace las veces de display, y un botón para incrementar el contador
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Contador 01</title>
+    <!-- Código javascript -->
+    <script src="counter-01.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="display">0</p>
+    <button type="button" id="boton">INC</button>
+  </body>
+</html>
+```
+
+En el fichero **javascript** metemos nuestro programa dentro de la función **main()**, que ya sabemos que invocará una vez que esté la **página cargada** y todos los elementos **inicializados**
+
+```javascript
+function main()
+{
+
+  //-- Elementos de la interfaz gráfica
+  display = document.getElementById('display')
+  boton = document.getElementById('boton')
+
+  //-- Contador
+  var counter = 0;
+
+  //-- Acciones
+  boton.onclick = () => {
+    //-- Incrementar el contador
+    counter += 1
+
+    //-- Mostrar contador en el display
+    display.innerHTML = counter
+  }
+}
+```
+
+Primero obtenemos todos los elementos de la **interfaz gráfica** que necesitamos: el **display** y el **pulsador**. Luego definimos una **variable contador**, inicializada a **0**. Finalmente modificamos la **función de retrollamada** del botón para que cada vez que se apriete se **incremente el contador** y se introduzca su valor en el display
+
+Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríamos lo siguiente:
+
+
+
+(Foto)
 
 (TODO)
 * Arrays

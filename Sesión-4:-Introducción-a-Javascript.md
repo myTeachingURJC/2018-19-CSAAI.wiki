@@ -25,7 +25,6 @@
   * [Ejemplo 4: Notación => ()](#ejemplo-4--notaci%C3%B3n--)
 * [Modificando elementos HTML](#modificando-elementos-html)
   * [Ejemplo 5: Escribiendo texto en un párrafo](#ejemplo-5-escribiendo-texto-en-un-p%C3%A1rrafo)
-* (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)
@@ -520,15 +519,6 @@ Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en
 En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la página aparece el **texto original**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-13.gif)
-
-
-
-(TODO)
-* preparar contexto (creación de objetos literales) 
-* contador de clicks
-
-(TODO)
-
 
 # El rincón friki
 

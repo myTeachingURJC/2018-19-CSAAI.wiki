@@ -24,6 +24,7 @@
   * [Ejemplo 3: Manejador compacto](#ejemplo-3-manejador-compacto)
   * [Ejemplo 4: Notación => ()](#ejemplo-4--notaci%C3%B3n--)
 * [Modificando elementos HTML](#modificando-elementos-html)
+  * [Ejemplo 5: Escribiendo texto en un párrafo](#ejemplo-5-escribiendo-texto-en-un-p%C3%A1rrafo)
 * (TODO)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)

@@ -8,7 +8,7 @@
 ## Contenido
 
 * [Contando clicks](#contando-clicks)
-* [Creando objectos](#creando-objetos)
+* [Creando objetos](#creando-objetos)
   * [Añadiendo un botón de decremento](#a%C3%B1adiendo-un-bot%C3%B3n-de-decremento)
   * [Constructores](#constructores)
 * (TODO)

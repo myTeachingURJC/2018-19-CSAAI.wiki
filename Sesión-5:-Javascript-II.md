@@ -133,9 +133,13 @@ function main()
 }
 ```
 
-La función de retrollamada del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se decremente, sin más que cambiar el parámetro por -1
+La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se decremente, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
 
 Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meter dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+
+#### Añadiendo un botón de decremento
+
+
 
 (TODO)
 * Arrays

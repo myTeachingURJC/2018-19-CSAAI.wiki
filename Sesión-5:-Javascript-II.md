@@ -426,9 +426,7 @@ La función de **retrollamada** del **botón de start** se encarga de llamar a *
 
 Este es un ejemplo de **funcionamiento**:
 
-
-
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/crono-01.gif)
 
 (TODO)
 * Arrays

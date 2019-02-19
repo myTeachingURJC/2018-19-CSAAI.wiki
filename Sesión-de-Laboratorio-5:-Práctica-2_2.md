@@ -1,6 +1,6 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 20-Febrero-2019
-* **Objetivos de la sesión**:
+* **Objetivos de la sesión**: (TODO)
 
 ## Actividades guiadas
 

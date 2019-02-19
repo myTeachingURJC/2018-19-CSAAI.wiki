@@ -14,7 +14,7 @@
 * [Cronometrando con SetInterval](#cronometrando-con-setinterval)
   * [Ejemplo: Cronómetro](#ejemplo-cron%C3%B3metro)
 * [Arrays](#arrays)
-* [Calculadora]()
+* [Calculadora](#calculadora)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)

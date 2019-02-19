@@ -437,7 +437,7 @@ Este es un ejemplo de **funcionamiento**:
 
 ### Calculadora
 
-(TODO)
+* Guías dadas por el profesor para la resolución de la práctica de la calculadora
 
 # El rincón friki
 

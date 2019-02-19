@@ -428,13 +428,19 @@ Este es un ejemplo de **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/crono-01.gif)
 
+### Arrays
+
 (TODO)
-* Arrays
-* Calculadora
+
+* Más información sobre los arrays en [El tutorial del W3School](https://www.w3schools.com/js/js_arrays.asp)
+
+### Calculadora
+
+(TODO)
 
 # El rincón friki
 
-* Format SVG. Programa [Inkscape](https://inkscape.org/es/)
+* [Aframe](https://aframe.io/): Realidad virtual en el navegador, con javascript
 
 # Autor
 

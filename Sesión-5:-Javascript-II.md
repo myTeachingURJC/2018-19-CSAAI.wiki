@@ -310,6 +310,9 @@ y en esta **animación** se muestra su **funcionamiento**
 
 ### Cronometrando con setinterval
 
+En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto tiempo
+
+
 
 
 (TODO)

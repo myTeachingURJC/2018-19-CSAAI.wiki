@@ -1,5 +1,5 @@
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 20-Febrero-2019
+* **Fecha**: Jueves, 21-Febrero-2019
 * **Objetivos de la sesión**: 
   * Demostración de algunos programas vistos en teoría
   * Algunos consejos sobre cómo organizar los datos de la calculadora

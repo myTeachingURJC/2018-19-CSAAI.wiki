@@ -225,6 +225,8 @@ El **resultado** es este:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-04.png)
 
+### Ejemplo 5: Tirando líneas
+
 (TODO)
 
 ## Elemento Vídeo

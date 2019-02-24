@@ -68,7 +68,7 @@ canvas {
   border-color: black;
 }
 ```
-En el **código javascript** obtenemos el elemento canvas y fijamos sus dimensiones a **200x100**
+En el **código javascript** obtenemos el elemento canvas y fijamos sus **dimensiones** a **200x100**
 
 ```js
 function main()

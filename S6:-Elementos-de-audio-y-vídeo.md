@@ -137,6 +137,8 @@ Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro de
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-02.png)
 
+### Ejemplo 3: Rellenando el rectángulo
+
 (TODO)
 
 ## Elemento Vídeo

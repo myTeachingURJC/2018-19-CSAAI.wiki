@@ -81,6 +81,10 @@ function main()
   canvas.height = 100;
 }
 ```
+Esto es lo que nos aparece al abrirlo en el **navegador**:
+
+
+
 
 (TODO)
 

@@ -83,8 +83,9 @@ function main()
 ```
 Esto es lo que nos aparece al abrirlo en el **navegador**:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-01.png)
 
-
+### Ejemplo 2: Dibujando el trazo de un rectángulo
 
 (TODO)
 

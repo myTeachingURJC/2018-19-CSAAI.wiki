@@ -228,6 +228,46 @@ El **resultado** es este:
 
 ### Ejemplo 5: Tirando líneas
 
+Para dibujar **líneas** en el canvas se usan los **métodos moveTo()** y **lineTo()**. Con el primero se define el **punto inicial** de la línea. Y con el segundo se **pinta la línea** hasta el punto destino. El **grosor de los trazos** de las líneas se define con la **propiedad lineWidth** y el **color** con **strokeStyle**
+
+En este ejemplo se tiran **3 líneas**. La primera es una **horizontal**. La siguiente es una **horizontal** seguida de una **vertical**, unidas
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Línea horizontal
+  ctx.moveTo(10, 20);
+  ctx.lineTo(100, 20);
+
+  //-- Línea horizontal y vertical, unidas
+  ctx.moveTo(10, 80);
+  ctx.lineTo(150,80);
+  ctx.lineTo(150,20);
+
+  ctx.strokeStyle = 'blue';
+  //-- Cambiar el tamaño de la linea del trazo
+  ctx.lineWidth = 4;
+
+  //-- Dibujar el trazo
+  ctx.stroke()
+}
+```
+
+Este es el **resultado**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-05.png)
+
 (TODO)
 
 ## Elemento Vídeo

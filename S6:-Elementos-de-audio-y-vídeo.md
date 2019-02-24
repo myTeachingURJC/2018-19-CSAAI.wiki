@@ -180,6 +180,8 @@ El **resultado** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-03.png)
 
+### Ejemplo 4: Trazos y relleno
+
 (TODO)
 
 ## Elemento Vídeo

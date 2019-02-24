@@ -31,6 +31,8 @@
 
 ## Elemento canvas: Dibujando gráficos 2D
 
+El elemento **CANVAS** nos permite definir regiones en nuestro documento HTML en las que podemos hacer **dibujos 2D** en tiempo real, utilizando **javascript**
+
 (TODO)
 
 ## Elemento Vídeo

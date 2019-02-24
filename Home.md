@@ -60,7 +60,7 @@
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://irenerl10.github.io/2018-19-CSAAI-mi-calc-/mihtml.html))
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-cal))
 * [Alejandro Núñez Dóniga](https://github.com/anunezd) ([CV](https://anunezd.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://anunezd.github.io/2018-19-CSAAI-mi-calc))
-* [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc))
+* [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
 * [Jose Manuel Barja](https://github.com/josemanuelbarja) ([CV](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-calc))
 
 # Autor

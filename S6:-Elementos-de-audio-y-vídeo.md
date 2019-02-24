@@ -8,7 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Elemento Canvas: Dibujando gráficos 2D](https://www.w3schools.com/html/html5_canvas.asp)
+* [Elemento Canvas: Dibujando gráficos 2D]()
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
@@ -54,8 +54,8 @@
 
 ## Descargas
 
-* [Dispositivoas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
-
+* [Dispositivas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
+* [Tutorial del canvas en el W3Shool](https://www.w3schools.com/html/html5_canvas.asp)
 
 # El rincón friki
 

@@ -9,6 +9,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Elemento Canvas: Dibujando gráficos 2D](#elemento-canvas-dibujando-gr%C3%A1ficos-2d)
+  * [Ejemplo 1: Creando el canvas](#ejemplo-1-creando-el-canvas)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

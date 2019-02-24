@@ -35,10 +35,12 @@
 
 * [Juan González-Gómez](https://github.com/Obijuan)
 
+([Calculadora](https://.github.io/2018-19-CSAAI-mi-calc))
+
 # Estudiantes
 
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://nievescanas.github.io/2018-19-CSAAI-mi-calc))
-* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/))
+* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://monicagomezavila.github.io/2018-19-CSAAI-mi-calc))
 * [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente)
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/myCV.html))

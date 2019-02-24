@@ -19,6 +19,29 @@
 
 (TODO)
 
+## Elemento canvas
+
+(TODO)
+
+## Elemento Vídeo
+
+### Atributos
+(TODO)
+
+### Etiquetas
+(TODO)
+
+### API javascript
+(TODO)
+
+## Elemento Audio
+
+(TODO)
+
+## Youtube
+
+(TODO)
+
 ## Descargas
 
 * [Dispositivoas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)

@@ -54,7 +54,7 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
 </html>
 ``` 
 
-En el fichero **canvas-01.css** definimos su estilo: lo bordeamos con una línea negra y le establecemos el color de su fondo a azul, para distinguirlo
+En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo
 
 ```css
 /* Estilo del canvas:

@@ -268,6 +268,44 @@ Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-05.png)
 
+### Ejemplo 6: Dibujando círculos
+
+Para dibujar **círculos**, **circunferencias** y **arcos** usamos el **método arc()**. Primero hay que invocar el **método beginPath()**, y luego se dibujan las curvas. En este ejemplo se dibuja un **círculo** con relleno **amarillo** y **trazo azul**
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  ctx.beginPath();
+  //-- Dibujar un circulo: coordenadas x,y del centro
+  //-- Radio, Angulo inicial y angulo final
+  ctx.arc(100, 50, 10, 0, 2 * Math.PI);
+  ctx.strokeStyle = 'blue';
+  ctx.lineWidth = 3;
+
+  //-- Dibujar el trazo
+  ctx.stroke()
+
+  //-- Dibujar el relleno
+  ctx.fillStyle = 'yellow';
+  ctx.fill()
+}
+```
+
+El **resultado** es:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-06.png)
+
 (TODO)
 
 ## Elemento Vídeo

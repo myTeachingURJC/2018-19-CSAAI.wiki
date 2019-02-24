@@ -28,7 +28,7 @@
 * **2015**: Firefox deja de soportar Flash
 * **2018**: Flash ya es el pasado. ¡No usar!
 
-## Elemento canvas
+## Elemento canvas: Dibujando gráficos 2D
 
 (TODO)
 

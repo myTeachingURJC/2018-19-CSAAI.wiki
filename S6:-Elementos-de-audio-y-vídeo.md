@@ -183,6 +183,48 @@ El **resultado** es el siguiente:
 
 ### Ejemplo 4: Trazos y relleno
 
+Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. En este ejemplo añadimos el trazo del rectángulo, y modificamos su grosor para que sea mayor. El grosor del trazo se establece con la propiedad **lineWidth**
+
+```javascript
+//-- Cambiar el tamaño de la linea del trazo
+  ctx.lineWidth = 4;
+```
+
+El **programa completo** es el siguiente. Primero se dibuja el relleno, con el **método fill()** y luego el contorno, con el **método stroke()**
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Definir un rectangulo de dimensiones 100x50,
+  //-- cuya esquina superior izquierda está en (5,5)
+  ctx.rect(5,5, 100, 50);
+
+  //-- Dibujar el relleno, de rojo
+  ctx.fillStyle = 'red';
+  ctx.fill()
+
+  //-- Cambiar el tamaño de la linea del trazo
+  ctx.lineWidth = 4;
+
+  //-- Dibujar el trazo
+  ctx.stroke()
+}
+```
+El **resultado** es este:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-04.png)
+
 (TODO)
 
 ## Elemento Vídeo

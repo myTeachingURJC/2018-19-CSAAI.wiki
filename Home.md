@@ -58,7 +58,7 @@
 * [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc) Repo no configurado como página web)
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://juanmasoriano.github.io/2018-19-CSAAI-mi-calc/mihtml.html) Repo no configurado como página web)
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://irenerl10.github.io/2018-19-CSAAI-mi-calc-/mihtml.html))
-* [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-calc))
+* [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-cal))
 * [Alejandro Núñez Dóniga](https://github.com/anunezd) ([CV](https://anunezd.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://anunezd.github.io/2018-19-CSAAI-mi-calc))
 * [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc))
 * [Jose Manuel Barja](https://github.com/josemanuelbarja) ([CV](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-calc))

@@ -88,6 +88,51 @@ Esto es lo que nos aparece al abrirlo en el **navegador**:
 
 ### Ejemplo 2: Dibujando el trazo de un rectángulo
 
+Vamos a dibujar un **rectángulo** en el interior del canvas. Utilizaremos el mismo HTML y CSS que en el ejemplo anterior, pero cambiamos el código **javascript**
+
+Para poder dibujar en el canvas hay que obtener un **objeto HTML especial*** que permite hacer dibujos, que denominamos el **contexto**. El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
+
+```javascript
+var ctx = canvas.getContext("2d");
+```
+
+Ahora ya podemos dibujar usando los **métodos del contexto**. Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **cordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  El **origin de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas
+
+```javascript
+ctx.rect(5,5, 100, 50);
+```
+
+Finalmente, para que aparezca el dibujo hay que invocar a alguno de los **métodos de dibujo**. Si sólo queremos que se dibuje el **trazo del rectángulo**, llamamos al método **stroke()**
+
+```javascript
+ctx.stroke()
+```
+
+El **código javascript** completo es el siguiente:
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Definir un rectangulo de dimensiones 100x50,
+  //-- cuya esquina superior izquierda está en (5,5)
+  ctx.rect(5,5, 100, 50);
+
+  //-- Dibujar
+  ctx.stroke()
+}
+```
+
 (TODO)
 
 ## Elemento Vídeo

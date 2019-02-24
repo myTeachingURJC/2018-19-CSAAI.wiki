@@ -47,7 +47,7 @@
 * [Alejandro Peña Rodríguez](https://github.com/aprguez) ([CV](https://aprguez.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://aprguez.github.io/2018-19-CSAAI-mi-calc) Repo no creado)
 * [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://claualbra.github.io/2018-19-CSAAI-mi-calc))
 * [Isaac Merchan Blanco](https://github.com/im3r20) ([CV](https://im3r20.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://im3r20.github.io/2018-19-CSAAI-mi-calc))
-* [Jose Bonoko](https://github.com/JoseBonoko) ([CV](https://JoseBonoko.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JoseBonoko.github.io/2018-19-CSAAI-mi-calc))
+* [Jose Bonoko](https://github.com/JoseBonoko) ([CV](https://JoseBonoko.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JoseBonoko.github.io/2018-19-CSAAI-mi-cal))
 * [Javier Jiménez Ramiro](https://github.com/jjimenezr) ([CV](https://jjimenezr.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jjimenezr.github.io/2018-19-CSAAI-mi-calc))
 * [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JOrtizN.github.io/2018-19-CSAAI-mi-calc))
 * [Javier Benavente Heras ](https://github.com/jbenaventeheras) 

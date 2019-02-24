@@ -8,8 +8,8 @@
 ## Contenido
 
 * TODO
-* [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
+* [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)
 * [Créditos](#creditos)
 * [Licencia](#licencia)

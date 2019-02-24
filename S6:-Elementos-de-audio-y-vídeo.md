@@ -8,7 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Elemento Canvas: Dibujando gráficos 2D]()
+* [Elemento Canvas: Dibujando gráficos 2D](#elemento-canvas-dibujando-gr%C3%A1ficos-2d)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

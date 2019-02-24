@@ -41,8 +41,8 @@
 
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://nievescanas.github.io/2018-19-CSAAI-mi-calc))
 * [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://monicagomezavila.github.io/2018-19-CSAAI-mi-calc))
-* [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente)
-* [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/))
+* [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente) (Calculadora-pendiente)
+* [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://felicidadaqm.github.io/2018-19-CSAAI-mi-calc))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/myCV.html))
 * [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/))
 * [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/))

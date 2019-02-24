@@ -306,6 +306,8 @@ El **resultado** es:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-06.png)
 
+### Ejemplo 7: Poniendo textos
+
 (TODO)
 
 ## Elemento Vídeo

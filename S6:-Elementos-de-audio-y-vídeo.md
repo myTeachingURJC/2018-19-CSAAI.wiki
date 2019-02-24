@@ -133,6 +133,10 @@ function main()
 }
 ```
 
+Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro del canvas:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-02.png)
+
 (TODO)
 
 ## Elemento Vídeo

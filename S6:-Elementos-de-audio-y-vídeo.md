@@ -52,7 +52,7 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
     <canvas id="display"></canvas>
   </body>
 </html>
-`` 
+``` 
 
 En el fichero **canvas-01.css** definimos su estilo: lo bordeamos con una línea negra y le establecemos el color de su fondo a azul, para distinguirlo
 

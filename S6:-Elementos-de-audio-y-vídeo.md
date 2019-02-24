@@ -33,6 +33,42 @@
 
 El elemento **CANVAS** nos permite definir regiones en nuestro documento HTML en las que podemos hacer **dibujos 2D** en tiempo real, utilizando **javascript**
 
+### Ejemplo 1: Creando el canvas
+
+Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. El canvas se define mediante la **etiqueta <canvas>**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Canvas 01</title>
+    <link rel="stylesheet" href="canvas-01.css">
+    <script src="canvas-01.js"> </script>
+  </head>
+  <body onload="main()">
+    <h2>Canvas</h2>
+    <canvas id="display"></canvas>
+  </body>
+</html>
+`` 
+
+En el fichero **canvas-01.css** definimos su estilo: lo bordeamos con una línea negra y le establecemos el color de su fondo a azul, para distinguirlo
+
+```css
+/* Estilo del canvas:
+   Lo bordeamos con una linea negra, y le damos
+   fondo azul para distinguirlo
+*/
+canvas {
+  background-color: lightblue;
+  border-style: solid;
+  border-width: 1px;
+  border-color: black;
+}
+```
+
+
 (TODO)
 
 ## Elemento Vídeo

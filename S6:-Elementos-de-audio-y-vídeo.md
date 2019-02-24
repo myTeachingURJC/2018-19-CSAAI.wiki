@@ -140,6 +140,46 @@ Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro de
 
 ### Ejemplo 3: Rellenando el rectángulo
 
+Todos los **objetos del canvas** tienen dos partes, el **trazo** y el **relleno interior**. Una vez definido un objeto, se pueden mostrar su **trazo**, su **relleno** o **ambos**. En este ejemplo creamos un **rectángulo rojo**
+
+El **color del relleno** se define con la **propiedad fillStyle**. Y mediante el **método fill()** se dibuja el relleno
+
+```javascript
+ ctx.fillStyle = 'red';
+  ctx.fill()
+```
+
+El **programa javascript** completo es el siguiente:
+
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Definir un rectangulo de dimensiones 100x50,
+  //-- cuya esquina superior izquierda está en (5,5)
+  ctx.rect(5,5, 100, 50);
+
+  //-- Dibujar
+  ctx.fillStyle = 'red';
+  ctx.fill()
+}
+```
+
+El **resultado** es el siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-03.png)
+
 (TODO)
 
 ## Elemento Vídeo

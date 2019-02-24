@@ -18,7 +18,15 @@
 
 ## Introducción
 
-(TODO)
+* Vídeo y audio en internet era complicado: problema de los **codecs**
+* **1996**: Adobe Flash Player (Flash)
+* Con Flash se podían hacer aplicaciones web con video y audio. Lenguaje interpretado. Action Script (AS)
+* **2005**: Nace Youtube. Necesario plug-in de Flash
+* Problemas de Flash: Privativo (no es un estándar abierto). Soporte pocas plataformas
+* **2010**: Apple veta flash
+* **2014**: Llega HTML5 con Vídeo y Audio
+* **2015**: Firefox deja de soportar Flash
+* **2018**: Flash ya es el pasado. ¡No usar!
 
 ## Elemento canvas
 

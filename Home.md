@@ -55,7 +55,7 @@
 * [Ignacio García](https://github.com/Igarcias117) ([CV](https://Igarcias117.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Igarcias117.github.io/2018-19-CSAAI-mi-calc) Repo no configurado como página web)
 * [Iván Miguel Molinero](https://github.com/ivanmiguelmolinero) ([CV](https://ivanmiguelmolinero.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://ivanmiguelmolinero.github.io/2018-19-CSAAI-mi-calc))
 * [Ignacio lópez Peñalver](https://github.com/ignaciolp) ([CV](https://ignaciolp.github.io/2018-19-CSAAI-mi-CV/CV.html)) ([Calculadora](https://ignaciolp.github.io/-2018-19-CSAAI-mi-calc) Repo no configurado como pagina web)
-* [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc))
+* [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc) Repo no configurado como página web)
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://juanmasoriano.github.io/2018-19-CSAAI-mi-calc))
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Irenerl10.github.io/2018-19-CSAAI-mi-calc))
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-calc))

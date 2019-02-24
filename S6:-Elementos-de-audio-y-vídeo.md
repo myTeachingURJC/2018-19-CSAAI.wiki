@@ -32,7 +32,7 @@
 
 ## Elemento canvas: Dibujando gráficos 2D
 
-El elemento **CANVAS** nos permite definir regiones en nuestro documento HTML en las que podemos hacer **dibujos 2D** en tiempo real, utilizando **javascript**
+El elemento **CANVAS** nos permite definir regiones en nuestro documento HTML en las que podemos hacer **dibujos 2D** en tiempo real, utilizando **javascript**. Es un **lienzo en blanco**, donde pintar cualquier cosa
 
 ### Ejemplo 1: Creando el canvas
 
@@ -68,7 +68,19 @@ canvas {
   border-color: black;
 }
 ```
+En el **código javascript** obtenemos el elemento canvas y fijamos sus dimensiones a **200x100**
 
+```js
+function main()
+{
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+}
+```
 
 (TODO)
 

@@ -36,7 +36,7 @@ El elemento **CANVAS** nos permite definir regiones en nuestro documento HTML en
 
 ### Ejemplo 1: Creando el canvas
 
-Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. El canvas se define mediante la **etiqueta <canvas>**
+Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. El canvas se define mediante la **etiqueta \<canvas\>**
 
 ```html
 <!DOCTYPE html>

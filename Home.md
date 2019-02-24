@@ -43,7 +43,7 @@
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://felicidadaqm.github.io/2018-19-CSAAI-mi-calc))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/myCV.html)) ([Calculadora](https://lmillana.github.io/2018-19-CSAAI-mi-calc) repo no configurado)
 * [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergioaladid.github.io/2018-19-CSAAI-mi-calc))
-* [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://martaquintana.github.io/2018-19-CSAAI-mi-calc))
+* [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://martaquintana.github.io/2018-19-CSAAI-mi-cal))
 * [Alejandro Peña Rodríguez](https://github.com/aprguez) ([CV](https://aprguez.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://aprguez.github.io/2018-19-CSAAI-mi-calc))
 * [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://claualbra.github.io/2018-19-CSAAI-mi-calc))
 * [Isaac Merchan Blanco](https://github.com/im3r20) ([CV](https://im3r20.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://im3r20.github.io/2018-19-CSAAI-mi-calc))

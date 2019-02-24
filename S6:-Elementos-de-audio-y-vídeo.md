@@ -12,6 +12,7 @@
   * [Ejemplo 1: Creando el canvas](#ejemplo-1-creando-el-canvas)
   * [Ejemplo 2: Dibujando el trazo de un rectángulo](#ejemplo-2-dibujando-el-trazo-de-un-rect%C3%A1ngulo)
   * [Ejemplo 3: Rellenando el rectángulo](#ejemplo-3-rellenando-el-rect%C3%A1ngulo)
+  * [Ejemplo 4: Trazos y relleno](#ejemplo-4-trazos-y-relleno)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

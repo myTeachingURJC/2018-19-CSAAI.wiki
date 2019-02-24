@@ -8,6 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Elemento Canvas: Dibujando gráficos 2D](https://www.w3schools.com/html/html5_canvas.asp)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

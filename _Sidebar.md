@@ -10,7 +10,7 @@
 [S3: CSS](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS)  
 [S4: Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-4:-Introducci%C3%B3n-a-Javascript)  
 [S5: Javascript II](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-5:-Javascript-II)  
-
+[S6: Elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo)  
 
 ## Práctica 1: CV
 

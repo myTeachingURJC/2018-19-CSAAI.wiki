@@ -565,6 +565,28 @@ Al apretar el **botón de start** se desencadena todo el proceso: se **activa** 
 
 ## Elemento Vídeo
 
+Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con **src** se indica el **fichero de vídeo**
+
+### Ejemplo 10: Autoreproducción de un vídeo
+
+Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 1</title>
+    <script src="video-01.js"> </script>
+  </head>
+  <body onload="main()">
+    <h2>Vídeo</h2>
+    <video src="Cube-M-robot.mp4" autoplay width="400" height="300"> </video>
+    <p>Vídeo con autoplay. Al cargar la página arranca</p>
+  </body>
+</html>
+```
+
 https://www.w3schools.com/html/html5_video.asp
 
 ### Atributos

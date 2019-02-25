@@ -593,6 +593,12 @@ En el **navegador** vemos esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-01.png)
 
+Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
+
+(TODO)
+
 https://www.w3schools.com/html/html5_video.asp
 
 ### Atributos

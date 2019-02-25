@@ -431,7 +431,7 @@ El **algoritmo** para hacer las animaciones es el siguiente:
 
 ### Ejemplo 9: Movimiento horizontal de un rectángulo
 
-Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hacia la derecha, con una cierta velocidad al apretar el **botón de start**
+Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hacia la derecha, con una cierta velocidad al apretar el **botón de start**. Al llegar al final, el objeto vuelve a su posición inicial
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/anim-01.gif)
 

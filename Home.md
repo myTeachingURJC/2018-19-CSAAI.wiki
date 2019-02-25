@@ -22,7 +22,7 @@
 * **Tema 3**. [HTML5](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML)
 * **Tema 4**. [CSS](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS)
 * **Tema 5**. [Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-4:-Introducci%C3%B3n-a-Javascript) ([Parte 2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-5:-Javascript-II))
-* **Tema 6**. Elementos de audio y vídeo
+* **Tema 6**. [Elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo)
 
 ### Bloque III: Multimedia
 

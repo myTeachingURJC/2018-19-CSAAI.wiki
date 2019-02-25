@@ -419,9 +419,17 @@ Este es el **resultado** en el **navegador**:
 
 ## Animaciones
 
-(TODO)
+Con el canvas se pueden realizar **animaciones**, por ejemplo para hacer **videojuegos 2D**. Para hacer las animaciones es necesario actualizar el canvas a una **frecuencia de 50Hz** o más, o lo que es lo mismo, **refrescarlo cada 20ms** o menos
 
-Animaciones  
+El **algoritmo** para hacer las animaciones es el siguiente:
+
+* **Borrar el canvas**, usando la función **clearRect()** (especificando el rectángulo a borrar)
+* **Actualizar** la posición de los objetos
+* **Dibujar** los objetos
+* Estas acciones se deben **repetir** cada **20 ms**, usando **setInterval()**
+
+
+(TODO)
 
 ## Elemento Vídeo
 

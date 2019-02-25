@@ -435,7 +435,7 @@ Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hac
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/anim-01.gif)
 
-El fichero HTML es este:
+El **fichero HTML** es este:
 
 ```html
 <!DOCTYPE html>

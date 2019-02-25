@@ -428,6 +428,9 @@ El **algoritmo** para hacer las animaciones es el siguiente:
 * **Dibujar** los objetos
 * Estas acciones se deben **repetir** cada **20 ms**, usando **setInterval()**
 
+### Ejemplo 9: Movimiento horizontal de un rectángulo
+
+Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hacia la derecha, con una cierta velocidad al apretar el **botón de start**
 
 (TODO)
 

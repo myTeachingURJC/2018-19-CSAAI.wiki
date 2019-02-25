@@ -343,7 +343,7 @@ Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-07.png)
 
-### Poniendo imágenes
+### Ejemplo 8: Poniendo imágenes
 
 (TODO)
 

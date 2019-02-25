@@ -310,7 +310,7 @@ El **resultado** es:
 
 ### Ejemplo 7: Poniendo textos
 
-En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. Con la propiedad **font* establecemos el tamaño y el tipo de letra
+En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. Con la propiedad **font** establecemos el tamaño y el tipo de letra
 
 ```javascript
 function main()

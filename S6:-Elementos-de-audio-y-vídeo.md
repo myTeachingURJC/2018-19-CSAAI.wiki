@@ -449,7 +449,7 @@ https://www.w3schools.com/html/html_youtube.asp
 ## Descargas
 
 * [Dispositivas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
-* [Tutorial del canvas en el W3Shool](https://www.w3schools.com/html/html5_canvas.asp)
+* [Tutorial del canvas en el W3School](https://www.w3schools.com/html/html5_canvas.asp)
 
 # El rincón friki
 

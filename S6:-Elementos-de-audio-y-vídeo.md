@@ -598,27 +598,20 @@ Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
 
 (TODO)
+* Controles
+* Javascript
 
 https://www.w3schools.com/html/html5_video.asp
-
-### Atributos
-(TODO)
-
-### Etiquetas
-(TODO)
-
-### API javascript
-(TODO)
-
-## Elemento Audio
-
-https://www.w3schools.com/html/html5_audio.asp
-(TODO)
 
 ## Youtube
 
 (TODO)
 https://www.w3schools.com/html/html_youtube.asp
+
+## Elemento Audio
+
+https://www.w3schools.com/html/html5_audio.asp
+(TODO)
 
 ## Descargas
 

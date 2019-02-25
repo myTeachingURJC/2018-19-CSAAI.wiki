@@ -17,6 +17,7 @@
   * [Ejemplo 6: Dibujando círculos](#ejemplo-6-dibujando-c%C3%ADrculos)
   * [Ejemplo 7: Poniendo textos](#ejemplo-7-poniendo-textos)
   * [Ejemplo 8: Poniendo imágenes](#ejemplo-8-poniendo-im%C3%A1genes)
+* [Animaciones](#animaciones)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

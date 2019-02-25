@@ -345,9 +345,79 @@ Este es el **resultado**:
 
 ### Ejemplo 8: Poniendo imágenes
 
+Dentro del canvas también podemos meter **imágenes**. Las imágenes las colocamos dentro del **fichero HTML**, pero cambiamos sus **propiedades de estilo** modificadas para que estén **deshabilitadas **y NO se muestren. Desde el programa javascript accedemos a esas imágenes y las insertamos en el canvas. En este ejemplo insertamos una única imágen. El **fichero HTML** es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Canvas-08</title>
+    <link rel="stylesheet" href="canvas-08.css">
+    <script src="canvas-08.js"> </script>
+  </head>
+  <body onload="main()">
+    <h2>Canvas</h2>
+    <canvas id="display"></canvas>
+    <img src="logo-urjc.png" alt="No encontrada" id="logo-urjc">
+    <p>Texto de prueba</p>
+  </body>
+</html>
+```
+
+En el **fichero de estilo** hemos cambiado la **propiedad display** de la imagen a **none**, para que **no aparezca**:
+
+```css
+/* Estilo del canvas:
+   Lo bordeamos con una linea negra, y le damos
+   fondo azul para distinguirlo
+*/
+canvas {
+  background-color: lightblue;
+  border-style: solid;
+  border-width: 1px;
+  border-color: black;
+}
+
+/* Imagen deshabilitada
+   Se usa para leerla desde js y
+   meterla en el canvas */
+#logo-urjc {
+  display: none;
+}
+```
+
+Desde el fichero **javascript** accedemos al elemento **imagen** y usando el método **drawImage()** lo insertamos en el **canvas**, haciendo que la esquina superior izquierda de la imagen esté en la **coordenada (15, 18)** 
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 500;
+  canvas.height = 250;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Leer la imagen del documento html
+  //-- Esta deshabilitada
+  var logo = document.getElementById("logo-urjc");
+
+  //-- Insertar la imagen en el canvas
+  ctx.drawImage(logo, 15,18);
+}
+```
+
+Este es el **resultado** en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-08.png)
+
 (TODO)
 
-Poniendo imágenes  
 Animaciones  
 
 ## Elemento Vídeo

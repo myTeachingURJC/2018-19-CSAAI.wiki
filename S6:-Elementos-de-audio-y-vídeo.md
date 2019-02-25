@@ -456,7 +456,7 @@ El **fichero HTML** es este:
 ```
 En el programa en **javascript** se define el objeto "objeto", que es el elemento que se quiere animar. Entre sus propiedades está su posición (x,y) y su velocidad. Se han definido **4 métodos**: para inicializarlo (init), dibujarlo (draw), actualizar su posición (update) y volver a su posición inicial (reset)
 
-Además se ha definido otro objeto: el **tablero**. Es el que contiene el **canvas**, el **botón de start** y el **temporizador**. Una vez definidos los objetos, se inicializan, invocando a sus métodos init() y se **dibuja el objeto** en su posición inicial
+Además se ha definido otro objeto: el **tablero**. Es el que contiene el **canvas**, el **botón de start** y el **temporizador**. Una vez definidos los objetos, se inicializan, invocando a sus métodos **init()** y se **dibuja el objeto** en su posición inicial
 
 ```javascript
 function main()

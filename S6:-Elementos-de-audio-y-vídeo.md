@@ -432,6 +432,8 @@ El **algoritmo** para hacer las animaciones es el siguiente:
 
 Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hacia la derecha, con una cierta velocidad al apretar el **botón de start**
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/anim-01.gif)
+
 (TODO)
 
 ## Elemento Vídeo

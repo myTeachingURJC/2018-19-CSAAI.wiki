@@ -18,6 +18,7 @@
   * [Ejemplo 7: Poniendo textos](#ejemplo-7-poniendo-textos)
   * [Ejemplo 8: Poniendo imágenes](#ejemplo-8-poniendo-im%C3%A1genes)
 * [Animaciones](#animaciones)
+  * [Ejemplo 9: Movimiento horizontal de un rectángulo](#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

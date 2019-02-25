@@ -435,7 +435,132 @@ Como ejemplo de **animación**, haremos que un **rectángulo rojo** se mueva hac
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/anim-01.gif)
 
-(TODO)
+El fichero HTML es este:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Animación 1</title>
+    <link rel="stylesheet" href="anim-01.css">
+    <script src="anim-01.js"> </script>
+  </head>
+  <body onload="main()">
+    <h2>Canvas</h2>
+    <canvas id="display"></canvas>
+    <br>
+    <button type="button" id="start">Go!</button>
+  </body>
+</html>
+```
+En el programa en **javascript** se define el objeto "objeto", que es el elemento que se quiere animar. Entre sus propiedades está su posición (x,y) y su velocidad. Se han definido **4 métodos**: para inicializarlo (init), dibujarlo (draw), actualizar su posición (update) y volver a su posición inicial (reset)
+
+Además se ha definido otro objeto: el **tablero**. Es el que contiene el **canvas**, el **botón de start** y el **temporizador**. Una vez definidos los objetos, se inicializan, invocando a sus métodos init() y se **dibuja el objeto** en su posición inicial
+
+```javascript
+function main()
+{
+
+  //-- Objeto a mover
+  var objeto = {
+    x : 10,   //-- Cooudenada x
+    y : 40,   //-- Coordenada y
+    vx: 4,    //-- Velocidad en x
+    ctx : null,  //-- Contexto
+    done: false, //-- Si el objeto ha llegado al final
+
+    //-- Inicializar el objeto
+    init : function (ctx) {
+      this.ctx = ctx;
+    },
+
+    //-- Dibujar el objeto
+    draw : function () {
+      this.ctx.fillStyle = 'red';
+      this.ctx.fillRect(this.x, this.y, 20, 20)
+      this.ctx.strokeRect(this.x, this.y, 20, 20)
+    },
+
+    //-- Actualizar la posicion del objeto y redibujar
+    update : function () {
+      this.x += this.vx;
+      if (this.x > (tablero.canvas.width - 30))
+        this.done = true;
+      this.draw()
+    },
+
+    //-- Objeto a su estado inicial
+    reset : function () {
+      this.x = 10;
+      this.done = false;
+    }
+  }
+
+  //-- Objeto tablero
+  var tablero = {
+    canvas : document.getElementById("display"),
+    start : document.getElementById("start"),
+    ctx : null,
+    timer : null,
+
+    //-- Actualizar el tablero
+    update : function () {
+      this.clear();
+      objeto.update();
+
+      //-- Si objeto ha llegado al fial
+      if (objeto.done) {
+
+        //-- Eliminar el timer
+        clearInterval(this.timer);
+        this.timer = null;
+
+        //-- Resetea objeto
+        objeto.reset();
+
+        //-- Borrar tablero
+        this.clear();
+
+        //-- Dibujar objeto en el origen
+        objeto.draw();
+
+      }
+    },
+
+    //-- Borrar el tablero
+    clear : function () {
+      this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+    },
+
+    //-- Inicializar el tablero
+    init : function () {
+      this.ctx = this.canvas.getContext("2d");
+      this.canvas.width = 300;
+      this.canvas.height = 100;
+
+      //-- Cuando se pulsa el botón de start
+      //-- se actualiza el tablero cada 20ms
+      this.start.onclick = () => {
+        if (!this.timer) {
+          this.timer = setInterval(()=>{tablero.update()},20);
+        }
+      }
+    },
+
+  }
+
+  //-- Inicializar tablero
+  tablero.init()
+
+  //-- Inicializar el objeto
+  objeto.init(tablero.ctx)
+
+  //-- Dibujar el objeto
+  objeto.draw()
+}
+```
+Al apretar el **botón de start** se desencadena todo el proceso: se **activa** el temporizador que invoca a la función **update()** del tablero cada **20ms**. Esta función **borra el canvas**, **actualiza** la posición del objeto y lo **dibuja**. También comprueba si el objeto ha llegado al **final**. Si es así se inicializa y se elimina el temporizador
 
 ## Elemento Vídeo
 

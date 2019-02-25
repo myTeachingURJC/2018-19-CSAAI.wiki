@@ -312,6 +312,9 @@ El **resultado** es:
 
 (TODO)
 
+Poniendo imágenes  
+Animaciones  
+
 ## Elemento Vídeo
 
 ### Atributos

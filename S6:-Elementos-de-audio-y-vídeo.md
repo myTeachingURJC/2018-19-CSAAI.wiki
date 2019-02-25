@@ -416,6 +416,8 @@ Este es el **resultado** en el **navegador**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-08.png)
 
+## Animaciones
+
 (TODO)
 
 Animaciones  

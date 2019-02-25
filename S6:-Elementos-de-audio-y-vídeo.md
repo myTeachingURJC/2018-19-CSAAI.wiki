@@ -310,6 +310,34 @@ El **resultado** es:
 
 ### Ejemplo 7: Poniendo textos
 
+En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. Con la propiedad **font* establecemos el tamaño y el tipo de letra
+
+```javascript
+function main()
+{
+
+  //-- Obtener el elemento canvas
+  var canvas = document.getElementById("display");
+
+  //-- Definir el tamaño del canvas
+  canvas.width = 200;
+  canvas.height = 100;
+
+  //-- Obtener su contexto, para dibujar en él
+  var ctx = canvas.getContext("2d");
+
+  //-- Texto solido
+  ctx.font = "25px Arial";
+  ctx.fillStyle = 'yellow'
+  ctx.fillText("Texo sólido", 10, 30);
+
+  //-- Texto trazo
+  ctx.strokeStyle = 'blue';
+  ctx.font = "35px Arial";
+  ctx.strokeText("Texto trazo", 5, 80);
+}
+```
+
 (TODO)
 
 Poniendo imágenes  

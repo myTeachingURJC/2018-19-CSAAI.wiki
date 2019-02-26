@@ -630,6 +630,48 @@ Y en esta **animación** se muestran en acción:
 
 ### Ejemplo 12: Control desde javascript
 
+Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. Esto nos permite definir **nuestros propios controles**. En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. El **HTML** es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 3</title>
+    <script src="video-03.js"></script>
+  </head>
+  <body onload="main();">
+    <h2>Vídeo</h2>
+    <p>Control desde Javascript</p>
+    <video width="300" height="200" id="video">
+      <source src="test.mp4" type="video/mp4">
+     </video>
+     <br>
+  <button type="button" id="play">Play/Stop</button>
+  <button type="button" id="big">Big</button>
+  <button type="button" id="small">Small</button>
+  <button type="button" id="time2">Time 0:2</button>
+
+  </body>
+</html>
+```
+
+En el **fichero javascript** leemos los **elementos de interfaz**. El vídeo lo situamos en el **objeto vídeo**, y sobre el que actuamos. Los **métodos** usados son:
+
+* **play()**: Reproducir el vídeo
+* **pause()**: Detener el vídeo
+
+Y las **propiedades** usadas son:
+
+* **width**: anchura del vídeo
+* **height**: Altura del vídeo
+* **currentTime**: Tiempo actual del vídeo (por donde va la reproducción)
+* **paused**: Indica si el vídeo está pausado o no
+
+Al verlo en el **navegador** nos aparece esto:
+
+
+
 (TODO)
 
 https://www.w3schools.com/html/html5_video.asp

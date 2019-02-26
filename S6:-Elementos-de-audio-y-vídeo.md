@@ -625,10 +625,11 @@ Este es el aspecto que tienen los controles en el **navegador**:
 
 Y en esta **animación** se muestran en acción:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
 
+### Ejemplo 12: Control desde javascript
 
 (TODO)
-* Javascript
 
 https://www.w3schools.com/html/html5_video.asp
 

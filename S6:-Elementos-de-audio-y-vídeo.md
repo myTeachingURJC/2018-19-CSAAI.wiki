@@ -672,14 +672,9 @@ Al verlo en el **navegador** nos aparece esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-05.png)
 
-Y en esta **animación** lo vemos en funcionamiento:
+Y en esta **animación** lo vemos en **funcionamiento**:
 
-
-
-
-(TODO)
-
-https://www.w3schools.com/html/html5_video.asp
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-06.gif)
 
 ## Youtube
 
@@ -695,6 +690,7 @@ https://www.w3schools.com/html/html5_audio.asp
 
 * [Dispositivas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
 * [Tutorial del canvas en el W3School](https://www.w3schools.com/html/html5_canvas.asp)
+* [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)
 
 # El rincón friki
 

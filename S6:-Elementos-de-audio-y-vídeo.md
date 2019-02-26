@@ -600,7 +600,7 @@ Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación
 
 ### Ejemplo 11: Vídeo con controles
 
-Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos controles básicos para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
+Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos **controles básicos** para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
 
 ```html
 <!DOCTYPE html>
@@ -619,10 +619,15 @@ Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparece
 </html>
 ```
 
+Este es el aspecto que tienen los controles en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-03.png)
+
+Y en esta **animación** se muestran en acción:
+
 
 
 (TODO)
-* Controles
 * Javascript
 
 https://www.w3schools.com/html/html5_video.asp

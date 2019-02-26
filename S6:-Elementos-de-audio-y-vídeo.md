@@ -670,6 +670,11 @@ Y las **propiedades** usadas son:
 
 Al verlo en el **navegador** nos aparece esto:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-05.png)
+
+Y en esta **animación** lo vemos en funcionamiento:
+
+
 
 
 (TODO)

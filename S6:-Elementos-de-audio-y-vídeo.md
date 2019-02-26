@@ -600,6 +600,27 @@ Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación
 
 ### Ejemplo 11: Vídeo con controles
 
+Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos controles básicos para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 2</title>
+  </head>
+  <body>
+    <h2>Vídeo</h2>
+    <video width="300" height="200" controls>
+      <source src="test.mp4" type="video/mp4">
+     </video>
+    <p>Vídeo con controles</p>
+  </body>
+</html>
+```
+
+
+
 (TODO)
 * Controles
 * Javascript

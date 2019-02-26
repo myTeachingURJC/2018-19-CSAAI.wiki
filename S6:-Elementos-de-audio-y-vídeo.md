@@ -708,21 +708,23 @@ Hay que indicar **/embed** y a continuación el identificador del vídeo en yout
 
 En el **navegador** se muestra de la siguiente manera:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-01.png)
 
+Y en esta **animación** se muestra en funcionamiento:
 
-(TODO)
-https://www.w3schools.com/html/html_youtube.asp
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-02.gif)
 
 ## Elemento Audio
 
-https://www.w3schools.com/html/html5_audio.asp
-(TODO)
+El Audio funciona exactamente igual que el vídeo. Para más información y ejemplos se puede consultar este [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
 
 ## Descargas
 
 * [Dispositivas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
 * [Tutorial del canvas en el W3School](https://www.w3schools.com/html/html5_canvas.asp)
 * [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)
+* [Tutorial de vídeos en youtube en el W3School](https://www.w3schools.com/html/html_youtube.asp)
+* [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
 
 # El rincón friki
 

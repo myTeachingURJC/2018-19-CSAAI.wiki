@@ -24,6 +24,7 @@
   * [Ejemplo 11: Vídeo con controles](#ejemplo-11-v%C3%ADdeo-con-controles)
   * [Ejemplo 12: Control desde Javascript](#ejemplo-12-control-desde-javascript)
 * [Youtube](#youtube)
+* [Elemento Audio](#elemento-audio)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

@@ -597,6 +597,8 @@ Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
 
+### Ejemplo 11: Vídeo con controles
+
 (TODO)
 * Controles
 * Javascript

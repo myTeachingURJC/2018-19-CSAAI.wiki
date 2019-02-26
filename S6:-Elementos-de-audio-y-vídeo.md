@@ -679,6 +679,37 @@ Y en esta **animación** lo vemos en **funcionamiento**:
 
 ## Youtube
 
+Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etiqueta iframe**. Con el atributo src indicamos la URL del vídeo de youtube, pero con un **formato** diferente:
+
+```
+https://www.youtube.com/embed/identificador-youtube
+```
+
+Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube. En este fichero HTML se muestra un ejemplo:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Youtube 1</title>
+  </head>
+  <body>
+    <h2>Víde Youtube</h2>
+
+    <iframe width="420" height="315"
+       src="https://www.youtube.com/embed/fLjjrJ7bun8">
+   </iframe>
+   <p>Vídeo en youtube</p>
+
+  </body>
+</html>
+```
+
+En el **navegador** se muestra de la siguiente manera:
+
+
+
 (TODO)
 https://www.w3schools.com/html/html_youtube.asp
 

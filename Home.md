@@ -42,7 +42,7 @@
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://felicidadaqm.github.io/2018-19-CSAAI-mi-calc))
 * [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergioaladid.github.io/2018-19-CSAAI-mi-calc))
 * [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://martaquintana.github.io/2018-19-CSAAI-mi-cal))
-* [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://claualbra.github.io/2018-19-CSAAI-mi-calc))
+* [Claudia Álvarez Bravo](https://github.com/claualbra) ([CV](https://claualbra.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://claualbra.github.io/2018-19-CSAAI-mi-calc/mihtml.html))
 * [Isaac Merchan Blanco](https://github.com/im3r20) ([CV](https://im3r20.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://im3r20.github.io/2018-19-CSAAI-mi-calc))
 * [Jose Bonoko](https://github.com/JoseBonoko) ([CV](https://JoseBonoko.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JoseBonoko.github.io/2018-19-CSAAI-mi-cal))
 * [Iván Miguel Molinero](https://github.com/ivanmiguelmolinero) ([CV](https://ivanmiguelmolinero.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://ivanmiguelmolinero.github.io/2018-19-CSAAI-mi-calc))

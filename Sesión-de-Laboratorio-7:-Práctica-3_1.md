@@ -14,18 +14,18 @@ Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikip
 
 El juego está pensado para **2 jugadores**. Cada jugador moverá su raqueta con dos teclas: arriba y abajo. Habrá una tecla adicional para el saque. Inicialmente sacará el jugador 1. Los siguientes saques los hace el jugador que ha perdido el punto. Cuando un jugador gana el punto, se incrementa su puntuación en 1
 
-En la versión básica, el ángulo de la pelota se puede dejar constante (por ejemplo a 45 grados: mismo incremento horizontal que vertical). La chocar contra la raqueta siplemente cambia de signo su incremento horizontal
+En la **versión básica**, el **ángulo de la pelota** se puede dejar constante (por ejemplo a 45 grados: mismo incremento horizontal que vertical). Al chocar contra la raqueta simplemente cambia de signo su incremento horizontal
 
 En esta versión básica, tampoco hace falta que tenga sonido
 
 ### Mejoras (Opcionales)
 
-* Implementa la lógica necesaria para que una de las raquetas las controle el ordenador. De manera que pueda jugar un jugador contra la máquina
-* Cambio del ángulo de rebote: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
-* Introducción de sonidos: pitidos cuando se produzcan los golpes de la raqueta o los rebotes de la bola en el campo
-* Velocidad y ángulo aleatorios de la bola en el saque: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible
-* Añadir un cronómetro de la duración del juego: Al sacar se pone en marcha. Con cada tanto anotado se para
-* ¿Se te ocurren otras mejoras? ¡Adelante! ¡Usa tu creatividad para añadir nuevas funcionalidades a tu juego retro!
+* Implementa la **lógica** necesaria para que una de la raqueta del **jugador 2** la **controle el ordenador**. De manera que se pueda jugar un jugador contra la máquina
+* **Cambio del ángulo de rebote**: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
+* **Introducción de sonidos**: pitidos cuando se produzcan los golpes de la raqueta o los rebotes de la bola en el campo
+* **Velocidad y ángulo aleatorios de la bola en el saque**: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible
+* **Añadir un cronómetro** de la duración del juego: Al sacar se pone en marcha. Con cada tanto anotado se para
+* ¿Se te ocurren otras mejoras? ¡Adelante! ¡Usa tu **creatividad** para añadir nuevas funcionalidades a tu juego retro!
 
 ## Actividades guiadas
 

@@ -1,7 +1,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 7-Marzo-2019
 * **Objetivos de la sesión**: 
-  * TODO
+  * Presentar la práctica 3
+  * Experimentar con el canvas
+  * Aprender a hacer las primeras animaciones
+  * Lectura de eventos del teclado
 
 ## Enunciado Práctica 3
 

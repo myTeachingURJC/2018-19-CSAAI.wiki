@@ -1,5 +1,5 @@
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 27-Febrero-2019
+* **Fecha**: Jueves, 28-Febrero-2019
 * **Objetivos de la sesión**: 
   * Terminar la calculadora
   

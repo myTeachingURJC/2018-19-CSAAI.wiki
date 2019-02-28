@@ -5,7 +5,7 @@
 
 ## Enunciado Práctica 3
 
-Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este **vídeo de youtube** puedes ver un ejemplo de cómo era el juego original (1972)
+Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este [vídeo de youtube](https://www.youtube.com/watch?v=fiShX2pTz9A) puedes ver un ejemplo de cómo era el juego original (1972)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fiShX2pTz9A/0.jpg)](https://www.youtube.com/watch?v=fiShX2pTz9A)
 

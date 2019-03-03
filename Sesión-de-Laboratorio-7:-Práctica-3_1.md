@@ -122,7 +122,7 @@ En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://git
 
 ### Animando la bola
 
-Hacemos un ejemplo para **animar la bola**, siguiendo el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero en nuestro **canvas**
+Haremos un ejemplo para **animar la bola**, siguiendo el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero en nuestro **canvas**
 
 En el **fichero html** colocamos un **botón** para **sacar**
 

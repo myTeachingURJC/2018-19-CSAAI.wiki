@@ -271,8 +271,6 @@ y en esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-05.gif)
 
-(TODO)
-
 ### Movimiento con teclas
 * (TODO)
 

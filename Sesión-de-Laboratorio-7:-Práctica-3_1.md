@@ -120,7 +120,10 @@ En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://git
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-03.png)
 
 ### Un cubo animado
-* (TODO)
+
+Vamos **poner en marcha** el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero con nuestro **canvas**
+
+(TODO)
 
 ### Movimiento con teclas
 * (TODO)

@@ -16,6 +16,7 @@
   * [Pintando elementos](#pintando-elementos)
   * [Animando la bola](#animando-la-bola)
   * [Movimimento con teclas](#movimiento-con-teclas)
+  * [Ejemplo: detectando pulsaciones y liberaciones de teclas](#ejemplo-detectando-pulsaciones-y-liberaciones-de-teclas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

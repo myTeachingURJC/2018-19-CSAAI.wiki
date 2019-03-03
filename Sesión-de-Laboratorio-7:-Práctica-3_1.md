@@ -8,7 +8,7 @@
 
 ## Contenido 
 
-* [Enunciado práctica 3]()
+* [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)

@@ -383,9 +383,9 @@ function main()
 }
 ```
 
-En esta **animación** se muestra en funcionamiento. Se aprietan **diferentes teclas** para que lo que ocurre
+En esta **animación** se muestra en funcionamiento. Se aprietan **diferentes teclas** para ver lo que ocurre
 
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-08.gif)
 
 ## Actividades no guiadas
 

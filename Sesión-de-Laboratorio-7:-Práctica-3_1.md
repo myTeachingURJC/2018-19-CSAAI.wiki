@@ -274,7 +274,64 @@ y en esta **animación** se muestra su funcionamiento
 
 ### Movimiento con teclas
 
-Podemos detectar la **pulsación de teclas** en la ventana actual de nuestro navegador. Tenemos acceso a los eventos de la ventana activa mediante el **objeto window**. Así, para que se ejecute función de retrollamada al apretarse una tecla cambiamos el manejador **window.onkeydown()**
+Podemos detectar la **pulsación de teclas** en la ventana actual de nuestro navegador. Tenemos acceso a los eventos de la ventana activa mediante el **objeto window**. Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un función de retrollamada al apretarse una tecla cambiamos el manejador **window.onkeydown()**
+
+#### Ejemplo: Detectando la tecla espacio
+
+Cada vez que se aprieta la **tecla espacio**, se cambia el **color del fondo** de un párrafo. Este es el **fichero HTML**
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 01</title>
+    <script src="teclas-01.js"></script>
+  </head>
+  <body onload="main();">
+    <p id="texto">Prueba de lectura de teclas:</p>
+    <p>Pulsa la tecla ESPACIO</p>
+  </body>
+</html>
+```
+
+En el código javascript establecemos la función de retrollamada para el evento keydown. Esta función se invoca con el parámetro e, que tiene definido el atributo key con el carácter recibido. Para detectar el **espacio** se usa la comdición **e.key == ' '**
+
+```javascript
+function main()
+{
+  console.log("Teclas: Main: Start!")
+
+  //-- Obtener el párrafo
+  texto = document.getElementById('texto')
+
+  //-- Función de retrollamada de la pulsación de una tecla
+  window.onkeydown = (e) => {
+
+    //-- Eliminar el comportamiento por defecto de la tecla
+    e.preventDefault();
+
+    //-- Detectar si es la tecla Espacio
+    if (e.key == ' ') {
+
+      //-- Cambiar el fondo del texto. Si no tenía se pone
+      //-- rojo. Si ya era rojo se quita
+      if (texto.style.backgroundColor == "") {
+        texto.style.backgroundColor = "red"
+      } else {
+        texto.style.backgroundColor = ""
+      }
+    }
+  }
+}
+```
+Al **ejectarlo** vemos esto en el **navegador**:
+
+(pantallazo)
+
+(animación)
+
+#### Ejemplo: Detectando Pulsaciones y liberaciones de teclas
 
 
 

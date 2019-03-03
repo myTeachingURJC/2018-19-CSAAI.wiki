@@ -13,6 +13,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
   * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
+  * [Pintando elementos](#pintando-elementos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

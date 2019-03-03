@@ -115,6 +115,10 @@ function main()
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-02.png)
 
+En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-5-tirando-l%C3%ADneas) y [cómo poner texto](#ejemplo-7-poniendo-textos). Usando rectángulos, líneas y texto... ¿Podrías dibujar los siguientes elementos?: Raquetas, bola, red y puntuaciones
+
+
+
 (TODO)
 
 ### Un cubo animado

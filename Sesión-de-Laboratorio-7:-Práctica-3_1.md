@@ -94,7 +94,7 @@ En el **navegador** vemos lo siguiente:
 
 ### Pintando elementos
 
-Empezamos pintando una de las raquetas del juego, de color blanco, situada en una posición cualquiera:
+Empezamos **pintando** una de las **raquetas** del juego, de color **blanco**, situada en una **posición cualquiera**:
 
 ```javascript
 function main()

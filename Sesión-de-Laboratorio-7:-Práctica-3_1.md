@@ -50,7 +50,7 @@ En esta versión básica, tampoco hace falta que tenga sonido
 * Empieza con la práctica 3
 * Empieza haciendo un programa javascript que haga que **una bola rebote por el canvas**. Modela la bola para que sea un **objeto**, que luego reutilizarás en tu juego
 * Haz otro programa que permita **mover una raqueta** mediante las **teclas**. Modélalo también como un **objeto**, para luego reutilizarlo en tu juego como una de las raquetas
-* Tu juego tendrá al menos **tres objetos definidos**: la bola, la raqueta y el tablero. Piensa en sus propiedades y métodos. Al menos habrá 2 raquetas, por lo que tendrás que crearlas con la función constructora. La bola sólo hay 1, pero es un mejor diseño si también la creas con otra función constructora
+* Tu juego tendrá al menos **tres objetos definidos**: la bola, la raqueta y el tablero. Piensa en sus propiedades y métodos. Al menos habrá 2 raquetas, por lo que tendrás que crearlas con la función constructora. Sólo hay 1 bola, pero es un mejor diseño si también la creas con otra función constructora
 * Combínalo todo para crear la primera versión del juego
 
 # Autor

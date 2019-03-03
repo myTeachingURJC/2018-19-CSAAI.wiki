@@ -263,6 +263,10 @@ function main()
 }
 ```
 
+En el **navegador** veremos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-04.png)
+
 (TODO)
 
 ### Movimiento con teclas

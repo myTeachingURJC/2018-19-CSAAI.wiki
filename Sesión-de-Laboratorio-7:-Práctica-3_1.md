@@ -94,6 +94,27 @@ En el **navegador** vemos lo siguiente:
 
 ### Pintando elementos
 
+Empezamos pintando una de las raquetas del juego, de color blanco, situada en una posición cualquiera:
+
+```javascript
+function main()
+{
+  console.log("Pong: Main: Start!")
+
+  var canvas = document.getElementById('display')
+  canvas.width = 600;
+  canvas.height = 400;
+
+  var ctx = canvas.getContext("2d");
+
+  //-- Raquetas
+  ctx.fillStyle = 'white';
+  ctx.fillRect(50,100, 10, 40)
+}
+```
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-01.png)
+
 (TODO)
 
 ### Un cubo animado

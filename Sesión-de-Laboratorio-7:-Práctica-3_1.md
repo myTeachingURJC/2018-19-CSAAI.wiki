@@ -20,7 +20,7 @@ En esta versión básica, tampoco hace falta que tenga sonido
 
 ### Mejoras (Opcionales)
 
-* Implementa la **lógica** necesaria para que una de la raqueta del **jugador 2** la **controle el ordenador**. De manera que se pueda jugar un jugador contra la máquina
+* Implementa la **lógica** necesaria para que una de la raquetas del **jugador 2** la **controle el ordenador**. De manera que se pueda jugar contra la máquina
 * **Cambio del ángulo de rebote**: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
 * **Introducción de sonidos**: pitidos cuando se produzcan los golpes de la raqueta o los rebotes de la bola en el campo
 * **Velocidad y ángulo aleatorios de la bola en el saque**: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible

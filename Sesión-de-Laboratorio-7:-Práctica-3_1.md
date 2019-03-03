@@ -273,6 +273,11 @@ y en esta **animación** se muestra su funcionamiento
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-05.gif)
 
 ### Movimiento con teclas
+
+Podemos detectar la **pulsación de teclas** en la ventana actual de nuestro navegador. Tenemos acceso a los eventos de la ventana activa mediante el **objeto window**. Así, para que se ejecute función de retrollamada al apretarse una tecla cambiamos el manejador **window.onkeydown()**
+
+
+
 * (TODO)
 
 ## Actividades no guiadas

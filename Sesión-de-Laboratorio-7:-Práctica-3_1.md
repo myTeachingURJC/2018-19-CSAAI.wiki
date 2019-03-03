@@ -87,7 +87,9 @@ function main()
 }
 ```
 
-(TODO)
+En el **navegador** vemos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-01.png)
 
 ### Pintando elementos
 

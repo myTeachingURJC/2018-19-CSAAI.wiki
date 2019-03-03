@@ -6,6 +6,21 @@
   * Aprender a hacer las primeras animaciones
   * Lectura de eventos del teclado
 
+## Contenido 
+
+* [Enunciado práctica 3]()
+* [Actividades guiadas](#actividades-guiadas)
+  * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
+  * [Proyecto hola mundo](#proyecto-hola-mundo)
+  * [Entendiendo las URLs](#entendiendo-las-urls)
+  * [Nuestra primera URL](#nuestra-primer-url)
+  * [Pasando parámetros a través de la URL](#pasando-par%C3%A1metros-a-trav%C3%A9s-de-la-url)
+  * [Mi primera plantilla](#mi-primera-plantilla)
+* [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
 ## Enunciado Práctica 3
 
 Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este [vídeo de youtube](https://www.youtube.com/watch?v=fiShX2pTz9A) puedes ver un ejemplo de cómo era el juego original (1972)

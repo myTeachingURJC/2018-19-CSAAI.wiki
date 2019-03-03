@@ -325,11 +325,13 @@ function main()
   }
 }
 ```
-Al **ejectarlo** vemos esto en el **navegador**:
+Al **ejecutarlo** vemos esto en el **navegador**:
 
-(pantallazo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-06.png)
 
-(animación)
+Y en esta **animación** lo vemos el funcionamiento. Se está **apretando la tecla espacio** para ver qué ocurre
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-07.gif)
 
 #### Ejemplo: Detectando Pulsaciones y liberaciones de teclas
 

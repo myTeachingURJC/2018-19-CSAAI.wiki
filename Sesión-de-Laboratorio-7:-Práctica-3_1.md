@@ -11,6 +11,7 @@
 * [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
   * [Mejoras (opcionales)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-7:-Pr%C3%A1ctica-3_1#mejoras-opcionales)
 * [Actividades guiadas](#actividades-guiadas)
+  * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

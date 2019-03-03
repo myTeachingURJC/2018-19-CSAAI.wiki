@@ -74,6 +74,18 @@ En el **fichero de estilo** establecemos el **fondo negro** para el canvas
   background-color: black;
 }
 ```
+En el **fichero javascript** establecemos las dimensiones del canvas: **600x400**
+
+```javascript
+function main()
+{
+  console.log("Pong: Main: Start!")
+
+  var canvas = document.getElementById('display')
+  canvas.width = 600;
+  canvas.height = 400;
+}
+```
 
 (TODO)
 

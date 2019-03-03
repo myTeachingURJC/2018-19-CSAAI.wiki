@@ -41,6 +41,10 @@ En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/20
 
 (TODO)
 
+### Pintando elementos
+
+(TODO)
+
 ### Un cubo animado
 * (TODO)
 

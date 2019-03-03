@@ -15,6 +15,7 @@
   * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
   * [Pintando elementos](#pintando-elementos)
   * [Animando la bola](#animando-la-bola)
+  * [Movimimento con teclas](#movimiento-con-teclas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

@@ -12,6 +12,7 @@
   * [Mejoras (opcionales)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-7:-Pr%C3%A1ctica-3_1#mejoras-opcionales)
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
+  * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

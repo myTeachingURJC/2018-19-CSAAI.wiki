@@ -113,7 +113,7 @@ function main()
 }
 ```
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-01.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-02.png)
 
 (TODO)
 

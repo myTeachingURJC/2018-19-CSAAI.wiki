@@ -120,9 +120,29 @@ En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://git
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-03.png)
 
-### Un cubo animado
+### Animando la bola
 
-Vamos **poner en marcha** el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero con nuestro **canvas**
+Hacemos un ejemplo para **animar la bola**, siguiendo el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero en nuestro **canvas**
+
+En el **fichero html** colocamos un **botón** para **sacar**
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Bola</title>
+    <link rel="stylesheet" href="pelota.css">
+    <script src="pelota.js"> </script>
+  </head>
+  <body onload="main();">
+   <p>Mi juego del pong...</p>
+   <canvas id="display"></canvas>
+   <br>
+   <button type="button" id="sacar">Sacar</button>
+  </body>
+</html>
+```
 
 (TODO)
 

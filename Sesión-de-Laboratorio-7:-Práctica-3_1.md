@@ -335,6 +335,23 @@ Y en esta **animación** lo vemos el funcionamiento. Se está **apretando la tec
 
 #### Ejemplo: Detectando Pulsaciones y liberaciones de teclas
 
+Para detectar la **liberación de una tecla** se usa el **evento keyup**. En este ejemplo se muestra la información de la **tecla apretada**: su nombre y su código, mientras se mantiene apretada. Al **liberarla** se elimina esta info. El **fichero HTML** es este:
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 02</title>
+    <script src="teclas-02.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Pulsa una tecla</p>
+    <p id="texto"></p>
+  </body>
+</html>
+```
+
 
 
 * (TODO)

@@ -37,7 +37,7 @@ En esta versión básica, tampoco hace falta que tenga sonido
 
 ### Puesta en marcha del canvas
 
-En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-1-creando-el-canvas) vimo cómo poner un **canvas** en marcha. Aquí lo adaptaremos para el juego del pong
+En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-1-creando-el-canvas) vimo cómo poner un **canvas** en marcha. Aquí lo adaptaremos para el juego del **pong**
 
 (TODO)
 

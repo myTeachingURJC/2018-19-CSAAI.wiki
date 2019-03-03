@@ -353,9 +353,39 @@ Para detectar la **liberación de una tecla** se usa el **evento keyup**. En est
 </html>
 ```
 
+Este es el **código javascript**. En la propieda **e.keyCode** se encuentra el código de la tecla
+
+```javascript
+function main()
+{
+  console.log("Teclas: Main: Start!")
+
+  //-- Obtener el parrafo donde mostra la info
+  texto = document.getElementById('texto')
+
+  //-- Evento: Tecla pulsada
+  window.onkeydown = (e) => {
+
+    //-- Eliminar comportamiento predeterminado de la tecla
+    e.preventDefault();
+
+    //-- Mostrar la info de la tecla: Nombre y código
+    texto.innerHTML = "Tecla apretada: " + e.key + ' ' +
+                      "Código: " + e.keyCode
+  }
+
+ //-- Evento: Tecla liberada
+  window.onkeyup = (e) => {
+
+    //-- Eliminar la info
+    texto.innerHTML = ""
+  }
+}
+```
+
+En esta **animación** se muestra en funcionamiento. Se aprietan **diferentes teclas** para que lo que ocurre
 
 
-* (TODO)
 
 ## Actividades no guiadas
 

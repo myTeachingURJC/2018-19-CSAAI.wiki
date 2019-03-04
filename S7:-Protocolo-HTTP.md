@@ -10,6 +10,7 @@
 * [Introducción](#introducci%C3%B3n)
   * [Definiciones](#definiciones)
   * [Sobre HTTP](#sobre-http)
+  * [Ejemplo: Página web de varios objetos](#ejemplo-p%C3%A1gina-web-de-varios-objetos)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

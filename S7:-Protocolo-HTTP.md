@@ -109,6 +109,10 @@ Los **pasos** para la conexión entre el cliente y el servidor son:
 * El servidor envía un **mensaje de respuesta**
 * El servidor **cierra** la conexión TCP
 
+### Conexiones NO persistentes
+
+
+
 TODO
 
 ## Descargas

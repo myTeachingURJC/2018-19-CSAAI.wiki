@@ -47,6 +47,25 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 
 ## Ejemplo: Página web de varios objetos
 
+Tenemos la siguiente página web, cuyo fichero HTML base es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+    <link rel="stylesheet" href="mi-css.css">
+     <script src="mi-js.js"></script>
+  </head>
+  <body onload="main();">
+    <p>BIENVENIDO A MI WEB</p>
+    <img src="logo-urjc.png" alt="NOPE" id="logo">
+    <br>
+  </body>
+</html>
+```
+
 
 
 

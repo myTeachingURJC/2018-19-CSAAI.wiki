@@ -171,6 +171,10 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 ## Mensajes HTTP
 
+* Hay **dos tipos** de mensajes: de **solicitud** y de **respuesta**
+
+(Dibujo)
+
 TODO
 
 ## Descargas

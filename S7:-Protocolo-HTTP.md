@@ -175,7 +175,10 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/msg-01.png)
 
-* Ambos tienen el **mismo formato**. Su contenido son caracteres **ASCII planos**. Estructura: Cabeza + línea en blanco + cuerpo (opcional)
+* Ambos tienen el **mismo formato**:
+  * Caracteres **ASCII planos**
+  * Líneas terminadas en **\r\n**
+  * **Estructura**: Línea inicial + cabeceras + línea en blanco + cuerpo (opcional)
 
 (Dibujo)
 

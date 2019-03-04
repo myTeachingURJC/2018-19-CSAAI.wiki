@@ -98,6 +98,17 @@ Completamos el fichero HTML anterior con más etiquetas. ¿Cuantos objetos forma
 ```
 ## Conexión TCP en HTTP
 
+El **protocolo HTTP** utiliza **conexiones TCP** para la conexión entre el cliente y el servidor. Es siempre el cliente el que abre estas conexiones, y el servidor las cierra
+
+El protocolo HTTP **NO mantiene estado**. El servidor **NO** guarda información sobre las peticiones anteriores hechas por un cliente
+
+Los **pasos** para la conexión entre el cliente y el servidor son: 
+
+* El cliente **abre** una **conexión TCP** con el servidor
+* El cliente envía un **mensaje de petición**, solicitando un recurso al servidor
+* El servidor envía un **mensaje de respuesta**
+* El servidor **cierra** la conexión TCP
+
 TODO
 
 ## Descargas

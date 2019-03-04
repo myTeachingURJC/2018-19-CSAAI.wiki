@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/portada/Portada.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/portada/Portada.png)
 
 # Sesión 7: Protocolo HTTP
 

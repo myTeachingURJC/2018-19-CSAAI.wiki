@@ -15,6 +15,7 @@
   * [Modelo de tiempo de respuesta](#modelo-de-tiempo-de-respuesta)
   * [Conexiones NO persistentes](#conexiones-no-persistentes)
   * [Conexiones persistentes](#conexiones-persistentes)
+    * [Sin pipelining](#sin-pipelining)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

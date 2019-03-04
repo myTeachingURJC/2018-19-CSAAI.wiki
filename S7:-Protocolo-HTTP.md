@@ -127,15 +127,15 @@ Para analizar los **tiempos de respuestas** de las diferentes versiones de **HTT
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-01.png)
 
-1. El navegador abre una conexión TCP (Tardará un tiempo igual a RTT)
-2. Pide el primero objeto: El archivo HTML. Envía un mensaje de solicitud al servidor
-3. El servidor prepara el mensaje de respuesta, con el fichero HTML solicitado. Lo envía
-4. El servidor cierra la conexión TCP
-5. El cliente recibe el mensaje de respueta, que contiene el fichero HTML. Analiza el fichero y comprueba que tiene que pedir 3 fichero más: el css, el js y la imagen
-6. Repite los pasos 1-4 con el fichero CSS
-7. Repite los pasos 1-4 con el fichero JS
-8. Repite los pasos 1-4 con la imagen
-9. La página web está completa, y se puede mostrar totalmente al usuario
+1. El navegador **abre una conexión TCP** (Tardará un tiempo igual a RTT)
+2. Pide el **primero objeto**: El archivo HTML. Envía un **mensaje de solicitud** al servidor
+3. El servidor prepara el **mensaje de respuesta**, con el fichero HTML solicitado. Lo envía
+4. El servidor **cierra la conexión TCP**
+5. El cliente **recibe el mensaje de respueta**, que contiene el fichero HTML. **Analiza** el fichero y comprueba que tiene que **pedir 3 fichero más**: el css, el js y la imagen
+6. Repite los **pasos 1-4** con el **fichero CSS**
+7. Repite los **pasos 1-4** con el **fichero JS**
+8. Repite los **pasos 1-4** con la **imagen**
+9. La página web está **completa**, y se puede mostrar totalmente al usuario
 
 ### Conexiones Persistentes
 

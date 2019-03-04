@@ -163,7 +163,9 @@ Tenemos dos **formas** de utilizar las **conexiones persistentes**: con y sin pi
 
 #### Ejemplo: Comparativa
 
-TODO
+En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTTs**. Con la persistente sin pipelining **5 RTTs**, mientras que con la persistente con pipelining **3 RTTs**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-04.png)
 
 ## Descargas
 

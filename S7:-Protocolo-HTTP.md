@@ -125,8 +125,7 @@ Para analizar los **tiempos de respuestas** de las diferentes versiones de **HTT
 * Es el **comportamiento por defecto** de la versión 1.0 de HTTP:  **HTTP/1.0**
 * Utilizaremos de ejemplo el fichero HTML del apartado anterior: en total el cliente recibe **4 objetos**: el html + 3 ficheros adicionales
 
-
-TODO
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-01.png)
 
 ### Conexiones Persistentes
 

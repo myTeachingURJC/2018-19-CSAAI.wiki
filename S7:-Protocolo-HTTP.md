@@ -175,7 +175,37 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 (Dibujo)
 
+* Ambos tienen el **mismo formato**. Su contenido son caracteres **ASCII planos**. Estructura: Cabeza + línea en blanco + cuerpo (opcional)
+
+(Dibujo)
+
+### Mensajes de solicitud
+
 TODO
+
+### Mensajes de respuesta
+
+(TODO)
+
+### Cabeceras
+
+(TODO)
+
+## Cachés en clientes
+
+(TODO)
+
+## Proxyes (Intermediarios)
+
+(TODO)
+
+## Virtual Host
+
+(TODO)
+
+## Cookies
+
+(TODO)
 
 ## Descargas
 

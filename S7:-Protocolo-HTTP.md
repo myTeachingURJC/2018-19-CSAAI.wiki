@@ -68,7 +68,7 @@ Tenemos la siguiente página web, cuyo **fichero HTML** base es el siguiente:
 
 La **página completa** está formada por el **archivo HTM**L en sí, el **fichero de estilo** (mi-css.css), el **programa javascript** (mi-js.js) y la **imagen** (logo-urjc.png)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/http-02.png)
 
 
 TODO

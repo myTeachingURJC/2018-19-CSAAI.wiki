@@ -140,6 +140,8 @@ Para analizar los **tiempos de respuestas** de las diferentes versiones de **HTT
 
 ### Conexiones Persistentes
 
+TODO
+
 ## Descargas
 
 * [Dispositivas: HTTP](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/download/urjc--http.pdf)

@@ -30,6 +30,10 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 
 * [HTML](https://es.wikipedia.org/wiki/HTML): (HyperText Markup Language): Lenguaje que permite incluir en documentos enlaces a otros documentos mediante URLs
 
+## Sobre HTTP
+
+
+
 TODO
 
 ## Descargas

@@ -16,6 +16,7 @@
   * [Conexiones NO persistentes](#conexiones-no-persistentes)
   * [Conexiones persistentes](#conexiones-persistentes)
     * [Sin pipelining](#sin-pipelining)
+    * [Con pipelining](#con-pipelining)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

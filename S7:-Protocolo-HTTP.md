@@ -9,6 +9,7 @@
 
 * [Introducción](#introducci%C3%B3n)
   * [Definiciones](#definiciones)
+  * [Sobre HTTP](#sobre-http)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)
@@ -31,6 +32,20 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 * [HTML](https://es.wikipedia.org/wiki/HTML): (HyperText Markup Language): Lenguaje que permite incluir en documentos enlaces a otros documentos mediante URLs
 
 ## Sobre HTTP
+
+* HTTP se utiliza para transferir páginas web del servidor al navegador
+* Sigue el modelo **Cliente-Servidor**:
+  * **Cliente**: Es el navegador. Pide páginas y se las muestra la usuario
+  * **Servidor**: Aloja las páginas y se las entrega a los clientes que lo solicitan
+  * Funciona sobre **TCP**
+  * Por defecto HTTP escucha en el puerto 80
+  * HTTP sirve tanto para **contenido estático** (ficheros) como **contenido dinámico** (el resultado de ejecutar programas en el servidor)
+  * Una página web consta de uno o varios objetos
+  * Un objeto es un archivo (fichero HTML, foto JPG, programa javascript, hoja de estilo...) direccionable a través de su URL
+  * La mayoría de **páginas web** están formadas por un **archivo HTML base** y diversos **objetos** referenciados dentro del archivo como parte de la misma página
+
+## Ejemplo: Página web de varios objetos
+
 
 
 

@@ -33,7 +33,7 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 
 ## Sobre HTTP
 
-* HTTP se utiliza para transferir páginas web del servidor al navegador
+* HTTP se utiliza para **transferir páginas web** del servidor al navegador
 * Sigue el modelo **Cliente-Servidor**:
   * **Cliente**: Es el navegador. Pide páginas y se las muestra la usuario
   * **Servidor**: Aloja las páginas y se las entrega a los clientes que lo solicitan

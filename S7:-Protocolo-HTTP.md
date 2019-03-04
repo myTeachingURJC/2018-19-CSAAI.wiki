@@ -155,6 +155,13 @@ Tenemos dos **formas** de utilizar las **conexiones persistentes**: con y sin pi
 
 #### Con pipelining
 
+* Por defecto en HTTP/1.1
+* El cliente realiza la petición encuentro encuentra la referencia del objeto (No espera)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-03.png)
+
+#### Ejemplo: Comparativa
+
 TODO
 
 ## Descargas

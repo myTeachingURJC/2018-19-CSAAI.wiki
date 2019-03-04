@@ -173,7 +173,7 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 * Hay **dos tipos** de mensajes: de **solicitud** y de **respuesta**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/msg-01.png)
 
 * Ambos tienen el **mismo formato**. Su contenido son caracteres **ASCII planos**. Estructura: Cabeza + línea en blanco + cuerpo (opcional)
 

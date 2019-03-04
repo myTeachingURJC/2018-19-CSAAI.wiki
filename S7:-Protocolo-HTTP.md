@@ -22,7 +22,7 @@ TODO
 
 ## Descargas
 
-* [Dispositivas: HTTP]()
+* [Dispositivas: HTTP](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/download/urjc--http.pdf)
 
 # El rincón friki
 

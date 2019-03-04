@@ -18,10 +18,13 @@
 
 ## Introducción
 
-La **web** está cobrando cada vez más importancia. Uno de los motivos es su **sencillez**: sólo necesitamos tener instalado un navegador, en cualquier plataforma: ordenador, tablet, móvil...  Los dos actores principales de la web son el **navegador** (cliente) y el **servidor**. Hablan entre sí mediante el **protocolo HTTP**
+La **web** está cobrando cada vez más importancia. Uno de los motivos es su **sencillez**: sólo necesitamos tener instalado un **navegador**, en cualquier plataforma: ordenador, tablet, móvil...  Los dos actores principales de la web son el **navegador** (cliente) y el **servidor**. Hablan entre sí mediante el **protocolo HTTP**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/http-01.png)
 
+### Definiciones
+
+* 
 
 TODO
 

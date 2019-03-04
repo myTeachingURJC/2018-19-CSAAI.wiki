@@ -110,11 +110,24 @@ Los **pasos** para la conexión entre el cliente y el servidor son:
 * El servidor envía un **mensaje de respuesta**
 * El servidor **cierra** la conexión TCP
 
+### Modelo de tiempo de respuesta
+
+Para analizar los **tiempos de respuestas** de las diferentes versiones de **HTTP**, utilizaremos las siguientes **definiciones**:
+
+* **RTT**: Tiempo necesario para enviar un paquete "pequeño" desde el cliente al servidor y otro de vuelta del servidor al cliente
+
+* **Tiempo de respuesta**: Tiempo desde que se solicitua al servidor un objeto y se recibe en el cliente
+
 ### Conexiones NO persistentes
 
+* Se envía **un objeto** como máximo por **cada conexión TCP**
+* Es el **comportamiento por defecto** de la versión 1.0 de HTTP:  **HTTP/1.0**
+* Utilizaremos de ejemplo el fichero HTML del apartado anterior: en total el cliente recibe **4 objetos**: el html + 3 ficheros adicionales
 
 
 TODO
+
+### Conexiones Persistentes
 
 ## Descargas
 

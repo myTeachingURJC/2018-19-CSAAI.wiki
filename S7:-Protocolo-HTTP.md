@@ -47,7 +47,7 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 
 ## Ejemplo: Página web de varios objetos
 
-Tenemos la siguiente página web, cuyo fichero HTML base es el siguiente:
+Tenemos la siguiente página web, cuyo **fichero HTML** base es el siguiente:
 
 ```html
 <!DOCTYPE html>

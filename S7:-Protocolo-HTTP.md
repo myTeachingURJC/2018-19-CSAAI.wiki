@@ -140,6 +140,17 @@ Para analizar los **tiempos de respuestas** de las diferentes versiones de **HTT
 
 ### Conexiones Persistentes
 
+* **HTML/1.1** utiliza por defecto conexiones persistentes
+* Se permite enviar **más de un objeto** por una sola **conexión TCP**
+
+Tenemos dos **formas** de utilizar las **conexiones persistentes**: con y sin pipelining
+
+#### Sin pipelining
+
+TODO
+
+#### Con pipelining
+
 TODO
 
 ## Descargas

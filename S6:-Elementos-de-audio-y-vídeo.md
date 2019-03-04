@@ -3,7 +3,10 @@
 # Sesión 6: Elementos de audio y vídeo
 
 * **Tiempo**: 50min + 50min
-* **Objetivos**: TODO
+* **Objetivos**: 
+  * Manejo básico del canvas
+  * Animaciones en canvas
+  * Introducción a las etiquetas video y audio de HTML
 
 ## Contenido
 

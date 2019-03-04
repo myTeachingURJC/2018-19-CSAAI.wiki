@@ -66,7 +66,9 @@ Tenemos la siguiente página web, cuyo **fichero HTML** base es el siguiente:
 </html>
 ```
 
+La **página completa** está formada por el **archivo HTM**L en sí, el **fichero de estilo** mi-css.css, el **programa javascript** mi-js.js y la **imagen** logo-urjc.png
 
+(Dibujo)
 
 
 TODO

@@ -168,6 +168,10 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-04.png)
 
+## Mensajes HTTP
+
+TODO
+
 ## Descargas
 
 * [Dispositivas: HTTP](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/download/urjc--http.pdf)

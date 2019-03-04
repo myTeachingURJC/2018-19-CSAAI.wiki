@@ -180,7 +180,7 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
   * Líneas terminadas en **\r\n**
   * **Estructura**: Línea inicial + cabeceras + línea en blanco + cuerpo (opcional)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/msg-02.png)
 
 ### Mensajes de solicitud
 

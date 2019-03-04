@@ -24,7 +24,11 @@ La **web** está cobrando cada vez más importancia. Uno de los motivos es su **
 
 ### Definiciones
 
-* 
+* [HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto): (Hyper Text Transfer Protocol): Protocolo entre navegadores y servidores web para transferir documentos hipermedia
+
+* [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme): (Uniform Resource Locator): Interfaz común para acceder a diferentes tipos de servicios/documentos en la web a través de un sistema de nombres
+
+* [HTML](https://es.wikipedia.org/wiki/HTML): (HyperText Markup Language): Lenguaje que permite incluir en documentos enlaces a otros documentos mediante URLs
 
 TODO
 

@@ -67,7 +67,8 @@ TODO
 
 # Creditos
 
-* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/) y otros profesores del **departamento GSYC**
+
 
 # Licencia
 

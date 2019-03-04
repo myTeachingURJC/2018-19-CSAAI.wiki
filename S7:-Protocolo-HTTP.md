@@ -147,7 +147,10 @@ Tenemos dos **formas** de utilizar las **conexiones persistentes**: con y sin pi
 
 #### Sin pipelining
 
-TODO
+* La **conexión TCP** sólo se establece con la **primera petición**
+* Se **espera** a recibir un fichero antes de solicitar el siguiente
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/TCP-02.png)
 
 #### Con pipelining
 

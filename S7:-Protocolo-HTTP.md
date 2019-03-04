@@ -70,6 +70,32 @@ La **página completa** está formada por el **archivo HTM**L en sí, el **fiche
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/http-02.png)
 
+Para mostrar la página, el cliente hace en total **4 peticiones** al servidor: primero el html, luego la hoja de estilo, después el programa javascript y por último la imagen (el orden es el que está definido en el html)
+
+## Ejercicio
+
+Completamos el fichero HTML anterior con más etiquetas. ¿Cuantos objetos forman ahora la página web? ¿Cuántas peticiones realiza el cliente al servidor ahora?
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+    <link rel="stylesheet" href="mi-css.css">
+     <script src="mi-js.js"></script>
+  </head>
+  <body onload="main();">
+    <p>BIENVENIDO A MI WEB</p>
+    <img src="logo-urjc.png" alt="NOPE" id="logo">
+    <br/>
+    <a href="mi_fichero.pdf">Descargar</a>
+    <br/>
+    <a href="galeria.html">Acceso a la galería de fotos</a>
+  </body>
+</html>
+```
+
 
 TODO
 

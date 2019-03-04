@@ -11,6 +11,7 @@
   * [Definiciones](#definiciones)
   * [Sobre HTTP](#sobre-http)
   * [Ejemplo: Página web de varios objetos](#ejemplo-p%C3%A1gina-web-de-varios-objetos)
+* [Conexión TCP en HTTP](#conexi%C3%B3n-tcp-en-http)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

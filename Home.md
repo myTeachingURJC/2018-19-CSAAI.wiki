@@ -52,6 +52,7 @@
 * [Jose Manuel Barja](https://github.com/josemanuelbarja) ([CV](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-calc))
 * [Javier Jiménez Ramiro](https://github.com/jjimenezr) ([CV](https://jjimenezr.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jjimenezr.github.io/2018-19-CSAAI-mi-calc/mihtml.html))
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://juanmasoriano.github.io/2018-19-CSAAI-mi-calc/)) 
+* [Jonathan Alexander Toctaguano Quezada](https://github.com/tqjonathan) ([CV](https://tqjonathan.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://tqjonathan.github.io/2018-19-CSAAI-mi-calc))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/myCV.html)) ([Calculadora](https://lmillana.github.io/2018-19-CSAAI-mi-calc) repo no configurado)
 * [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JOrtizN.github.io/2018-19-CSAAI-mi-cal) Repo no configurado como página web)
 * [Ignacio García](https://github.com/Igarcias117) ([CV](https://Igarcias117.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Igarcias117.github.io/2018-19-CSAAI-mi-calc) Repo no configurado como página web)
@@ -62,8 +63,6 @@
 * [Javier Benavente Heras ](https://github.com/jbenaventeheras) ([CV](https://jbenaventeheras.github.io/2018-19-CSAAI-mi-CV/CV.html)) (Repo calculadora no creado)
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)  ([Calculadora](https://ssanchezpale.github.io/2018-19-CSAAI-mi-calc))   
 * [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
-* [Jonathan Alexander Toctaguano Quezada](https://github.com/tqjonathan) ([CV](https://tqjonathan.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://tqjonathan.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
-
   -- 
 
 

@@ -63,8 +63,7 @@
 * [Javier Benavente Heras ](https://github.com/jbenaventeheras) ([CV](https://jbenaventeheras.github.io/2018-19-CSAAI-mi-CV/CV.html)) (Repo calculadora no creado)
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)  ([Calculadora](https://ssanchezpale.github.io/2018-19-CSAAI-mi-calc))   
 * [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
-  -- 
-
+* [Ignacio Rueda Rodríguez](https://github.com/Iruedar) ([CV](https://Iruedar.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Iruedar.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
 
 # Autor
 

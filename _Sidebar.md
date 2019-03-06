@@ -25,5 +25,6 @@
 [L5: Práctica 2-3](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-6:-Pr%C3%A1ctica-2_3)  
 
 ## Práctica 3: Videojuego retro: Pong
-[L6: Práctica 3-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-7:-Pr%C3%A1ctica-3_1)
+[L6: Práctica 3-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-7:-Pr%C3%A1ctica-3_1)  
+[L7: Práctica 3-2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/L7:-Pr%C3%A1ctica-3_2)
 

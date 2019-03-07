@@ -28,7 +28,7 @@ Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikip
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fiShX2pTz9A/0.jpg)](https://www.youtube.com/watch?v=fiShX2pTz9A)
 
-El juego está pensado para **2 jugadores**. Cada jugador moverá su raqueta con dos teclas: arriba y abajo. Habrá una tecla adicional para el saque. Inicialmente sacará el jugador 1. Los siguientes saques los hace el jugador que ha perdido el punto. Cuando un jugador gana el punto, se incrementa su **puntuación** en 1
+El juego está pensado para **2 jugadores**. Cada jugador moverá su **raqueta** con **dos teclas**: arriba y abajo. Habrá una tecla adicional para el **saque**. Inicialmente sacará el jugador 1. Los siguientes saques los hace el jugador que ha perdido el punto. Cuando un jugador gana el punto, se incrementa su **puntuación** en 1
 
 En la **versión básica**, el **ángulo de la pelota** se puede dejar constante (por ejemplo a 45 grados: mismo incremento horizontal que vertical). Al chocar contra la raqueta simplemente cambia de signo su incremento horizontal
 

@@ -42,8 +42,8 @@ L10: Práctica 4-2 (28-Marzo)
 
 ## Práctica 5: Procesado de imagen
 
-L11: Práctica 5-1 (4-Abril)
-L12: Práctica 5-2 (11-Abril)
+L11: Práctica 5-1 (4-Abril)  
+L12: Práctica 5-2 (11-Abril)  
 
 ## Tutorias
 

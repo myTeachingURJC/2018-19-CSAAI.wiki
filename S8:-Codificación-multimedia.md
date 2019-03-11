@@ -18,8 +18,13 @@
 
 ## Introducción
 
+Con esta sesión empezamos con el **último bloque** de la asignatura: la parte **Multimedia**. La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fonde en las **clases presenciales**
+
+## Audio físico
+
 TODO
 
+##
 
 
 ## Descargas

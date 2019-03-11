@@ -3,7 +3,7 @@
 # Sesión 7: Protocolo HTTP
 
 * **Tiempo**: 50min + 50min
-* **Objetivos**: TODO
+* **Objetivos**: Repaso del funcionamiento del protocolo HTTP
 
 ## Contenido
 

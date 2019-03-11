@@ -14,6 +14,7 @@
 * [Niveles](#niveles)
 * [Audio digital](#audio-digital)
 * [Electrónica digital](#electr%C3%B3nica-digital)
+* [Bits: Niveles](#bits-niveles)
 * TODO  
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

@@ -13,6 +13,7 @@
 * [Electrónica analógica](#electr%C3%B3nica-anal%C3%B3gica)
 * [Niveles](#niveles)
 * [Audio digital](#audio-digital)
+* [Electrónica digital](#electr%C3%B3nica-digital)
 * TODO  
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

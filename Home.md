@@ -26,7 +26,7 @@
 
 ### Bloque III: Multimedia
 
-* **Tema 7**. Codificación multimedia
+* **Tema 7**. [Codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia)
 * **Tema 8**. Comunicación multimedia
 * **Tema 9**. Streaming
 

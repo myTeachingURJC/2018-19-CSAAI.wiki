@@ -64,7 +64,41 @@ En esa sesión se muestra una **panorámica general** del mundo multimedia, usan
 
 ## Audio digital
 
-TODO
+* Problema de los sistemas analógicos. Información asociada a la forma de la onda. Se degrada
+* Conversión a números
+* Garantizado por las matemáticas: Teorema de Nyquist
+* (Dibujo)
+* Señal digital: Números. Estamos en el reino de los números. ¡Matemáticas!
+* No hay degradación por copia
+* Información en números
+* Números fáciles de manipular
+* El audio digital son... números!
+* ¡Bienvenidos al mundo digital!
+
+## Electrónica digital
+
+* Ctos electrónicos especializados en el tratamiento de números. Manipulación, almacenamiento y transporte de números
+* Diseñador: Lograr que los números hagan lo que nosotros queremos
+* Actualmente: Números en binario
+* Tecnología actual: Bit 0: 0v, Bit 1: 5v, 3.3v, 1.8v
+* Circuito digital: Manipula bits
+
+### Bits: Niveles
+
+* Transistor (niveles anteriores). Primer nivel lógico
+* Puertas lógicas: Digital
+  * Combinando transitores obtenemos puertas lógicas
+  * Base de nuestra sociedad digital
+* Microprocesador
+  * puertas lógics --> Mux, Reg, Alus.. --> Micros
+  * ¡Máquina universal!
+* Software. ¡Mundo del software!
+
+### Mundo digital
+
+* Vivimos en una socidad digital. ¿Qué significa? ¡Que todo son números!
+* ¡Todo lo que nos llega son números!
+* Internet: Red digital. Especializada en el transporte de números. ¡Cualquier señal se puede convertir a número! 
 
 ## Descargas
 

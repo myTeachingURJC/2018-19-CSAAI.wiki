@@ -50,5 +50,6 @@ L12: Práctica 5-2 (11-Abril)
 L13: 25-Abril  
 L14: 30-Abril  
 
-## Examen
+## Examenes
+* Convocatoria Mayo: 9-Mayo-2019. Hora: 12h-15h
 

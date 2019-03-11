@@ -20,12 +20,46 @@
 
 Con esta sesión empezamos con el **último bloque** de la asignatura: la parte **Multimedia**. La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fonde en las **clases presenciales**
 
+En esa sesión se muestra una **panorámica general** del mundo multimedia, usando el **audio** como ejemplo, pero que también es aplicable al vídeo: Desde el fenómeno físico hasta la parte digital, haciendo hincapié en los fundamentos y en las tecnologías existentes
+
 ## Audio físico
 
+* **Señales acústicas**: ondas de presión
+* **Atenuación**
+* La frecuencia es un invariante: el medio NO la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro NO cambia su frecuencia (pero sí su longitud de onda)
+* **Distorsión**: Atenuaciones diferentes de las frecuencias. Cambio de la forma de la onda
+
+## Audio electrónico
+
+* Señal eléctrica "análoga" a la acústica: **Señal analógica**
+* Micrófono: transductor (piezo-eléctrico). Convierte la presión en voltaje
+* Señal acústica --> Señal eléctrica (voltaje) --> Señal eléctrica (corriente) --> ¡Los electrones vibran igual que las moléculas del aire!
+
+## Electrónica analógica
+
+* Ingeniero electrónico: Domador de electrones. Queremos que los electrones hagan lo que nosotros queramos
+* El cientifico (físico) descubre las reglas de cómo se comportan los electrones. El ingeniero las usa para domar a los electrones
+* Ej. Circuito de encender un LED
+  * Misión del ingeniero: Encontrar el valor de R que optimiza el problema: muchos e- implica mucho consumo. Pocos e- significa poca intensidad de luz
+
+(Dibujo electrónica analógica)
+
+## Niveles
+
+* En ciencia/Ingeniería dividimos los problemas en niveles
+* Átomos
+* Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
+  * Cristales de Si: No conductores. e- están fijados. No se pueden mover. No hay corriente. No se pueden domar
+* Semiconductores. Materiales artificiales creados por el hombre (no existen en la naturaleza). Cristales de Si dopados. Si N, e- de más. Si P, e- de menos
+  * Unión PN--> diodos
+  * Unión NPN --> Transistor!
+* Transistor
+  * Amplificar
+  * Digital: dos estados
+
+## Audio digital
+
 TODO
-
-##
-
 
 ## Descargas
 

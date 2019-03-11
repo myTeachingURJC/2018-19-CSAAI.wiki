@@ -30,3 +30,5 @@
 [L8: Práctica 3-3](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/L8:-Pr%C3%A1ctica-3_3)  
 
 ## Práctica 4: Vídeo
+
+## Práctica 5: Procesado de imagen

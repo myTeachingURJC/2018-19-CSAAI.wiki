@@ -50,7 +50,7 @@
 * [Jose Manuel Barja](https://github.com/josemanuelbarja) ([CV](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://josemanuelbarja.github.io/2018-19-CSAAI-mi-calc))([Pong](https://josemanuelbarja.github.io/2018-19-CSAAI-Pong/)) (Pong no comenzado)
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://irenerl10.github.io/2018-19-CSAAI-mi-calc-/mihtml.html))(Pong no comenzado)
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-cal)) (Pong no comenzado)
-* [Javier Jiménez Ramiro](https://github.com/jjimenezr) ([CV](https://jjimenezr.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jjimenezr.github.io/2018-19-CSAAI-mi-calc/mihtml.html))
+* [Javier Jiménez Ramiro](https://github.com/jjimenezr) ([CV](https://jjimenezr.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jjimenezr.github.io/2018-19-CSAAI-mi-calc/mihtml.html))([Pong](https://github.com/jjimenezr/2018-19-CSAAI-Pong))
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano) ([CV](https://juanmasoriano.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://juanmasoriano.github.io/2018-19-CSAAI-mi-calc/)) 
 * [Jonathan Alexander Toctaguano Quezada](https://github.com/tqjonathan) ([CV](https://tqjonathan.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://tqjonathan.github.io/2018-19-CSAAI-mi-calc))
 * [Leyre Millana Caballero](https://github.com/lmillana) ([CV](https://lmillana.github.io/2018-19-CSAAI-mi-CV/myCV.html)) ([Calculadora](https://lmillana.github.io/2018-19-CSAAI-mi-calc) repo no configurado)

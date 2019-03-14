@@ -37,9 +37,8 @@
 
 # Estudiantes
 
-* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://monicagomezavila.github.io/2018-19-CSAAI-mi-calc))([Pong]
+* [Mónica Gómez Ávila](https://github.com/monicagomezavila) ([CV](https://monicagomezavila.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://monicagomezavila.github.io/2018-19-CSAAI-mi-calc))([Pong](https://monicagomezavila.github.io/-2018-19-CSAAI-Pong/))
 * [Nieves Canas Martín](https://github.com/nievescanas) ([CV](https://nievescanas.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://nievescanas.github.io/2018-19-CSAAI-mi-calc)) ([Pong](https://nievescanas.github.io/2018-19-CSAAI-Pong/))
-(https://monicagomezavila.github.io/-2018-19-CSAAI-Pong/))
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm) ([CV](https://felicidadaqm.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://felicidadaqm.github.io/2018-19-CSAAI-mi-calc))([Pong](https://felicidadaqm.github.io/2018-19-CSAAI-Pong/))
 * [Sergio Aladid de Andrés](https://github.com/sergioaladid) ([CV](https://sergioaladid.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergioaladid.github.io/2018-19-CSAAI-mi-calc))
 * [Marta Quintana Portales ](https://github.com/martaquintana) ([CV](https://martaquintana.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://martaquintana.github.io/2018-19-CSAAI-mi-cal))

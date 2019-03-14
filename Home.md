@@ -56,7 +56,7 @@
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://irenerl10.github.io/2018-19-CSAAI-mi-calc-/mihtml.html))(Pong no comenzado)
 * [Jorge De Pablo Martínez](https://github.com/jorgedepablo) ([CV](https://jorgedepablo.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://jorgedepablo.github.io/2018-19-CSAAI-mi-cal)) (Pong no comenzado)
 * [Ignacio lópez Peñalver](https://github.com/ignaciolp) ([CV](https://ignaciolp.github.io/2018-19-CSAAI-mi-CV/CV.html)) ([Calculadora](https://ignaciolp.github.io/-2018-19-CSAAI-mi-calc)) (Pong no comenzado)
-* [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc))
+* [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc)) (Pong no comenzado)
 * [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JOrtizN.github.io/2018-19-CSAAI-mi-cal) Repo no configurado como página web) (Pong no comenzado)
 * [Lidia Olmo Romero](https://github.com/lolmorom) (CV-pendiente) (Calculadora-pendiente)
 * [Alejandro Peña Rodríguez](https://github.com/aprguez) ([CV](https://aprguez.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://aprguez.github.io/2018-19-CSAAI-mi-calc) Repo no creado)

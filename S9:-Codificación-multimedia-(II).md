@@ -25,6 +25,8 @@ TODO
 
 TODO
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
+
 ## Descargas
 
 * [Diapositivas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)

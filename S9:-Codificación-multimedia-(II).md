@@ -11,6 +11,7 @@
   * [Muestreo](#muestreo)
   * [Cuantificación](#cuantificaci%C3%B3n)
   * [Ejemplo](#ejemplo)
+  * [PCM](#pcm)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

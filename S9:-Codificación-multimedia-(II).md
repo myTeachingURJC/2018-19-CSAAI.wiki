@@ -37,6 +37,8 @@ Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-02.png)
 
+### Cuantificación 
+
 TODO
 
 ## Descargas

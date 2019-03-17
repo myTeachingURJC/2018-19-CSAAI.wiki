@@ -20,6 +20,9 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 TODO
 
+## Captura de audio
+
+TODO
 
 ## Descargas
 

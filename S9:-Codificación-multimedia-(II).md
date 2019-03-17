@@ -40,11 +40,25 @@ Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante 
 
 ### Cuantificación 
 
+A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**. Esto hace que la **precisión** para medir el voltaje de cada muestra sea **finita** y que sólo se dispongan de **N niveles** para representar ese voltaje. Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes de voltaje
 
+Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-03.png)
+
+Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a la original
+
+A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**, que se mide en **bits por segundo**(bits/s ó bps)
+
+### Ejemplo
+
+Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. ¿Cual es el bitrate del audio digital? 
+
+Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo* (8Kbps)
 
 TODO
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-03.png)
+
 
 ## Descargas
 

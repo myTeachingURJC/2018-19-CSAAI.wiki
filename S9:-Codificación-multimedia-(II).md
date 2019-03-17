@@ -43,7 +43,7 @@ TODO
 
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/) y otros profesores del **departamento GSYC**
 * Dibujo del micrófono, By Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427814
-
+* Dibujo Altavoz: By No machine-readable author provided. Mobius assumed (based on copyright claims). - No machine-readable source provided. Own work assumed (based on copyright claims)., Public Domain, https://commons.wikimedia.org/w/index.php?curid=763917
 
 # Licencia
 

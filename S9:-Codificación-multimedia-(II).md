@@ -16,6 +16,7 @@
 * [Códecs](#c%C3%B3decs)
   * [Ejemplo conceptural](#ejemplo-conceptual)
   * [Códecs de audio más comunes](#c%C3%B3decs-de-audio-m%C3%A1s-comunes)
+* [Encapsulado de audio](#encapsulado-de-audio)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

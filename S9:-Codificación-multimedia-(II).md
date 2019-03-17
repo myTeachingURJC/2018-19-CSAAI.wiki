@@ -10,6 +10,7 @@
 * [Captura de audio](#captura-de-audio)
   * [Muestreo](#muestreo)
   * [Cuantificación](#cuantificaci%C3%B3n)
+  * [Ejemplo](#ejemplo)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
@@ -54,7 +55,7 @@ A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**,
 
 Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. ¿Cual es el bitrate del audio digital? 
 
-Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo* (8Kbps)
+Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo** (8Kbps)
 
 TODO
 

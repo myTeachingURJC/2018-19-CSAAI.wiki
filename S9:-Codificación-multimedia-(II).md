@@ -23,9 +23,13 @@ TODO
 
 ## Captura de audio
 
-TODO
+Partimos del **esquema general** que vimos en la clase pasada. Esta es la película
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
+URJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
+
+El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
+
+TODO
 
 ## Descargas
 

@@ -78,6 +78,22 @@ El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wik
   * **CDs**: Muestreo a 44.1K con 16 bits por muestra
   * **DVDs**: Muestreo a 192K con 24 bits por muestra  
 
+## Códecs
+
+* **Misión fundamental**: Comprimir. Usar menos bits para representar la misma señal digital, o lograrlo con las menor degradación posible
+
+### Ejemplo conceptual:
+
+Para captar la idea de códec, imaginemos que tenemos una **señal digital**, con las siguientes muestras de **6 bits:** 50, 10, 15, 20. En total tenemos 4 x 6 = 24 bits. Analizando el grupo de muestras, vemos que son múltiplos de 5 por lo que podemos sacar el 5 como factor común, obteniendo:  5 * [10, 2, 3, 4]. Como son números más pequeños, los podemos representar con 4 bits (en vez de 6). Así, ese nuevo grupo es de 5 * 4 = 20 bits.  Hemos pasado de un grupo de 24 bits a otro de 20 bits
+
+¿Qué precio pagamos? --> Mayor recursos de procesado. Compromiso entre compresión - recursos de procesado
+
+### Códecs de audio más comunes
+
+* **PCM**. Sin compresión. Binario natural
+* [AMR](https://es.wikipedia.org/wiki/Compresi%C3%B3n_multi-tasa_adaptativa). Usado en Telefonía (GSM).  Frames de 20ms con 160 muestras a 8Khz (8 bits). Baja calidad
+* [SPEEX](https://es.wikipedia.org/wiki/Speex).  
+
 TODO
 
 

@@ -8,6 +8,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Captura de audio](#captura-de-audio)
+  * [Muestreo](#muestreo)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

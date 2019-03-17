@@ -42,6 +42,7 @@ TODO
 # Creditos
 
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/) y otros profesores del **departamento GSYC**
+* Dibujo del micrófono, By Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427814
 
 
 # Licencia

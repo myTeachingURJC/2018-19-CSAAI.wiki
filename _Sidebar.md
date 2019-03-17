@@ -47,7 +47,7 @@ L12: Práctica 5-2 (25-Abril)
 
 ## Tutorias
 
-L14: 30-Abril  
+L13: 30-Abril  
 
 ## Examenes
 * **Ordinario**: 9-Mayo-2019. Hora: 12h-15h. Labs L3.210 y L3.208

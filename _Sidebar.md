@@ -37,17 +37,16 @@ S13: Repaso y preparación examen (23-Abril)
 
 ## Práctica 4: Vídeo
 
-L9: Práctica 4-1 (21-Marzo)  
-L10: Práctica 4-2 (28-Marzo)
+L9: Práctica 4-1 (28-Marzo)  
+L10: Práctica 4-2 (4-Abril)
 
 ## Práctica 5: Procesado de imagen
 
-L11: Práctica 5-1 (4-Abril)  
-L12: Práctica 5-2 (11-Abril)  
+L11: Práctica 5-1 (11-Abril)  
+L12: Práctica 5-2 (25-Abril)  
 
 ## Tutorias
 
-L13: 25-Abril  
 L14: 30-Abril  
 
 ## Examenes

@@ -1,6 +1,7 @@
 # Sesión 9: Codificación Multimedia (II)
 
 * **Tiempo**: 50min + 50min
+* **Fecha**: 19 de Marzo
 * **Objetivos**: 
   * TODO
 ## Contenido

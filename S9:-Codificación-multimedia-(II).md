@@ -13,6 +13,7 @@
   * [Ejemplo](#ejemplo)
   * [PCM](#pcm)
   * [LPCM](#lpcm)
+* [Códecs](#c%C3%B3decs)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

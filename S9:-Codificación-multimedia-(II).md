@@ -69,6 +69,12 @@ El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wik
   * [Ley A](https://es.wikipedia.org/wiki/Ley_A) (Europa)
   * [Ley Mu](https://es.wikipedia.org/wiki/Ley_Mu) (USA)
 
+### LPCM
+
+* Cuantificación Lineal
+* Primer formato elegido para la distribución multimedia
+  * **CDs**: Muestreo a 44.1K con 16 bits por muestra
+  * **DVDs**: Muestreo a 192K con 24 bits por muestra  
 
 TODO
 

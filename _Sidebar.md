@@ -42,7 +42,7 @@ S13: Repaso y preparación examen (23-Abril)
 
 ## Práctica 5: Procesado de imagen
 
-L11: Práctica 5-1 (11-Abril)  
+[L11: Práctica 5-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-11:-Pr%C3%A1ctica-5_1)(TODO)   
 L12: Práctica 5-2 (25-Abril)  
 
 ## Tutorias

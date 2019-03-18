@@ -188,7 +188,11 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 * Incorporación de meta-información: autor, título, etc....
 * [Contenedores](https://es.wikipedia.org/wiki/Formato_contenedor) más comunes:
   * [AVI](https://es.wikipedia.org/wiki/AVI) (1992). Microsoft
-  * [MP4]()
+  * [MP4](https://es.wikipedia.org/wiki/MPEG-4_Parte_14)
+  * [VOB](https://es.wikipedia.org/wiki/VOB). CDs y DVDs
+  * [3GP](https://es.wikipedia.org/wiki/3GP). Móviles
+  * [FLV](https://es.wikipedia.org/wiki/Flash_Video). Contenedores de Adobe
+  * [MKV](https://es.wikipedia.org/wiki/Matroska). Matroska. Libre
 
 TODO
 

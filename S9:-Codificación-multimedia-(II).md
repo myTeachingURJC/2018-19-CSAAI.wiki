@@ -186,7 +186,9 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 * Identificación: Información precisa sobre los CODECs y parámetros
 * Indexación. Permite hacer saltos (SEEK)
 * Incorporación de meta-información: autor, título, etc....
-
+* [Contenedores](https://es.wikipedia.org/wiki/Formato_contenedor) más comunes:
+  * [AVI](https://es.wikipedia.org/wiki/AVI) (1992). Microsoft
+  * [MP4]()
 
 TODO
 

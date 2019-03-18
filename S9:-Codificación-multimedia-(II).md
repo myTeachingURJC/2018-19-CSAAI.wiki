@@ -20,6 +20,7 @@
 * [Vídeo](#v%C3%ADdeo)
   * [Luz](#luz)
   * [Vídeo analógico](#v%C3%ADdeo-anal%C3%B3gico)
+  * [Vídeo Digital](#v%C3%ADdeo-digital)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

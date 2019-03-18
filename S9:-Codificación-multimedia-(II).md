@@ -23,6 +23,7 @@
   * [Vídeo Digital](#v%C3%ADdeo-digital)
   * [Captura de vídeo](#captura-de-v%C3%ADdeo)
   * [Compresión de vídeo](#compresi%C3%B3n-de-v%C3%ADdeo)
+  * [Encapsulado de vídeo](#encapsulado-de-v%C3%ADdeo)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

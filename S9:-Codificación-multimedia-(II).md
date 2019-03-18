@@ -139,6 +139,53 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 * La magia está en el [transductor CCD](https://es.wikipedia.org/wiki/Dispositivo_de_carga_acoplada)
 * Sensor con células fotoeléctricas, cada una capta la intensidad de un color
 * Muestreo en tiempo y en espacio
+* ¡Muchísima información!
+
+### Compresión de vídeo
+
+* Hay muchísima información:
+  * Una señal PAL de televisión requeriría un bitrate de 216Mbps
+  * Un DVD sólo podría almacenar 21 segundos de señal PAL
+* Usamos Códecs: Codifcador + decodificador
+* Hay mucha redundancia, tanto temporal como espacial. El objetivo de los codecs es eliminar esta redundancia (sacar factor común)
+* Tipos de compresión:
+  * Compresión sin pérdidas: Compresión reversible con el que se obtiene la imagen original. Factores de compresión de un orden de maginitud: 1M --> 100K
+  * Compresión con pérdidas: La señal codificada NO es identica a la original. Mayor ratio de compresión a coste de pérdida en la calidad de la imagen
+
+### Encapsulado de vídeo
+
+* El vídeo se encapsula en frames (PDU)
+* En estos frames encontramos información como:
+  * Inicio y fin de la imagen
+  * Referencia temporal
+  * Formato del vídeo: tamaño pantalla
+  * Tipo de fotograma
+  * Vídeo codificado
+  * ....
+
+### Códecs de vídeo más comunes
+
+* [MPEG2](https://es.wikipedia.org/wiki/MPEG-2) (1996). Se usa en TDT
+* [H.263](https://es.wikipedia.org/wiki/H.263) (1995). Muy fácil de codificar. Móviles
+* [H.264/MPEG-4](https://es.wikipedia.org/wiki/H.264/MPEG-4_AVC) (2001). Alta calidad. Alta compresión
+* [Spark Sorenson](https://en.wikipedia.org/wiki/Sorenson_Media#Sorenson_Spark). Codec usado en Flash (FLV)
+* [Theora](https://es.wikipedia.org/wiki/Theora): Libre. Calidad un poco inferior a MPEG4
+* [VP8](https://es.wikipedia.org/wiki/VP8). De google, pero libre. Calidad algo inferior a H264
+
+#### FourCC
+
+* [FourCC](https://es.wikipedia.org/wiki/FourCC): DIVX, XVID, H264, DX50...
+* Cadena de 4 caracteres que identifica a un CODEC
+* [En este enlace se listan todos los identificadores](https://www.fourcc.org/codecs.php)
+
+### Contenedores Multimedia
+
+* Permiten encapsular y organizar flujos de media
+* Multiplexación: vídeo, audio, subtitulos
+* Organización: Divisiones o capítulos. Menús
+* Identificación: Información precisa sobre los CODECs y parámetros
+* Indexación. Permite hacer saltos (SEEK)
+* Incorporación de meta-información: autor, título, etc....
 
 
 TODO

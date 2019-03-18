@@ -26,6 +26,7 @@
   * [Encapsulado de vídeo](#encapsulado-de-v%C3%ADdeo)
   * [Códecs de vídeo más comunes](#c%C3%B3decs-de-v%C3%ADdeo-m%C3%A1s-comunes)
     * [Fourcc](#fourcc)
+  * [Contenedores multimedia](#contenedores-multimedia)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

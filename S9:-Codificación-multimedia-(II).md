@@ -110,7 +110,7 @@ Para captar la idea de códec, imaginemos que tenemos una **señal digital**, co
   * CRC
   * Muestras
 
-## VÍDEO
+## Vídeo
 
 TODO
 

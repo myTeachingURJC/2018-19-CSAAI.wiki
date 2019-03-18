@@ -112,6 +112,11 @@ Para captar la idea de códec, imaginemos que tenemos una **señal digital**, co
 
 ## Vídeo
 
+Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento básico** de las **señales de Vídeo**
+
+### Luz
+
+
 TODO
 
 ## Descargas

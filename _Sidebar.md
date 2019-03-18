@@ -38,7 +38,7 @@ S13: Repaso y preparación examen (23-Abril)
 ## Práctica 4: Vídeo
 
 [L9: Práctica 4-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-10:-Pr%C3%A1ctica-4_1)(TODO)  
-L10: Práctica 4-2 (4-Abril)
+[L10: Práctica 4-2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-11:-Pr%C3%A1ctica-4_2)  
 
 ## Práctica 5: Procesado de imagen
 

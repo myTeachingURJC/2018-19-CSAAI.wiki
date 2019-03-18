@@ -137,8 +137,8 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 ### Captura de vídeo
 
 * La magia está en el transductor CCD](https://es.wikipedia.org/wiki/Dispositivo_de_carga_acoplada)
-* dd
-
+* Sensor con células fotoeléctricas, cada una capta la intensidad de un color
+* 
 TODO
 
 ## Descargas

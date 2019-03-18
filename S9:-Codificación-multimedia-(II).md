@@ -19,6 +19,7 @@
 * [Encapsulado de audio](#encapsulado-de-audio)
 * [Vídeo](#v%C3%ADdeo)
   * [Luz](#luz)
+  * [Vídeo analógico](#v%C3%ADdeo-anal%C3%B3gico)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

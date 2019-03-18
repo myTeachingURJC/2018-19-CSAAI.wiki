@@ -117,6 +117,10 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ### Luz
 
+* Luz: Ondas electromagnéticas
+* Propiedades: reflexión, refracción
+* Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
+* [RGB](https://es.wikipedia.org/wiki/RGB)
 
 TODO
 

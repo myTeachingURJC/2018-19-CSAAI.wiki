@@ -126,6 +126,19 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ### Vídeo analógico
 
+* Dibujo transformación, transporte y almacenamiento de vídeo
+* Información asociada a la onda
+* Los 3 canales en paralelo
+
+### Vídeo digital
+
+* Idem, pero con números. Adición de conversores A/D
+
+### Captura de vídeo
+
+* La magia está en el transductor CCD](https://es.wikipedia.org/wiki/Dispositivo_de_carga_acoplada)
+* dd
+
 TODO
 
 ## Descargas

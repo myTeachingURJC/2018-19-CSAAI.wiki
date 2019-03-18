@@ -3,7 +3,11 @@
 * **Tiempo**: 50min + 50min
 * **Fecha**: 19 de Marzo
 * **Objetivos**: 
-  * TODO
+  * Captura de Audio/Vídeo
+  * Códecs
+  * Visión general del funcionamiento del Vídeo
+  * Contenedores multimedia
+  
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)

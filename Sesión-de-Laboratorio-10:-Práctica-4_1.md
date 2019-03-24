@@ -115,8 +115,46 @@ Para hacer pruebas con vídeo es muy útil utilizar **ficheros .mp4** de vídeo 
 
 Los **atributos** que vamos a usar en este **ejemplo** son:
 
-* 
+* **autoplay**: El vídeo arranca al cargarse la página
+* **loop**: El vídeo se reproduce en bucle: en cuanto acabe vuelve a empezar
+* **muted**: Silenciar el vídeo. El audio no se reproduce
 
+Este es el **fichero html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 01</title>
+    <script src="video-01.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Prueba de video</p>
+    <video id="video1" autoplay loop muted>
+      <source src="video-src-01-robot.mp4"/>
+    </video>
+  </body>
+</html>
+```
+
+El fichero con el vídeo que se está empleando es este: [video-src-01-robot.mp4](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/examples/video-src-01-robot.mp4)
+
+El **programa en javascript** escribe una traza en la **consola** para comprobar que se está ejecutando correctamente y establece el **tamaño** del vídeo a **200x100 píxeles**
+
+```javascript
+function main()
+{
+  console.log("Video 01...")
+
+  //-- Obtener el elemento de video
+  video1 = document.getElementById("video1")
+
+  //-- Establecer el tamaño del vídeo
+  video1.width = 200;
+  video1.height= 100;
+}
+```
 
 (TODO)
 

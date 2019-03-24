@@ -46,6 +46,41 @@ El **movimiento del ratón** sobre los diferentes elementos de la **página web*
 
 #### Detectando el ratón sobre un elemento
 
+Para detectar cuándo el ratón se ha situado sobre un elemento usamos el **evento mouseover**. Vamos a probarlo con un ejemplo. En el **fichero HTML** ponermos un **párrafo**, identificado como parrafo
+
+```html
+<!DOCTYPE html>
+<html lang="s" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Mouse 01</title>
+    <script src="mouse-01.js"></script>
+  </head>
+  <body onload="main();">
+    <p id="parrafo">Pasa el ratón por encima de este párrafo</p>
+  </body>
+</html>
+```
+
+Desde el **fichero javascript** establecemos una **función de retrollamada** para que se imprima en la **consola** un mensaje cada vez que **el ratón pasa por encima del párrafo**
+
+```javascript
+function main()
+{
+  console.log("Probando...")
+
+  parrafo = document.getElementById('parrafo')
+
+  parrafo.onmouseover = () => {
+    console.log("Mouse over!!")
+  }
+}
+```
+
+Lo probamos desde el **navegador**. Este es el resultado:
+
+
+
 (TODO)
 
 * Reproducción de vídeo local

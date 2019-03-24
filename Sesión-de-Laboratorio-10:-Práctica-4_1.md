@@ -13,6 +13,7 @@
   * [Eventos de ratón](#eventos-de-rat%C3%B3n)
     * [Detectando el ratón sobre un elemento](#detectando-el-rat%C3%B3n-sobre-un-elemento)
     * [Detectando cuándo el ratón sale de un elemento](#detectando-cu%C3%A1ndo-el-rat%C3%B3n-sale-de-un-elemento)
+  * [Reproducción de vídeo local](#reproducci%C3%B3n-de-v%C3%ADdeo-local)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)

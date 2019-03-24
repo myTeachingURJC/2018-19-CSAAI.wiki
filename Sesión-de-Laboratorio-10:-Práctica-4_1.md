@@ -11,6 +11,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 4](#preparar-pr%C3%A1ctica-4)
   * [Eventos de ratón](#eventos-de-rat%C3%B3n)
+    * [Detectando el ratón sobre un elemento](#detectando-el-rat%C3%B3n-sobre-un-elemento)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)

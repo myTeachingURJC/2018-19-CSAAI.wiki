@@ -111,6 +111,8 @@ Este es el **resultado** al probarlo en el **navegador**:
 
 ### Reproducción de vídeo local
 
+[Atributos vídeo html5](https://www.w3schools.com/tags/tag_video.asp)
+
 (TODO)
 
 * Reproducción de vídeo local

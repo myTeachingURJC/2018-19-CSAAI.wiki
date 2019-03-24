@@ -156,9 +156,12 @@ function main()
 }
 ```
 
+Al **probarlo** en el navegador **obtenemos** esto:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/video-01.gif)
+
 (TODO)
 
-* Reproducción de vídeo local
 * Fuente de vídeo remota
 * Mostrando/ocultando vídeo
 * Activando sonido al pasar con ratón

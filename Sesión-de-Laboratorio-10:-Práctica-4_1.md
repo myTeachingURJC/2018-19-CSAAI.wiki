@@ -160,12 +160,13 @@ Al **probarlo** en el navegador **obtenemos** esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/video-01.gif)
 
+### Especificando una fuente remota de vídeo
+
+Para la **reproducción del vídeo** se puede indicar cualquier **fuente remota**, situada en algún servidor de internet. Simplemente hay que por la **URL** en el **atributo src** de la etiqueta **\<source\>** dentro del elemento vídeo
+
+En este ejemplo no se especifica ninguna fuente en el fichero HTML. Se ha colocado un **botón** para visualizar el vídeo. Cuando se aprieta se selecciona una **fuente de vídeo remota**
+
 (TODO)
-
-* Fuente de vídeo remota
-* Mostrando/ocultando vídeo
-* Activando sonido al pasar con ratón
-
 
 
 ## Actividades no guiadas

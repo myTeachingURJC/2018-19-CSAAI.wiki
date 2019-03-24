@@ -17,9 +17,22 @@
 
 ## Enunciado Práctica 4
 
-(TODO)
+**Realizador de TV**. El objetivo de esta práctica es aprender a manejar **vídeo** y **audio** en los clientes javascript. Se propone realizar una aplicación web para un **realizador de televisión**, que tiene **varias fuentes de vídeo** disponibles y debe **seleccionar** en cada momento qué mostrar en la señal de **vídeo final** que se está retransmitiendo
+
+La aplicación deberá mostrar las **tres fuentes de vídeo**, sin audio. Mediante tres botones, se selecciona la fuente a mostrar. Deberá indicarse mediante un recuadro la fuente que se está visualizando actualmente
+
+El **audio** de cada fuente sólo se escuchará si se sitúa el **ratón encima de ella**. Esto permite cambiar rápidamente de una fuente a otra
+
+Deberá mostrar un **reloj digital** con el tiempo de reproducción del vídeo
+
+La aplicación debe poder definir **bucles**, para que la fuente seleccionada se reproduzca en bucle: desde el segundo inicial al final. Mediante un botón se indicará si se aplica el loop o no a la fuente actual
+
+**¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
 
 ## Actividades guiadas
+
+(TODO)
+
 
 ### Preparar práctica 4
 

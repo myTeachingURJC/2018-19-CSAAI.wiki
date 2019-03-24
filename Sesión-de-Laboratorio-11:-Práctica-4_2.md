@@ -1,25 +1,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 04-Abril-2019
-* **Objetivos de la sesión**: 
-  * TODO
-
-## Contenido 
-
-* [Actividades guiadas](#actividades-guiadas)
-* TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-* [Autores](#autores)
-* [Licencia](#licencia)
-* [Enlaces](#enlaces)
-
-## Actividades guiadas
-
-(TODO)
-
 
 ## Actividades no guiadas
 
-* (TODO)
+* Terminar la práctica 4
 
 # Autor
 

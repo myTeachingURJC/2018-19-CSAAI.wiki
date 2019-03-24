@@ -31,3 +31,8 @@ https://webrtc.github.io/samples/
 ## Web de josemaria
 
 [https://gsyc.urjc.es/jmplaza/csaai/](https://gsyc.urjc.es/jmplaza/csaai/)
+
+## Manipulación de vídeo
+
+http://html5doctor.com/video-canvas-magic/
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Manipulating_video_using_canvas

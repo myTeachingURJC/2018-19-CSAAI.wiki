@@ -213,10 +213,7 @@ function main()
 
 Cuando se carga la página no aparece nada, porque no hay ningún vídeo seleccionado. Al **apretar el botón** se añade la fuente en el **atributo src** del elemento video1 y el vídeo aparece y se empieza a **reproducir**
 
-
-
-
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/video-02.gif)
 
 
 ## Actividades no guiadas

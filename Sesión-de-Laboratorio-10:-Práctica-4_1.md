@@ -10,6 +10,7 @@
 * [Enunciado práctica 4](#enunciado-pr%C3%A1ctica-4)
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 4](#preparar-pr%C3%A1ctica-4)
+  * [Eventos de ratón](#eventos-de-rat%C3%B3n)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)

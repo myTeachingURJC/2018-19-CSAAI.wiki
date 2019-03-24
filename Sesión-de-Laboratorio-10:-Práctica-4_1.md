@@ -77,9 +77,9 @@ function main()
 }
 ```
 
-Lo probamos desde el **navegador**. Este es el resultado:
+Lo probamos desde el **navegador**. Este es el resultado. El evento sólo se activa cuando **el ratón entra en el párrafo**. Una vez dentro no se vuelve a producir hasta que el ratón sale y vuelve a entrar
 
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/raton-01.gif)
 
 (TODO)
 

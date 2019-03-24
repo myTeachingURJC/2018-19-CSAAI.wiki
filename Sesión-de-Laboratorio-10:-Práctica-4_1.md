@@ -84,6 +84,29 @@ Lo probamos desde el **navegador**. Este es el resultado. El evento sólo se act
 
 #### Detectando cuándo el ratón sale de un elemento
 
+Para saber cuándo **el ratón ha abandonado un elemento**, usamos el **evento mouseout**. Haremos el mismo ejemplo, pero cambiando el color del fondo del párrafo al entrar con el ratón y se restaurándolo al salir. El **fichero javascript** es el siguiente:
+
+```javascript
+function main()
+{
+  console.log("Probando2...")
+
+  parrafo = document.getElementById('parrafo')
+
+  parrafo.onmouseover = () => {
+    console.log("Mouse over!!")
+    parrafo.style.backgroundColor = "red"
+  }
+
+  parrafo.onmouseout = () => {
+    console.log("Mouse out!!")
+    parrafo.style.backgroundColor = ""
+  }
+}
+```
+Este es el **resultado** al probarlo en el **navegador**:
+
+
 
 
 (TODO)

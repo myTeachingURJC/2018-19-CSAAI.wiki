@@ -673,6 +673,41 @@ Y las **propiedades** usadas son:
 * **currentTime**: Tiempo actual del vídeo (por donde va la reproducción)
 * **paused**: Indica si el vídeo está pausado o no
 
+```javascript
+function main()
+{
+  //-- Obtener el elemento canvas
+  var video = document.getElementById("video");
+  var play = document.getElementById("play");
+  var big = document.getElementById("big");
+  var small = document.getElementById("small");
+  var time = document.getElementById("time2");
+
+  play.onclick = () => {
+    if (video.paused)
+      video.play()
+    else {
+      video.pause()
+    }
+  }
+
+  big.onclick = () => {
+    video.width = 500;
+    video.height = 300;
+  }
+
+  small.onclick = () => {
+    video.width = 300;
+    video.height = 200;
+  }
+
+  time.onclick = () => {
+    video.currentTime = 2;
+  }
+
+}
+```
+
 Al verlo en el **navegador** nos aparece esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-05.png)

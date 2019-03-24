@@ -42,7 +42,10 @@ La aplicación debe poder definir **bucles**, para que la fuente seleccionada se
 ## Actividades no guiadas
 
 * Empieza con la práctica 4
-* (TODO)
+* Puedes encontrar más información sobre cómo usar el vídeo en javascript en estos enlaces:
+  * [CSAAI Teoría. Sesión 6: elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#elemento-v%C3%ADdeo)
+  * [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)
+  * [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
 
 # Autor
 

@@ -34,5 +34,5 @@ https://webrtc.github.io/samples/
 
 ## Manipulación de vídeo
 
-http://html5doctor.com/video-canvas-magic/
-https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Manipulating_video_using_canvas
+http://html5doctor.com/video-canvas-magic/  
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Manipulating_video_using_canvas  

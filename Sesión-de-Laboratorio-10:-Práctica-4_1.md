@@ -2,8 +2,9 @@
 * **Fecha**: Jueves, 28-Marzo-2019
 * **Objetivos de la sesión**: 
   * Presentar la práctica 4
+  * Aprender a usar los eventos de ratón
   * Experimentar con el vídeo local y remoto
-  * eventos de ratón
+  
 
 ## Contenido 
 

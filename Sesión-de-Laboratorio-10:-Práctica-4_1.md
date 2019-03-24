@@ -106,8 +106,9 @@ function main()
 ```
 Este es el **resultado** al probarlo en el **navegador**:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/raton-02.gif)
 
-
+### Reproducción de vídeo local
 
 (TODO)
 

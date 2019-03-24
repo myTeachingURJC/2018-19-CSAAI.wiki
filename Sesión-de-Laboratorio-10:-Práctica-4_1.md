@@ -167,6 +167,55 @@ Para la **reproducción del vídeo** se puede indicar cualquier **fuente remota*
 
 En este ejemplo no se especifica ninguna fuente en el fichero HTML. Se ha colocado un **botón** para visualizar el vídeo. Cuando se aprieta se selecciona una **fuente de vídeo remota**
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 02</title>
+    <script src="video-02.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Prueba de video</p>
+    <video id="video1" autoplay loop muted></video>
+    <br>
+    <button type="button" id="play">VER VIDEO</button>
+  </body>
+</html>
+```
+
+Este es el **programa javascript**:
+
+```javascript
+function main()
+{
+  console.log("Video 02...")
+
+  //-- Obtener el elemento de video
+  video1 = document.getElementById("video1")
+
+  //-- Establecer el tamaño del vídeo
+  video1.width = 200;
+  video1.height= 100;
+
+  //-- Boton de Play
+  ver = document.getElementById('play')
+
+  //-- Al apretar el boton de ver video
+  ver.onclick = () => {
+    console.log("Ver!")
+
+    //-- Indicar la fuente del vídeo
+    video1.src ="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
+  }
+}
+```
+
+Cuando se carga la página no aparece nada, porque no hay ningún vídeo seleccionado. Al **apretar el botón** se añade la fuente en el **atributo src** del elemento video1 y el vídeo aparece y se empieza a **reproducir**
+
+
+
+
 (TODO)
 
 

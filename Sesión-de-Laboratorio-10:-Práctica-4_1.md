@@ -33,6 +33,11 @@ La aplicación debe poder definir **bucles**, para que la fuente seleccionada se
 
 (TODO)
 
+* Reproducción de vídeo local
+* Fuente de vídeo remota
+* Mostrando/ocultando vídeo
+* Activando sonido al pasar con ratón
+
 
 ### Preparar práctica 4
 

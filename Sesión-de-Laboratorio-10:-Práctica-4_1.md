@@ -38,6 +38,12 @@ La aplicación debe poder definir **bucles**, para que la fuente seleccionada se
 * **¡Importante!**. Al crear el repo inicialízalo con un **README**
 * Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
+### Eventos de ratón
+
+El **movimiento del ratón** sobre los diferentes elementos de la **página web** genera eventos que podemos capturar desde nuestros **programas javascript**, de igual manera que hicimos con las teclas. Se puede encontrar más información sobre estos eventos en este enlace: [Eventos de raton: W3school](https://www.w3schools.com/jsref/obj_mouseevent.asp)
+
+#### Detectando el ratón sobre un elemento
+
 (TODO)
 
 * Reproducción de vídeo local
@@ -45,10 +51,6 @@ La aplicación debe poder definir **bucles**, para que la fuente seleccionada se
 * Mostrando/ocultando vídeo
 * Activando sonido al pasar con ratón
 
-
-### Preparar práctica 4
-
-(TODO)
 
 
 ## Actividades no guiadas

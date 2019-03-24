@@ -111,7 +111,12 @@ Este es el **resultado** al probarlo en el **navegador**:
 
 ### Reproducción de vídeo local
 
-[Atributos vídeo html5](https://www.w3schools.com/tags/tag_video.asp)
+Para hacer pruebas con vídeo es muy útil utilizar **ficheros .mp4** de vídeo almacenados localmente, ya que pueden tener un tamaño mayor. Para reproducirlo se usa la etiqueta **\<video\>** a la que se agregan **atributos**. Puedes encontrar la lista de todos los atributos en este enlace: [Atributos vídeo html5 (w3school)](https://www.w3schools.com/tags/tag_video.asp)
+
+Los **atributos** que vamos a usar en este **ejemplo** son:
+
+* 
+
 
 (TODO)
 

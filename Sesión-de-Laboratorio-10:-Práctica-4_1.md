@@ -2,7 +2,8 @@
 * **Fecha**: Jueves, 28-Marzo-2019
 * **Objetivos de la sesión**: 
   * Presentar la práctica 4
-  * TODO
+  * Experimentar con el vídeo local y remoto
+  * eventos de ratón
 
 ## Contenido 
 
@@ -30,6 +31,12 @@ La aplicación debe poder definir **bucles**, para que la fuente seleccionada se
 **¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
 
 ## Actividades guiadas
+
+### Preparar práctica 4
+
+* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Video**
+* **¡Importante!**. Al crear el repo inicialízalo con un **README**
+* Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
 (TODO)
 

@@ -81,6 +81,10 @@ Lo probamos desde el **navegador**. Este es el resultado. El evento sólo se act
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/raton-01.gif)
 
+#### Detectando cuándo el ratón sale de un elemento
+
+
+
 (TODO)
 
 * Reproducción de vídeo local

@@ -584,7 +584,6 @@ Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la pági
   <head>
     <meta charset="utf-8">
     <title>Video 1</title>
-    <script src="video-01.js"> </script>
   </head>
   <body>
     <h2>Vídeo</h2>

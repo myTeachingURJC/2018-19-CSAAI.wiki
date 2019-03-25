@@ -45,13 +45,16 @@ El **enfoque** que se sigue es **adaptar las aplicaciones** incorporando todos l
 
 Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
-* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) Son bidireccionales. Los retardos tiene que ser muy pequeños. Son las más restricticas. **Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: **150ms < Retardo < 450ms**
+* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) Son bidireccionales. Los retardos tiene que ser muy pequeños. Son las más restricticas. **Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: **150ms < Retardo < 450ms**. NO puede haber interrupciones
 
-* **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**
+* **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**. No puede haber interrupciones
 
 |    | Aplicación Interactiva  |  Streaming |
 |----|-------------------------|------------|
-| Requisito diseño: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
+| **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
+| **Interrupciones**  |  NO  | NO |
+
+**Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el retardo de propagación (fijo) más el retardo de encolamiento (variable)
 
 TODO
 

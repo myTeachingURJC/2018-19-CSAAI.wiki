@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/Portada/Portada.png)
+
 # Sesión 8: Codificación Multimedia (I)
 
 * **Tiempo**: 50min + 50min

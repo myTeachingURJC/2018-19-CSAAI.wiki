@@ -20,6 +20,8 @@
 
 ## Introducción
 
+**Internet** es una red especializada en el **tráfico de datos**. El **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos?
+
 TODO
 
 ## Descargas

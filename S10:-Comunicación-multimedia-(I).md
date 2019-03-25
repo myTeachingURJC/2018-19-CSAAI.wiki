@@ -59,7 +59,11 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 ## Modelo Best Effort
 
-TODO
+Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace el mejor esfuerzo posible para entregar los paquetes, pero **NO*** se garantiza la calidad del servicio
+
+Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. No hay mecanismos de limitación del número de usuarios
+
+Internet se modela como una **red de colas**. Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia
 
 ## Descargas
 

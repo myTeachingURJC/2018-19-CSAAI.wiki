@@ -89,7 +89,8 @@ Tenemos la siguiente red:
 
 El **emisor** envía **un paquete** al receptor, siguiendo la **ruta** que pasa por los **nodos 1** y **3**. Los tiempo de **encolamiento** en 1 y 3 son de **5ms** (el mismo en ambos). Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-02.svg)
+
 
 TODO
 

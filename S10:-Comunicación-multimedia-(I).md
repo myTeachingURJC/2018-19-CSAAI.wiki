@@ -107,7 +107,14 @@ El emisor envía **dos paquetes** seguidos y el **tiempo de encolamiento** en el
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-03.svg?sanitize=true)
 
-(Ejemplo 3: Transmisión de 2 pauetes. Diferente tiempo de encolamiento)
+Los dos paquetes se reciben uno detras de otro (tasa constante). Esto es lo que ocurriría en una **red determinista**, en el que la ruta de los paquetes es conocida y los recursos se asignan en el inicio. La calidad queda garantizada
+
+Sin embargo, NO es el caso de Internet, donde los tiempos de encolamiento son variables y no deterministas
+
+### Ejemplo 3: Transmisión de 2 paquetes. Diferentes tiempos de encolamiento
+
+Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio son diferentes. Supongamos que es de **1ms** para el paquete 1 y de **2ms** para el 2 (Antes de llegar 2 al nodo, hay un pico de tráfico en ese nodo, y la cola ha aumentado)
+
 
 (Playout time)
 

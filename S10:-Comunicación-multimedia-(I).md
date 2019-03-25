@@ -91,10 +91,9 @@ El **emisor** envía **un paquete** al receptor, siguiendo la **ruta** que pasa 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-02.svg)
 
+### Ejercicio 1
 
-TODO
-
-(rutas diferentes)
+Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo y el **tiempo de encolamiento** en 2 es de **1 ms**. Hacer el **diagrama de tiempos** y calcular el nuevo **retardo**
 
 (Ejemplo 2: Transmisión de 2 paquetes. Mismo tiempo encolamiento)  
 

@@ -106,11 +106,12 @@ En esa sesión se muestra una **panorámica general** del mundo multimedia, usan
 
 ## Descargas
 
-* [Diapositivoas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)
+* [Diapositivas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)
+
 
 # El rincón friki
 
-* Introducción a las FPGAs libres
+TODO
 
 # Autor
 

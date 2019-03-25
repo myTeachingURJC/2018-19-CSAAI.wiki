@@ -49,6 +49,10 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 * **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**
 
+|    | Aplicación Interactiva  |  Streaming |
+|----|-------------------------|------------|
+| Requisito diseño: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
+
 TODO
 
 ## Descargas

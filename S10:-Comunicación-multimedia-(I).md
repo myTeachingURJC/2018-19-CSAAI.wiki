@@ -118,6 +118,8 @@ Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-05.svg?sanitize=true)
 
+Los dos paquetes salen uno detrás del otro en el receptor, pero debido a los tiempos de encolamiento variables NO llegan seguidos, sino que hay una interrupción entre medias. La reproducción en destino no puede ser continua. **¿Qué podemos hacer?**
+
 (Playout time)
 
 ## Descargas

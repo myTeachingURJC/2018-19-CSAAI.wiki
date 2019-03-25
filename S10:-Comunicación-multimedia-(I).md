@@ -73,7 +73,16 @@ Internet se modela como una red de colas. Cada nodo intermedio funciona de la si
 
 ## Analizando los problemas
 
+Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos de un escenario en el que hay un **emisor** y **receptores** multimedia:
 
+* El emisor está constantemente enviando paquetes (tasa constante)
+* Todos los paquetes son iguales, de longitud fija (por ejemplo 20ms)
+* Queremos que la reproducción en destino sea continua (y no a saltos)
+* Supondremos que el retardo de propagación es 0 (los bytes llegan instantáneamente de un nodo a otro)
+
+### Ejemplo 1: Transmisión de un paquete
+
+TODO
 
 ## Descargas
 

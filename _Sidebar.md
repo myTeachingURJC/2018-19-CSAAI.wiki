@@ -14,7 +14,7 @@
 [S7: Protocolo HTTP](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S7:-Protocolo-HTTP)  
 [S8: Codificación Multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia)   
 [S9: Codificación Multimedia (II)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II))  
-[S10: Comunicación Multimedia (I)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))(TODO)  
+[S10: Comunicación Multimedia (I)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))  
 [S11: Comunicación Multimedia (II)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II))(TODO)    
 S12: Streaming (9-Abril)  
 S13: Repaso y preparación examen (23-Abril)  

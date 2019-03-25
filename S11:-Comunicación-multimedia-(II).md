@@ -1,4 +1,6 @@
-# Sesión 11: Comunicación multimedia (I)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/Portada/Portada.png)
+
+# Sesión 11: Comunicación multimedia (II)
 
 * **Tiempo**: 50min + 50min
 * **Fecha**: Martes, 2 de Abril

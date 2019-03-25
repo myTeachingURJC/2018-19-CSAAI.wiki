@@ -99,9 +99,11 @@ Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de enco
 
 ### Ejemplo 2: Transmisión de dos paquetes
 
-TODO
+La red que tenemos ahora es esta. Sólo hay un nodo intermedio entre el emisor y el receptor
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-04.svg?sanitize=true)
+
+El emisor envía **dos paquetes** seguidos y el tiempo de encolamiento en el nodo intermedio es de 2ms para ambos. Hacer el **diagrama de tiempos** y calcular el **retardo**
 
 (Ejemplo 3: Transmisión de 2 pauetes. Diferente tiempo de encolamiento)
 

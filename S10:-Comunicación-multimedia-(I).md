@@ -85,6 +85,14 @@ Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos 
 
 TODO
 
+(rutas diferentes)
+
+(Ejemplo 2: Transmisión de 2 paquetes. Mismo tiempo encolamiento)  
+
+(Ejemplo 3: Transmisión de 2 pauetes. Diferente tiempo de encolamiento)
+
+(Playout time)
+
 ## Descargas
 
 * [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid

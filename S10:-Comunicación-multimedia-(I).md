@@ -56,6 +56,8 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 **Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable)
 
+## Modelo Best Effort
+
 TODO
 
 ## Descargas

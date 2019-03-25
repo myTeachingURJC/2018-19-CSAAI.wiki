@@ -24,7 +24,15 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 **Internet** es una red especializada en el **tráfico de datos**. El **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos?
 
+## Aplicaciones multimedia
 
+El **tráfico multimedia** está pensado para enviarse por **redes multimedia**, que tienen las siguientes características:
+* No se pueden congestionar. Típicamente realizan un control de la admisión. Si todos los recursos están ocupados no permiten acceder a más usuarios
+* Garantizan la calidad. Una vez que estás dentro, tienen garantizada una calidad mínima
+
+**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**: son redes que se pueden congestionar, no garantizan la calidad y no tienen control de admisión
+
+El **enfoque** que se sigue es **adaptar las aplicaciones** incorporando todos los mecanismos posibles para minimizar el impacto de la red
 
 TODO
 

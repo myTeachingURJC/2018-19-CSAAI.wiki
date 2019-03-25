@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/Portada/Portada.png)
+
 # Sesión 10: Comunicación multimedia (I)
 
 * **Tiempo**: 50min + 50min

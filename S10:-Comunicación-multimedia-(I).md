@@ -54,7 +54,7 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 | **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
 | **Interrupciones**  |  NO  | NO |
 
-**Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el retardo de propagación (fijo) más el retardo de encolamiento (variable)
+**Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable)
 
 TODO
 

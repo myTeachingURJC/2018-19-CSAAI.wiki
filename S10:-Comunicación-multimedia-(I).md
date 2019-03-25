@@ -116,6 +116,7 @@ Sin embargo, NO es el caso de Internet, donde los tiempos de encolamiento son va
 
 Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio son diferentes. Supongamos que es de **1ms** para el paquete 1 y de **2ms** para el 2 (Antes de llegar el 2 al nodo, hay un pico de tráfico en ese nodo, y la cola ha aumentado)
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-05.svg?sanitize=true)
 
 (Playout time)
 

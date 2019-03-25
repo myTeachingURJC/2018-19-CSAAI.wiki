@@ -83,6 +83,14 @@ Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos 
 
 ### Ejemplo 1: Transmisión de un paquete
 
+Tenemos la siguiente red:
+
+(dibujo)
+
+El **emisor** envía **un paquete** al receptor, siguiendo la **ruta** que pasa por los **nodos 1** y **3**. Los tiempo de **encolamiento** en 1 y 3 son de **5ms** (el mismo en ambos). Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**
+
+(Dibujo)
+
 TODO
 
 (rutas diferentes)

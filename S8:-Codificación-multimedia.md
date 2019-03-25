@@ -111,7 +111,7 @@ En esa sesión se muestra una **panorámica general** del mundo multimedia, usan
 
 # El rincón friki
 
-TODO
+* VGA en la FPGA
 
 # Autor
 

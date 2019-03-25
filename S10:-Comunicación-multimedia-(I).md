@@ -105,6 +105,8 @@ La red que tenemos ahora es esta. Sólo hay un nodo intermedio entre el emisor y
 
 El emisor envía **dos paquetes** seguidos y el **tiempo de encolamiento** en el nodo intermedio es de **2ms** para ambos. Hacer el **diagrama de tiempos** y calcular el **retardo**
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-03.svg?sanitize=true)
+
 (Ejemplo 3: Transmisión de 2 pauetes. Diferente tiempo de encolamiento)
 
 (Playout time)

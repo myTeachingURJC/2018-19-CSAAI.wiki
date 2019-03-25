@@ -20,7 +20,11 @@
 
 ## Introducción
 
+La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fondo en las clases presenciales
+
 **Internet** es una red especializada en el **tráfico de datos**. El **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos?
+
+
 
 TODO
 

@@ -1,4 +1,4 @@
-https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/Portada/Portada.png
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/Portada/Portada.png)
 
 # Sesión 9: Codificación Multimedia (II)
 

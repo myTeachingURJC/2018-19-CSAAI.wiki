@@ -134,6 +134,8 @@ En el caso del **ejemplo 2**, el tiempo mínimo de **playout** es el mostrado en
 
 Nada más recibir el **paquete 1** se puede empezar a **reproducir**, dado que el segundo se está recibiendo de forma continua: no hay saltos. Este es el ejemplo de una **red determinista**, donde la calidad se puede garantizar
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-02.svg?sanitize=true)
+
 TODO
 
 

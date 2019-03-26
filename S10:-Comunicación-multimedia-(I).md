@@ -128,6 +128,12 @@ Los dos paquetes salen uno detrás del otro en el receptor, pero debido a los ti
 
 Se define el **tiempo de playout** (Playout time) como el que transcurre desde que se **envía el primer paquete multimedia** hasta que empieza su **reproducción en el destino**. El contenido multimedia tiene la característica de que una vez que se comienza su reproducción, hay que evitar los parones: todo debe fluir. Por ello hay que calcular adecuadamente este tiempo de playout para **garantizar** la máxima calidad
 
+En el caso del **ejemplo 1**, el tiempo mínimo de playout es el mostrado en la siguiente figura:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-01.svg?sanitize=true)
+
+Nada más recibir el **paquete 1** se puede empezar a **reproducir**, dado que el segundo se está recibiendo de forma continua: no hay saltos. Este es el ejemplo de una **red determinista**, donde la calidad se puede garantizar
+
 TODO
 
 

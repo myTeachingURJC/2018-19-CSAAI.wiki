@@ -140,6 +140,13 @@ En una red como internet, los tiempos de encolamiento difieren, como en el ejemp
 
 Si nos fijamos en la línea de reproducción, **no hay saltos**. Hemos conseguido solucionar el problema, introduciendo un buffer para retrasar la reproducción
 
+### Ejercicios
+
+* **Ejercicio 2**: Se tiene una red en la que entre el emisor y el receptor sólo hay un nodo. Se envían dos paquetes. Los paquetes son de 20ms. El tiempo de encolamiento del paquete 1 es de 2ms. El del paquete 2 de 30ms. ¿Cual es el tiempo de playout mínimo?
+
+* **Ejercicio 3**: Mismo escenario anterior. Los paquetes son de 10ms. El tiempo de encolamiento del paquete 1 es de 5ms y el del segundo de 20ms. ¿Cuál es el playout mínimo? Si tienes que programar la aplicación que se encargue de la reproducción, ¿Qué tiempo real de playout usarías?
+
+
 ## Descargas
 
 * [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid

@@ -5,7 +5,8 @@
 * **Tiempo**: 50min + 50min
 * **Fecha**: Martes, 26 de Marzo
 * **Objetivos**: 
-  * TODO
+  * Aprender los principios básicos para poder transmitir información multimedia por Internet
+  * Playout time
 
 ## Contenido
 
@@ -123,7 +124,10 @@ Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio
 
 Los dos paquetes salen uno detrás del otro en el receptor, pero debido a los tiempos de encolamiento variables NO llegan seguidos, sino que hay una interrupción entre medias. La reproducción en destino no puede ser continua. **¿Qué podemos hacer?**
 
-(Playout time)
+## Playout time
+
+TODO
+
 
 ## Descargas
 

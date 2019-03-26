@@ -63,7 +63,9 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 **Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable)
 
-## Modelo Best Effort
+## Internet
+
+### Modelo Best Effort
 
 Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace el mejor esfuerzo posible para entregar los paquetes, pero **NO*** se garantiza la calidad del servicio
 
@@ -71,7 +73,7 @@ Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. No hay mec
 
 Internet se modela como una **red de colas**. Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia
 
-## Modelo de colas
+### Modelo de colas
 
 Internet se modela como una red de colas. Cada nodo intermedio funciona de la siguiente manera: Los paquetes que recibe los va metiendo en una cola. Si la cola está llena, los descarta (pérdidas). El tiempo desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque ir por rutas diferentes
 

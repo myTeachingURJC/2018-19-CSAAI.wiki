@@ -134,10 +134,11 @@ En el caso del **ejemplo 2**, el tiempo mínimo de **playout** es el mostrado en
 
 Nada más recibir el **paquete 1** se puede empezar a **reproducir**, dado que el segundo se está recibiendo de forma continua: no hay saltos. Este es el ejemplo de una **red determinista**, donde la calidad se puede garantizar
 
+En una red como internet, los tiempos de encolamiento difieren, como en el ejemplo 3. En esos casos los paquetes no llegan de forma continua al receptor, por lo que la reproducción NO puede empezar en cuanto se reciba el paquete 1, sino que hay que almacenarno en un buffer hasta que se puede garantizar una reproducción continua. En este ejemplo se empieza a reproducir al comienzo de la recepción del paquete 2 (sería el tiempo de playout mínimo)
+
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-02.svg?sanitize=true)
 
-TODO
-
+Si nos fijamos en la línea de reproducción, **no hay saltos**. Hemos conseguido solucionar el problema, introduciendo un buffer para retrasar la reproducción
 
 ## Descargas
 

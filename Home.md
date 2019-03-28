@@ -59,7 +59,7 @@
 * [Ignacio lópez Peñalver](https://github.com/ignaciolp) ([CV](https://ignaciolp.github.io/2018-19-CSAAI-mi-CV/CV.html)) ([Calculadora](https://ignaciolp.github.io/-2018-19-CSAAI-mi-calc)) (Pong no comenzado. Repo NO configurado como página web)
 * [Irene Rodriguez Lopez](https://github.com/Irenerl10 ) ([CV](https://Irenerl10.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://irenerl10.github.io/2018-19-CSAAI-mi-calc-/mihtml.html))(Pong no comenzado)
 * [Sergio Martín Corchón](https://github.com/sergiomc95) ([CV](https://sergiomc95.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://sergiomc95.github.io/2018-19-CSAAI-mi-calc)) (Pong no comenzado)
-* [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JOrtizN.github.io/2018-19-CSAAI-mi-cal) Repo no configurado como página web) (Pong no comenzado)
+* [Julia Ortiz Naharro](https://github.com/JOrtizN) ([CV](https://JOrtizN.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://JOrtizN.github.io/2018-19-CSAAI-mi-cal) (Pong no comenzado)
 * [Pedro Magaña Torres](https://github.com/Bloodypt) ([CV](https://Bloodypt.github.io/2018-19-CSAAI-mi-CV/)) ([Calculadora](https://Bloodypt.github.io/2018-19-CSAAI-mi-calc) Repo calculadora NO creado)
 * [Ignacio Rueda Rodríguez](https://github.com/Iruedar) (Repo cv no creado) (Repo calculadora NO creado)
 * [Sandra Sánchez de Rojas Palencia](https://github.com/ssanchezpale) (CV-Pendiente) (Repositorio-pendiente)  (Calculadora pendiente)

@@ -219,6 +219,10 @@ Cuando se carga la página no aparece nada, porque no hay ningún vídeo selecci
 ## Actividades no guiadas
 
 * Empieza con la práctica 4
+* Para las fuentes de vídeo puedes usar las que quieras. Aquí hay tres fuentes que se grabaron con estudiantes del curso 2016-2017. Están alojadaas en los servidores de la escuela:
+  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
+  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
+  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
 * Puedes encontrar más información sobre cómo usar el vídeo en javascript en estos enlaces:
   * [CSAAI Teoría. Sesión 6: elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#elemento-v%C3%ADdeo)
   * [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)

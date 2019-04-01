@@ -5,7 +5,7 @@
 * **Tiempo**: 50min + 50min
 * **Fecha**: Martes, 2 de Abril
 * **Objetivos**: 
-  * TODO
+  * Mostrar las opciones que hay para solucionar los problemas de pérdidas de paquetes y congestión para el envío de contenido multimedia
 
 ## Contenido
 

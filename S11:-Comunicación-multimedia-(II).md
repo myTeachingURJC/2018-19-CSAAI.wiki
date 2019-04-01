@@ -38,6 +38,8 @@ Internet es una red que **pierde paquetes** con mucha facilidad, por tres **caus
 
 El resultado en todos los casos es que hay uno o varios paquetes que se **han perdido**. ¿Cómo podemos solucionar este problema?
 
+(Dibujo esquema general)
+
 ### Técnicas de recuperación con retransmisión
 
 La **retransmisión** es el mecanismo usado por **TCP** y por todas las aplicaciones que estén sobre TCP. Al final garantiza que los paquetes llegarán ordenados y sin duplicados. Si no llegan tanto el emisor como el receptor reciben notificaciones

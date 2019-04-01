@@ -85,8 +85,11 @@ Por ejemplo, si dos bits de la misma posición del registro están a 1 y un terc
 
 Una técnica de corrección de errores es la **FEC genérica**, que se basa en esta idea de añadir más redundancia para intentar **recuperar el paquete perdido**. Los paquetes a transmitir se colocan en **grupos de n paquetes**, donde n es un **parámetro**. A partir de estos n paquetes, se calcula un **paquete adicional de redundancia** y se envía en total **n+1 paquetes**: los n paquetes de datos más el paquete de redundancia. Se acuerda entre emisor y receptor una determinada propiedad que se debe cumplir siempre, y que se comprobará en el receptor para **recuperar el paquete perdido**
 
-Veremos un **ejemplo**. Supongamos que los paquetes son de 3 bits (L = 3), Y los agrupamos de 4 en 4 (n = 4). El criterio que se establece es el de colocar todos paquetes en filas consecutivas, y comprobar que en todas las **columnas** hay un número **par de bits**. Con ello se crea un **nuevo paquete de redundancia**, de 3 bits, que se envía junto con el resto
+Veremos un **ejemplo**. Supongamos que los paquetes son de 3 bits (L = 3), Y los agrupamos de 4 en 4 (n = 4). El criterio que se establece es el de colocar todos paquetes en filas consecutivas, y comprobar que en todas las **columnas** hay un número **par de bits**. Con ello se crea un **nuevo paquete de redundancia**, de 3 bits, que se envía junto con el resto. En total **se envían 5 paquetes** al receptor
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-04.svg?sanitize=true)
+
+Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descartado por la red) y sólo han llegado 4 paquetes. El receptor **rehace** los cálculos y aplicando el criterio establecido obtiene un **nuevo paquete**... ¡que mágicamente es el paquete perdido 3! A todos los efectos es como si **el paquete no se hubiera perdido**. A la aplicación le llegan exactamente los mismos paquetes que se habían enviado
 
 (TODO)
 

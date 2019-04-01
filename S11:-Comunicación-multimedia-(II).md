@@ -80,6 +80,12 @@ Una manera de detectarlo y **corregirlo** es usando un sistema de **bits triplic
 
 Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1
 
+##### FEC genérico
+
+Una técnica de corrección de errores es la **FEC genérica**, que se basa en esta idea de añadir más redundancia para intentar **recuperar el paquete perdido**. Los paquetes a transmitir se colocan en **grupos de n paquetes**, donde n es un **parámetro**. A partir de estos n paquetes, se calcula un **paquete adicional de redundancia** y se envía en total **n+1 paquetes**: los n paquetes de datos más el paquete de redundancia. Se acuerda entre emisor y receptor una determinada propiedad que se debe cumplir siempre, y que se comprobará en el receptor para **recuperar el paquete perdido**
+
+
+
 (TODO)
 
 

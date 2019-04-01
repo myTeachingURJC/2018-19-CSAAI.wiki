@@ -56,6 +56,11 @@ Se basan en dos principios: **redundancia** y **percepción subjetiva**
 
 #### Corrección de errores (FEC)
 
+Estas técnicas se basan en introducir **redundancia** en la información enviada, y a partir de ella lograr **recuperar el paquete original** perdido
+
+(Intuición sobre detección de errores: paridad de un dato)  
+(Intución sobre corrección: triplicado de bits)
+
 (TODO)
 
 

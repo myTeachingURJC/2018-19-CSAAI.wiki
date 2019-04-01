@@ -91,6 +91,14 @@ Veremos un **ejemplo**. Supongamos que los paquetes son de 3 bits (L = 3), Y los
 
 Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descartado por la red) y sólo han llegado 4 paquetes. El receptor **rehace** los cálculos y aplicando el criterio establecido obtiene un **nuevo paquete**... ¡que mágicamente es el paquete perdido 3! A todos los efectos es como si **el paquete no se hubiera perdido**. A la aplicación le llegan exactamente los mismos paquetes que se habían enviado
 
+**¿Qué precio se paga por usar FEC?**
+* El caudal aumenta en 1/n
+* Sólo válido si se pierde 1 paquete de cada grupo. Por ello se usa con **valores pequeños de n**. En esos casos se recuperan casi todos los paquetes
+
+###### Ejercicio 1
+
+En el receptor se reciben un grupo de 6 paquetes de 5 bits, P1 = 00100, P2 = 11111, P4 = 10101, P5 = 00000, P6 = 01110, pero el paquete 3 NO llega. Si se está usando una técnicas FEC genérica, determinar cuál era el paquete 3
+
 (TODO)
 
 

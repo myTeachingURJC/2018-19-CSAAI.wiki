@@ -27,7 +27,7 @@
 ### Bloque III: Multimedia
 
 * **Tema 7**. [Codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia) ([Parte II](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II)))
-* **Tema 8**. [Comunicación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) (Parte II)
+* **Tema 8**. [Comunicación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) ([Parte II](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II)))
 * **Tema 9**. Streaming
 
 

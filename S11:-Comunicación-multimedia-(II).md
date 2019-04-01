@@ -20,7 +20,14 @@
 
 ## Introducción
 
-TODO
+Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios problemas que hay que solucionar. Dos ellos son:
+* **Pérdida de paquetes**. ¿Cómo hacemos para recuperar los paquetes perdidos?
+* **Congestión**. Si la red se congestiona y los paquetes tardan cada vez más en llegar, ¿Qué podemos hacer? 
+
+## Técnicas de recuperación
+
+(TODO)
+
 
 ## Descargas
 

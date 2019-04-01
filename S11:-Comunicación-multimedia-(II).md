@@ -51,6 +51,10 @@ Esta técnica tiene el inconveniente de que **no garantiza el tiempo de llegada*
 
 ### Técnicas de recuperación sin retransmisión
 
+Se basan en dos principios: **redundancia** y **percepción subjetiva**
+
+#### Corrección de errores (FEC)
+
 (TODO)
 
 

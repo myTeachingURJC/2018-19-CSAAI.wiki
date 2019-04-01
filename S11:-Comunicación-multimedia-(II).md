@@ -64,13 +64,10 @@ Primero veremos de forma intuitiva cómo funciona la **detección de errores**. 
 
 * **Ejemplo**: Envío de datos de 8 bits, con paridad par.  Los datos son de 8 bits, a los que se añade un bit de **redundancia**: el **bit de paridad**. Este bit se añade para cumplir con el criterio de que el número de 1's sea siempre par
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-02.svg?sanitize=true)
 
+Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cumplir siempre que el **número total** de bits sea **par**. Cuando llega un paquete en el receptor, se comprueba este criterio de paridad par. Si el dato tiene un número impar de bits, se tiene la certeza de que es **incorrecto**, y se descarta
 
-
-
-
-(Intuición sobre detección de errores: paridad de un dato)  
 (Intución sobre corrección: triplicado de bits)
 
 (TODO)

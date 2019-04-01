@@ -18,6 +18,7 @@
       * [Intuición sobre la corrección de errores](#intuici%C3%B3n-sobre-correcci%C3%B3n-de-errores)
       * [FEC genérico](#fec-gen%C3%A9rico)
         * [Ejercicio 1](#ejercicio-1)
+      * [FEC para audio](#fec-para-audio)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

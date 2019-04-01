@@ -121,6 +121,10 @@ Las tramas se dividen en bloques y se construyen paquetes usando una palabra de 
 
 El resultado es que si se reciben al menos el 60% de los paquetes enviados, podremos recuperar todas las tramass I. Con el 80% todas las P y con el 95% todas las B
 
+#### Entrelazado (Audio)
+
+Esta técnica es complementaria al FEC. 
+
 (TODO)
 
 

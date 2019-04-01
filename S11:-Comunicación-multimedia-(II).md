@@ -22,7 +22,7 @@
       * [FEC para vídeo](#fec-para-v%C3%ADdeo)
     * [Entrelazado](#entrelazado-audio)
     * [Reconstrucción](#reconstrucci%C3%B3n)
-* (TODO)
+* [Técnicas de adaptación de la tasa de envío](#t%C3%A9cnicas-de-adaptaci%C3%B3n-de-la-tasa-de-env%C3%ADo)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

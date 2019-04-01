@@ -68,6 +68,8 @@ Primero veremos de forma intuitiva cómo funciona la **detección de errores**. 
 
 Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cumplir siempre que el **número total** de bits sea **par**. Cuando llega un paquete en el receptor, se comprueba este criterio de paridad par. Si el dato tiene un número impar de bits, se tiene la certeza de que es **incorrecto**, y se descarta
 
+##### Intuición sobre corrección de errores
+
 (Intución sobre corrección: triplicado de bits)
 
 (TODO)

@@ -15,6 +15,7 @@
   * [Técnicas de recuperación sin retransmisión](#t%C3%A9cnicas-de-recuperaci%C3%B3n-sin-retransmisi%C3%B3n)
     * [Corrección de errores (FEC)](#correcci%C3%B3n-de-errores-fec)
       * [Intuición sobre la detección de errores](#intuici%C3%B3n-sobre-la-detecci%C3%B3n-de-errores)
+      * [Intuición sobre la corrección de errores](#intuici%C3%B3n-sobre-correcci%C3%B3n-de-errores)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

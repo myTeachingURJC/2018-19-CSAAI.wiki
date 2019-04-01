@@ -111,6 +111,10 @@ Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** 
 
 La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas)
 
+##### FEC para Vídeo
+
+Esta técnica se denomina **PET** (Priority Encoding Transmission). La idea es que según la **importancia** de la trama de vídeo se añade más redundancia
+
 (TODO)
 
 

@@ -19,6 +19,7 @@
       * [FEC genérico](#fec-gen%C3%A9rico)
         * [Ejercicio 1](#ejercicio-1)
       * [FEC para audio](#fec-para-audio)
+      * [FEC para vídeo](#fec-para-v%C3%ADdeo)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

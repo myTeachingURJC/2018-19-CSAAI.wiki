@@ -100,6 +100,8 @@ Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descarta
 
 En el receptor se reciben un grupo de 6 paquetes de 5 bits, P1 = 00100, P2 = 11111, P4 = 10101, P5 = 00000, P6 = 01110, pero el paquete 3 NO llega. Si se está usando una técnicas FEC genérica, determinar cuál era el paquete 3
 
+##### FEC para Audio
+
 (TODO)
 
 

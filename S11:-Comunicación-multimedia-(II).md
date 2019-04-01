@@ -123,7 +123,7 @@ El resultado es que si se reciben al menos el 60% de los paquetes enviados, podr
 
 #### Entrelazado (Audio)
 
-Esta técnica es complementaria al FEC. 
+Esta técnica es **complementaria al FEC**, y se utiliza para **audio**. Partimos de **paquetes de 20ms**. Los dividimos en **secuencias de 5ms**. En vez de enviar los paquetes tal cual, se **entrelazan**, creando **nuevos paquetes** tomando una de las secuencias de cada uno de los paquetes originales. De esta forma, si se pierde uno de estos paquetes, solo se pierden 5ms de cada uno de los 20ms originales. Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calidad del audio percibido** con respecto a tener un hueco de 20ms
 
 (TODO)
 

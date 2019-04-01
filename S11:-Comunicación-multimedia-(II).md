@@ -27,6 +27,17 @@ Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios pr
 
 ## Técnicas de recuperación
 
+Internet es una red que **pierde paquetes** con mucha facilidad, por tres **causas** fundamentalmente:
+
+* **Errores en los bits**. Se detecta mediante el CRC que la trama recibida tiene bits incorrectos. En ese caso se descartan. Es como si **NO** se hubiesen enviado
+* **Cola llena**. Llega un paquete a un servidor y su cola de retransmisión está **llena**. Se descarta el paquete
+* **TTL del paquete IP llega a 0**: El servidor descarta el paquete
+* **Tiempo mayor que el playout**: Si un paquete llega pasado el tiempo de playout, es muy tarde. Se descarta
+
+El resultado en todos los casos es que hay uno o varios paquetes que se **han perdido**. ¿Cómo podemos solucionar este problema?
+
+### Técnicas de recuperación con retransmisión
+
 (TODO)
 
 

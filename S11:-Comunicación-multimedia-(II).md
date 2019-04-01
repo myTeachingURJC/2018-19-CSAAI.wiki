@@ -72,7 +72,13 @@ Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cu
 
 ##### Intuición sobre corrección de errores
 
-(Intución sobre corrección: triplicado de bits)
+Hay un efecto conocido de los [rayos cósmicos](https://es.wikipedia.org/wiki/Radiaci%C3%B3n_c%C3%B3smica) sobre las memorias de silicio: [el cambio de un bit](https://en.wikipedia.org/wiki/Soft_error). Este efecto es muy poco probable en la tierra, pero es mucho mayor en el espacio: los bits de los equipos pueden cambiar de estado sin previo aviso
+
+Una manera de detectarlo y **corregirlo** es usando un sistema de **bits triplicados**: por cada bit se añaden dos más. La redundancia aquí es muy alta. De esta forma, hay unos circuitos que determinan cuál es el valor del bit correcto, comprobando el estado de la mayoría
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-03.svg?sanitize=true)
+
+Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1
 
 (TODO)
 

@@ -29,7 +29,7 @@ TODO
 
 # El rincón friki
 
-* VGA en la FPGA
+TODO
 
 # Autor
 

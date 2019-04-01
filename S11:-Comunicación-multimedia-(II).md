@@ -103,7 +103,7 @@ En el receptor se reciben un grupo de 6 paquetes de 5 bits, P1 = 00100, P2 = 111
 
 ##### FEC para Audio
 
-Un caso particular de FEC, que funciona muy bien para audio (aunque NO para vídeo) consiste en usar como redundancia un segundo flujo de peor calidad. Así, se tiene un flujo principal de mejor calidad, y uno secundario de peor calidad
+Un caso particular de FEC, que funciona muy bien para audio (aunque NO para vídeo) consiste en usar como redundancia **un segundo flujo de peor calidad**. Así, se tiene un flujo **principal** de mejor calidad, y uno **secundario** de peor calidad
 
 Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** a **13Kbps** como secuendario. Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secuendario
 

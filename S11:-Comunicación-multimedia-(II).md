@@ -107,7 +107,7 @@ Un caso particular de FEC, que funciona muy bien para audio (aunque NO para víd
 
 Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** a **13Kbps** como secuendario. Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secuendario
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-05.svg?sanitize=true)
 
 La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas)
 

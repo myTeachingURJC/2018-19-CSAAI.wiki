@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Tecnicas de recuperación](#t%C3%A9cnicas-de-recuperaci%C3%B3n)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

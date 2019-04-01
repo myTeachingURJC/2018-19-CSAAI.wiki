@@ -136,7 +136,9 @@ Esta técnica es **complementaria al FEC**, y se utiliza para **audio**. Partimo
 
 (TODO)
 
-### ss
+## Técnicas de adaptación de la tasa de envío
+
+(TODO)
 
 ## Descargas
 

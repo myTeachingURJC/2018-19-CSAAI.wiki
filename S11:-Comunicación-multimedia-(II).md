@@ -17,6 +17,7 @@
       * [Intuición sobre la detección de errores](#intuici%C3%B3n-sobre-la-detecci%C3%B3n-de-errores)
       * [Intuición sobre la corrección de errores](#intuici%C3%B3n-sobre-correcci%C3%B3n-de-errores)
       * [FEC genérico](#fec-gen%C3%A9rico)
+        * [Ejercicio 1](#ejercicio-1)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

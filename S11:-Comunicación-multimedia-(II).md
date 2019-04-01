@@ -39,6 +39,15 @@ El resultado en todos los casos es que hay uno o varios paquetes que se **han pe
 
 ### Técnicas de recuperación con retransmisión
 
+La **retransmisión** es el mecanismo usado por **TCP** y por todas las aplicaciones que estén sobre TCP. Al final garantiza que los paquetes llegarán ordenados y sin duplicados. Si no llegan tanto el emisor como el receptor reciben notificaciones
+
+Esta técnica tiene el inconveniente de que **no garantiza el tiempo de llegada**: los paquetes pueden llegar pronto o tarde. No hay control sobre el tiempo. Su uso dependen de la aplicación:
+* **Aplicaciones de datos**: Es factible su uso (es para lo que se diseñó). Garantizar que los datos llegan, y que lo hacen de forma ordenada
+* **Aplicaciones de streaming**: Aunque es factible usar TCP, no es aconsejable
+* **Aplicaciones interactivas**: No es factible
+
+### Técnicas de recuperación sin retransmisión
+
 (TODO)
 
 

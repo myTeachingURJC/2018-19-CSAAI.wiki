@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Tecnicas de recuperación](#t%C3%A9cnicas-de-recuperaci%C3%B3n)
   * [Técnicas de recuperación con retransmisión](#t%C3%A9cnicas-de-recuperaci%C3%B3n-con-retransmisi%C3%B3n)
+  * [Técnicas de recuperación sin retransmisión](#t%C3%A9cnicas-de-recuperaci%C3%B3n-sin-retransmisi%C3%B3n)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

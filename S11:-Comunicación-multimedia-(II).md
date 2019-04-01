@@ -58,6 +58,18 @@ Se basan en dos principios: **redundancia** y **percepción subjetiva**
 
 Estas técnicas se basan en introducir **redundancia** en la información enviada, y a partir de ella lograr **recuperar el paquete original** perdido
 
+##### Intuición sobre la detección de errores
+
+Primero veremos de forma intuitiva cómo funciona la **detección de errores**. Tanto el emisor como el receptor deben **acordar** que en todos los mensajes que intercambian se cumple **una propiedad**. Por ejemplo, que todos los datos tengan un **número par de unos** (criterio de paridad par. El 0 es par)
+
+* **Ejemplo**: Envío de datos de 8 bits, con paridad par.  Los datos son de 8 bits, a los que se añade un bit de **redundancia**: el **bit de paridad**. Este bit se añade para cumplir con el criterio de que el número de 1's sea siempre par
+
+(Dibujo)
+
+
+
+
+
 (Intuición sobre detección de errores: paridad de un dato)  
 (Intución sobre corrección: triplicado de bits)
 

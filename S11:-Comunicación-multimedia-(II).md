@@ -133,13 +133,25 @@ Esta técnica es **complementaria al FEC**, y se utiliza para **audio**. Partimo
 * **Ventajas** del entrelazado: No aumenta el caudal utilizado
 * **Inconvenientes**: Retardo adicional. No válido para aplicaciones interactivas. Sí para streaming
 
-#### Reconstrucción
+#### Reconstrucción (Audio)
 
-(TODO)
+El paquete perdido se **reconstruye**. Existen **dos modalidades**:
+
+* **Reconstrucción por repetición**. Simplemente se repite el paquete inmediatamente a continuación del perdido
+* **Reconstrucción por interpolación**: Se interpola la información del paquete anterior y posterior al peridod
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-07.svg)
+
+* Sólo es válido para paquetes de corta duración, entre 5 y 40ms
+* Técnica buena cuando las pérdidas de paquetes están por debajo del 15%
+* Técnica muy buena cuando se combina con el entrelazado
 
 ## Técnicas de adaptación de la tasa de envío
 
-(TODO)
+* Las técnicas de corrección de los errores sólo valen para pérdidas puntuales de paquetes
+* Si las pérdidas son persistentes, por ejemplo por congestión, hay que recurrir a técnicas de reducción de la tasa de envío (pérdida de calidad)
+  * **Codificadores adaptativos**. Coeficientes de Fourier
+  * **Algoritmos de adaptación** de tasa de envío: midel RTT y la probabilida de pérdida y ajustan el caudal
 
 ## Descargas
 

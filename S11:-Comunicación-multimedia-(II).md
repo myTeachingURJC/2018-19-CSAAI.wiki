@@ -115,6 +115,12 @@ La combinación de **alta calidad** con secuencias esporádicas de **baja calida
 
 Esta técnica se denomina **PET** (Priority Encoding Transmission). La idea es que según la **importancia** de la trama de vídeo se añade más redundancia
 
+En MPEG hay tres tipos de tramas: I, P y B. Las I son independientes y son las más importantes. Las P se crean a partir de las tramas I y de las P más cercanas y finalmete las B se interpolan a partir de dos tramas P e I más cercanas
+
+Las tramas se dividen en bloques y se construyen paquetes usando una palabra de cada bloque y añadiendo redundancia. Para tramas I se dividen en bloques de menos palabras por lo que hay más redundancia y están más protegidas
+
+El resultado es que si se reciben al menos el 60% de los paquetes enviados, podremos recuperar todas las tramass I. Con el 80% todas las P y con el 95% todas las B
+
 (TODO)
 
 

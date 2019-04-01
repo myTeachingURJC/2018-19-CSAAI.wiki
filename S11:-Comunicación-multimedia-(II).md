@@ -21,6 +21,7 @@
       * [FEC para audio](#fec-para-audio)
       * [FEC para vídeo](#fec-para-v%C3%ADdeo)
     * [Entrelazado](#entrelazado-audio)
+    * [Reconstrucción](#reconstrucci%C3%B3n)
 * (TODO)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

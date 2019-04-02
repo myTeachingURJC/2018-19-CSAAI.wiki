@@ -47,7 +47,7 @@ Internet es una red que **pierde paquetes** con mucha facilidad, por tres **caus
 
 El resultado en todos los casos es que hay uno o varios paquetes que se **han perdido**. ¿Cómo podemos solucionar este problema?
 
-(Dibujo esquema general)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-01.svg?sanitize=true)
 
 ### Técnicas de recuperación con retransmisión
 

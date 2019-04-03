@@ -95,6 +95,11 @@ Esto es lo que obtenemos en el **navegador**:
 
 ### Accediendo a los píxeles de la imagen
 
+Las **imágenes** está formadas por unos puntitos muy pequeños, llamados [píxeles](https://es.wikipedia.org/wiki/P%C3%ADxel). Cada píxel está formado a su vez por tres **componentes**, una roja, una azul y una verde. La mezcla de esos colores primarios genera el resto de colores
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-02.png)
+
+Cada componente se indica mediante un **byte**, por lo que tiene valores entre **0 y 255**. Además se añade una cuarta componente, el **grado de transparencia**, también de un byte. Por ello, cada **píxel** de la imagen se representa **4 bytes**: 3 para las componentes roja, verde y azul y uno adicional para el grado de transparencia
 
 (TODO)
 

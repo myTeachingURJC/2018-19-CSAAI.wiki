@@ -113,6 +113,10 @@ El objeto creado, **imgData**, es el que contiene el array **data** con la infor
 var data = imgData.data
 ```
 
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-03.png)
+
+
 (TODO)
 
 

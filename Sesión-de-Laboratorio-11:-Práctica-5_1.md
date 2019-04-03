@@ -168,6 +168,12 @@ function main() {
 }
 ```
 
+Al **ejecutarlo** en el navegador obtenemos esta **información** en la consola:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-04.png)
+
+Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: 28400 posiciones
+
 (TODO)
 
 

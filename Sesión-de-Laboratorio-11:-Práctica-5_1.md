@@ -107,6 +107,12 @@ Para acceder a la información de los **píxeles** usamos el método **getImageD
 var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 ```
 
+El objeto creado, **imgData**, es el que contiene el array **data** con la información de todos los píxeles. Para acceder más fácilmente lo situamos en una variable nueva, que llamaremos también **data**:
+
+```js
+var data = imgData.data
+```
+
 (TODO)
 
 

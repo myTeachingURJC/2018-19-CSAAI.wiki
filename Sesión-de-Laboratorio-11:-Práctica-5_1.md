@@ -33,7 +33,33 @@ El objetivo será practicar con la **manipulación de imágenes** en el **canvas
 
 Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos en los siguientes ejemplos a los **pixeles** de la imagen para realizar las manipulaciones
 
-El **código** html es este. La imagen utilizada está disponible aquí: []()
+El **código** html es este. La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Filtro 1</title>
+    <link rel="stylesheet" href="filtro1.css">
+    <script src="filtro1.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Imagen original</p>
+    <img src="logoURJC.png" id="imagesrc">
+    <p>Imagen manipulada</p>
+    <canvas id="display"></canvas>
+  </body>
+</html>
+```
+
+En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más
+
+```css
+body {
+  background-color: grey;
+}
+```
 
 (TODO)
 

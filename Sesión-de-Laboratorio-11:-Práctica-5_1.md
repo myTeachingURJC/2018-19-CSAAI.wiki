@@ -120,7 +120,7 @@ En esta figura se muestran las **posiciones del array** correspondientes a la **
 
 Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** se encuentran los canales rojos (data[i*4)), en las siguientes (data[i*4 + 1]) los verdes, luego los azules (data[i*4 + 2) y finalmete la transparencia (data[i*4 +3)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/src/filtros-03.svg)
 
 
 (TODO)

@@ -89,6 +89,9 @@ function main() {
 }
 ```
 
+Esto es lo que obtenemos en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-01.png)
 
 (TODO)
 

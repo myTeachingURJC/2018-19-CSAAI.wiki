@@ -29,6 +29,14 @@ El objetivo será practicar con la **manipulación de imágenes** en el **canvas
 * **¡Importante!**. Al crear el repo inicialízalo con un **README**
 * Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
+### Copiando una imagen al canvas
+
+Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos en los siguientes ejemplos a los **pixeles** de la imagen para realizar las manipulaciones
+
+El **código** html es este. La imagen utilizada está disponible aquí: []()
+
+(TODO)
+
 
 ## Actividades no guiadas
 

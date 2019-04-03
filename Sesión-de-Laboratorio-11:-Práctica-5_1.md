@@ -112,9 +112,15 @@ El objeto creado, **imgData**, es el que contiene el array **data** con la infor
 ```js
 var data = imgData.data
 ```
+Las primeras cuatro posiciones del array (0,1,2 y 3) se corresponden con el **pixel (0,0)**, situado en la esquina superior izquierda, las siguientes cuatro con el situado a su derecha, en (1,0) y así sucesivamente hasta llegar al último elemento, que es el pixel de la esquina inferior derecha
 
+En esta figura se muestran las **posiciones del array** correspondientes a la **imagen de prueba**, que tiene 400x179 píxeles
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-03.png)
+
+Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** se encuentran los canales rojos (data[i*4)), en las siguientes (data[i*4 + 1]) los verdes, luego los azules (data[i*4 + 2) y finalmete la transparencia (data[i*4 +3)
+
+(Dibujo)
 
 
 (TODO)

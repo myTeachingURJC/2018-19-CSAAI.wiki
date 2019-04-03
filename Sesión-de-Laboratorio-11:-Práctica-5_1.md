@@ -10,7 +10,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 5](#preparar-pr%C3%A1ctica-5)
   * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)
-  * [Accediendo a los píxeles de la image](#accediendo-a-los-p%C3%ADxeles-de-la-imagen))
+  * [Accediendo a los píxeles de la image](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

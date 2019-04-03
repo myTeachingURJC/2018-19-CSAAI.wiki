@@ -10,7 +10,7 @@
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 5](#preparar-pr%C3%A1ctica-5)
   * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)
-  * TODO
+  * [Accediendo a los píxeles de la image](#accediendo-a-los-p%C3%ADxeles-de-la-imagen))
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -94,6 +94,7 @@ Esto es lo que obtenemos en el **navegador**:
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-01.png)
 
 ### Accediendo a los píxeles de la imagen
+
 
 (TODO)
 

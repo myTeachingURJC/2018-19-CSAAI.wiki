@@ -9,6 +9,7 @@
 * [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 5](#preparar-pr%C3%A1ctica-5)
+  * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)

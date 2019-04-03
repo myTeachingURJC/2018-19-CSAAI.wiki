@@ -174,6 +174,8 @@ Al **ejecutarlo** en el navegador obtenemos esta **información** en la consola:
 
 Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: **286400 posiciones**
 
+### Pintando un pixel rojo
+
 (TODO)
 
 (Ejemplo de colocar un pixel rojo: filtro3.js)  

@@ -176,6 +176,15 @@ Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: 
 
 (TODO)
 
+(Ejemplo de colocar un pixel rojo: filtro3.js)  
+
+(Ejemplo de eliminar el canal rojo de la imagen)  
+
+(Cómo funciona el filtro grises: fórmula)  
+
+(ejemplo de un deslizador)  
+
+(Ejemplo de un radio button??)
 
 ## Actividades no guiadas
 

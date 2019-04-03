@@ -19,11 +19,15 @@
 
 El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicarán **dos filtros** y se generará una **segunda imagen** con el resultado.  Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
 
+**¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
+
 ## Actividades guiadas
 
 ### Preparar práctica 5
 
-(TODO)
+* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Filtros**
+* **¡Importante!**. Al crear el repo inicialízalo con un **README**
+* Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
 
 ## Actividades no guiadas

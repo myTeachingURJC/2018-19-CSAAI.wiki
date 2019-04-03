@@ -101,6 +101,12 @@ Las **imágenes** está formadas por unos puntitos muy pequeños, llamados [píx
 
 Cada componente se indica mediante un **byte**, por lo que tiene valores entre **0 y 255**. Además se añade una cuarta componente, el **grado de transparencia**, también de un byte. Por ello, cada **píxel** de la imagen se representa **4 bytes**: 3 para las componentes roja, verde y azul y uno adicional para el grado de transparencia
 
+Para acceder a la información de los **píxeles** usamos el método **getImageData()** del contexto del **canvas**. Se le pasan como parámetros la esquina superior izquierda y la inferior derecha de la región que queremos **leer**. Para leer la **imagen completa** del canvas usaremos esta instrucción
+
+```js
+var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+```
+
 (TODO)
 
 

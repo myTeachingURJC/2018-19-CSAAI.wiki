@@ -325,6 +325,45 @@ Observamos que la **corona** encima de la U se ha transformado en **negro**. El 
 
 ### Manejando un deslizador
 
+Los deslizadores son elementos de entrada que nos permiten introducir muy rápidamente un número dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
+
+Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "range" en el atributo **type**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>DESLIZADOR 1</title>
+    <script src="deslizador-01.js"></script>
+  </head>
+  <body onload="main();">
+    <input type="range" id="deslizador" min="0" max="255" value="0"/>
+    <p id="display">00</p>
+  </body>
+</html>
+```
+
+En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Cada vez que se mueve con el ratón, se activará el **evento input**, que podemos capturar desde nuestros programas javascript:
+
+```js
+function main() {
+  console.log("Deslizador... main")
+
+  deslizador = document.getElementById('deslizador')
+  display = document.getElementById('display')
+
+  deslizador.oninput = () => {
+    display.innerHTML = deslizador.value
+  }
+}
+```
+
+El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que lo movemos, situamos su valor en el párrafo **display** para visualizarlo:
+
+(animación)
+
+
 (TODO)
 
 ### Umbral de color rojo

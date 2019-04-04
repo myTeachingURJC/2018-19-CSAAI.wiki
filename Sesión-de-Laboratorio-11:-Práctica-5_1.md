@@ -253,14 +253,13 @@ function main() {
 ```
 Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es un pixel muy pequeño, hay que fijarse bien para verlo:
 
-(Screenshot)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-05.png)
 
+**¡Nuestra primera manipulación de imagen!**
+
+### Eliminar el canal rojo de toda la imagen
 
 (TODO)
-
-(Ejemplo de colocar un pixel rojo: filtro3.js)  
-
-(Ejemplo de eliminar el canal rojo de la imagen)  
 
 (Cómo funciona el filtro grises: fórmula)  
 

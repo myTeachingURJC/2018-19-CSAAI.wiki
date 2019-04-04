@@ -364,8 +364,6 @@ El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que 
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-07.gif)
 
-(TODO)
-
 ### Umbral de color rojo
 
 (TODO)

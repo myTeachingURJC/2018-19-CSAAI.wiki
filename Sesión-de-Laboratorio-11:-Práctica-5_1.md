@@ -339,7 +339,7 @@ Observamos que la **corona** encima de la U se ha transformado en **negro**. El 
 ## Actividades no guiadas
 
 * Empieza con la práctica 5
-* (TODO)
+* Esta práctica es muy sencilla. La puedes acabar hoy mismo y así ¡disfrutar de la semana santa! :-)
 
 # Autor
 

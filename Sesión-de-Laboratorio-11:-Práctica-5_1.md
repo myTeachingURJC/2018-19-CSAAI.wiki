@@ -266,11 +266,66 @@ Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es u
 
 ### Eliminar el canal rojo de toda la imagen
 
-(TODO)
+Haremos nuestro **primer filtro**. Uno que **elimine toda la componente roja** de la imagen original. Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo
+
+```js
+for (var i = 0; i < data.length; i+=4) {
+    data[i] = 0; //-- Canal rojo a 0
+  }
+```
+ 
+El **código** completo es este:
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Obtener la imagen del canvas en pixeles
+  var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+  //-- Obtener el array con todos los píxeles
+  var data = imgData.data
+
+  //-- Eliminar el canal Rojo:recorrer el array de datos
+  //-- eliminado el canal rojo y dejando el resto igual que
+  //-- estaba
+  for (var i = 0; i < data.length; i+=4) {
+    data[i] = 0; //-- Canal rojo a 0
+  }
+
+  //-- Poner la imagen modificada en el canvas
+  ctx.putImageData(imgData, 0, 0);
+}
+```
+Al ejecutarlo en el **navegador** obtenemos esto:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-06.png)
+
+Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
+
+### Manejando un deslizador
+
 
 (Cómo funciona el filtro grises: fórmula)  
-
-(ejemplo de un deslizador)  
 
 (Ejemplo de un radio button??)
 

@@ -1,25 +1,13 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 25-Abril-2019
 * **Objetivos de la sesión**: 
-  * TODO
-
-## Contenido 
-
-* [Actividades guiadas](#actividades-guiadas)
-  * TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-* [Autores](#autores)
-* [Licencia](#licencia)
-* [Enlaces](#enlaces)
-
-## Actividades guiadas
-
-(TODO)
-
+  * Terminar la práctica 5
 
 ## Actividades no guiadas
 
-* (TODO)
+* ¡Termina la práctica 5! ¡Esta es la última sesión del laboratorio!
+* Espero que hayas aprendido mucho y que hayas disfrutado al máximo de la asignatura. ¡Que el javascript te acompañe! :-)
+* ¡Mucha suete en el examen!
 
 # Autor
 

@@ -471,14 +471,17 @@ function main() {
 
 En esta **animación** lo vemos en acción:
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-08.gif)
 
-
-(TODO)
 
 ### Filtro de grises
 
-(Cómo funciona el filtro grises: fórmula)  
+Un filtro para eliminar los colores y quedarse sólo con el **nivel de grises** se hace de una forma parecida. Hay que obtener los **niveles de color** y calcular el **brillo** usando esta **ecuación**:
 
+```
+brillo = (3 * r + 4 * g + b)/8
+```
+Luego hay que asignar este valor a los tres canales (para que todos tengan el mismo)
 
 ## Actividades no guiadas
 

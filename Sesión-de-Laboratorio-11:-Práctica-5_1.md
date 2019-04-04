@@ -361,8 +361,7 @@ function main() {
 
 El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que lo movemos, situamos su valor en el párrafo **display** para visualizarlo:
 
-(animación)
-
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-07.gif)
 
 (TODO)
 

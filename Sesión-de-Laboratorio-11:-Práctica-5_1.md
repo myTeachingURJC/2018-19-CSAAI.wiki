@@ -195,6 +195,12 @@ data[i*4 + 1] = 0; //-- Canal verde
 data[i*4 + 2] = 0; //-- Canal azul
 ```
 
+Por último **actualizamos la imagen del canvas** con los nuevos datos. Esto lo hacemos ejecutando el método **putImageData()**
+
+```js
+ctx.putImageData(imgData, 0, 0);
+```
+
 El **código** completo es el siguiente:
 
 ```js

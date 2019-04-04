@@ -325,10 +325,16 @@ Observamos que la **corona** encima de la U se ha transformado en **negro**. El 
 
 ### Manejando un deslizador
 
+(TODO)
+
+### Umbral de color rojo
+
+(TODO)
+
+### Filtro de grises
 
 (Cómo funciona el filtro grises: fórmula)  
 
-(Ejemplo de un radio button??)
 
 ## Actividades no guiadas
 

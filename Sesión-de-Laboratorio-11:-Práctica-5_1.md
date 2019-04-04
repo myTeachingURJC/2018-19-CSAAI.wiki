@@ -2,7 +2,9 @@
 * **Fecha**: Jueves, 11-Abril-2019
 * **Objetivos de la sesión**: 
   * Presentar la práctica 5
-  * TODO
+  * Aprender a acceder a los píxeles de las imágenes
+  * Hacer nuestro primer filtro
+  * Aprender a usar los deslizadores para introducir umbrales
 
 ## Contenido 
 

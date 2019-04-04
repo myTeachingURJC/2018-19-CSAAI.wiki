@@ -14,6 +14,7 @@
   * [Pintando un pixel rojo](#pintando-un-pixel-rojo)
   * [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
   * [Manejando un deslizador](#manejando-un-deslizador)
+  * [Umbral de color rojo](#umbral-de-color-rojo)
   * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)

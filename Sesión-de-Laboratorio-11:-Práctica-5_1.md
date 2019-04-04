@@ -15,7 +15,7 @@
   * [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
   * [Manejando un deslizador](#manejando-un-deslizador)
   * [Umbral de color rojo](#umbral-de-color-rojo)
-  * TODO
+  * [Filtro de grises](#filtro-de-grises)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)

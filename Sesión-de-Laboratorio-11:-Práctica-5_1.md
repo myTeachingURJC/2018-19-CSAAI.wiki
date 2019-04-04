@@ -366,6 +366,113 @@ El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que 
 
 ### Umbral de color rojo
 
+Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido 
+
+Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Filtro 5</title>
+    <link rel="stylesheet" href="filtro5.css">
+    <script src="filtro5.js"></script>
+  </head>
+  <body onload="main();">
+    <canvas id="display"></canvas>
+    <img src="FPGA.jpg" id="imagesrc">
+    <p>Establece el umbral de rojo:</p>
+    <input type="range" id="deslizador" min="0" max="255" value="255"/>
+    <p id="range_value">00</p>
+  </body>
+</html>
+```
+
+En el **fichero de estilo** indicamos que la imagen identificada como **imagesrc** no esté visible:
+
+```css
+#imagesrc {
+  display:none;
+}
+```
+
+El **filtrado** se realiza con este **bucle**:
+
+```js
+  //-- Filtrar la imagen según el nuevo umbral
+    for (var i = 0; i < data.length; i+=4) {
+      if (data[i] > umbral)
+        data[i] = umbral;
+    }
+```
+
+El **código completo** en javascript es el siguiente:
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Acceso al deslizador
+  deslizador = document.getElementById('deslizador')
+
+  //-- Valor del deslizador
+  range_value = document.getElementById('range_value')
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Funcion de retrollamada del deslizador
+  deslizador.oninput = () => {
+    //-- Mostrar el nuevo valor del deslizador
+    range_value.innerHTML = deslizador.value
+
+    //-- Situar la imagen original en el canvas
+    //-- No se han hecho manipulaciones todavia
+    ctx.drawImage(img, 0,0);
+
+    //-- Obtener la imagen del canvas en pixeles
+    var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+    //-- Obtener el array con todos los píxeles
+    var data = imgData.data
+
+    //-- Obtener el umbral de rojo del desliador
+    umbral = deslizador.value
+
+    //-- Filtrar la imagen según el nuevo umbral
+    for (var i = 0; i < data.length; i+=4) {
+      if (data[i] > umbral)
+        data[i] = umbral;
+    }
+
+    //-- Poner la imagen modificada en el canvas
+    ctx.putImageData(imgData, 0, 0);
+  }
+
+}
+```
+
+En esta **animación** lo vemos en acción:
+
+
+
 (TODO)
 
 ### Filtro de grises

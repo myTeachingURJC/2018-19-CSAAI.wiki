@@ -48,4 +48,10 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
   * https://bitmovin.com/status-mpeg-dash-today-youtube-netflix-use-html5-beyond/
   * https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP
 
+## RTP
+* https://es.wikipedia.org/wiki/Protocolo_de_transporte_en_tiempo_real
+* 
 
+## General
+
+* Contenido multimedia: Media(plano usuario) + señalización (control)

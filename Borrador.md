@@ -40,6 +40,14 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Manipulating_video_u
 ## WebRTC
 
 https://www.safaribooksonline.com/library/view/real-time-communication-with/9781449371869/ch01.html
+https://en.wikipedia.org/wiki/WebRTC
+
+API para permitir que navegadores y aplicaciones puedan intercambiar información multimedia en tiempo real. El objetivo es que se puedan establecer enlaces peer-to-peer desde los navegadores, sin usar plugins: Chats, vídeoconferencias, etc.
+
+
+
+
+
 
 # Arquitecturas de red para multimedia
 

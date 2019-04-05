@@ -66,6 +66,8 @@ https://developer.mozilla.org/es/docs/Web/API/WebRTC_API
   * https://bitmovin.com/status-mpeg-dash-today-youtube-netflix-use-html5-beyond/
   * https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP
 
+https://www.youtube.com/watch?v=2Z2PDsqgJP8
+
 ## RTP
 * https://es.wikipedia.org/wiki/Protocolo_de_transporte_en_tiempo_real
 * 

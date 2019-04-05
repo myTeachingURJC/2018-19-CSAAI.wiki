@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Arquitectura cliente-servidor](#arquitectura-cliente-servidor)
 * [WebRTC](#webrtc)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

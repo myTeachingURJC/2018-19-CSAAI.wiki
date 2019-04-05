@@ -59,6 +59,7 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
 
 ## Mpeg-dash
 
-* DASH: Dynamic Adaptive Streaming over HTTP.  Objetivo: simplificar y unificar
+* DASH: Dynamic Adaptive Streaming over HTTP.  Objetivo: simplificar y unificar. Al ser http, puerto 80, puede llegar a todos los sitios
+
 
 

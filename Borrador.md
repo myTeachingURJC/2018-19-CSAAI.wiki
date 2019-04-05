@@ -67,6 +67,8 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
   * MPD (Media presentation description): índice de contenidos disponibles, sus URLs
   * Segmentos: Los bitstreams multimedia
 
+Vídeo UPV: https://www.youtube.com/watch?v=d3vN7zkNGBY
+
 
 
 

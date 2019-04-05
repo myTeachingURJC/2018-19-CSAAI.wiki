@@ -41,3 +41,5 @@ https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Manipulating_video_u
 
 https://www.safaribooksonline.com/library/view/real-time-communication-with/9781449371869/ch01.html
 
+# Arquitecturas de red para multimedia
+

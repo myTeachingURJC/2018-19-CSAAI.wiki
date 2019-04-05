@@ -44,8 +44,6 @@
 
 La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fondo en las **clases presenciales**
 
-TODO
-
 ## Captura de audio
 
 Partimos del **esquema general** que vimos en la clase pasada. Esta es la película

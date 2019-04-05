@@ -35,6 +35,11 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 ### Aplicación de chat interactivo
 
+* Es una de las prácticas que se hacen en la asignatura de cuarto curso: [LTAW](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/L9:-Pr%C3%A1ctica-4_1)
+* Los clientes no son independientes: El servidor los relaciona
+* Aplicaciones en clientes: un javascript corriendo en el navegador
+* Comunicación por WebSockets
+* Arquitectura de protocolos: IP/TCP/HTTP (la misma que antes)
 
 (TODO)
 

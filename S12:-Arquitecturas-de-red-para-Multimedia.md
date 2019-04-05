@@ -30,7 +30,9 @@
 
 (TODO)
 
-## Descargas
+## Bibliografía y enlaces
+
+* Real-Time Communication with WebRTC,  by Simon Pietro Romano, Salvatore Loreto
 
 TODO
 

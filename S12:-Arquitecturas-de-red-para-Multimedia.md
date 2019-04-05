@@ -41,6 +41,9 @@ La información que está disponible en esta wiki es una **guía para el profeso
 * Aplicaciones en clientes: un javascript corriendo en el navegador
 * Comunicación por WebSockets
 * Arquitectura de protocolos: IP/TCP/HTTP (la misma que antes)
+* En las aplicaciones multimedia interactivas nos interesaría tener comunicación directa entre dos clientes, sin pasar por el servidor
+
+## Arquitectura de igual a igual (peer-to-peer) 
 
 (TODO)
 

@@ -27,6 +27,12 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 ## Arquitectura Cliente-servidor
 
+* Ya la conocemos muy bien
+* Cliente envía solicitudes y obtiene respuestas
+* Web: Clientes independientes. No hay comunicación entre ellos
+* ¿Cómo haríamos una aplicación de un chat interactivo entre varios clientes?
+
+
 (TODO)
 
 ## WebRTC

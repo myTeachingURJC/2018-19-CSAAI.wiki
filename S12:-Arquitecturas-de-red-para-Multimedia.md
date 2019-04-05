@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S12-Arquitectura-multimedia/Portada/Portada.png)
 
 # Sesión 12: Comunicación multimedia (II)
 

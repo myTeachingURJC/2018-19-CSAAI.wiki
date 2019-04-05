@@ -22,6 +22,10 @@
 
 (TODO)
 
+## Arquitectura Cliente-servidor
+
+(TODO)
+
 ## WebRTC
 
 (TODO)

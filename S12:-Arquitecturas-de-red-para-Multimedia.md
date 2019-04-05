@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Arquitectura cliente-servidor](#arquitectura-cliente-servidor)
+  * [Aplicación de un chat interactivo](#aplicaci%C3%B3n-de-chat-interactivo)
 * [WebRTC](#webrtc)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)

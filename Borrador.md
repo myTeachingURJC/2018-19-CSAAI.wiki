@@ -44,6 +44,8 @@ https://en.wikipedia.org/wiki/WebRTC
 
 API para permitir que navegadores y aplicaciones puedan intercambiar información multimedia en tiempo real. El objetivo es que se puedan establecer enlaces peer-to-peer desde los navegadores, sin usar plugins: Chats, vídeoconferencias, etc.
 
+Proyecto open-source
+
 
 
 

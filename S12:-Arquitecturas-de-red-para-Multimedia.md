@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [webRTC](#webrtc)
+* [WebRTC](#webrtc)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

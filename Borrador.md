@@ -45,5 +45,7 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
 
 * WebRTC (RTP). Interactivas
 * MPEG-DASH (HTTP). Streaming
+  * https://bitmovin.com/status-mpeg-dash-today-youtube-netflix-use-html5-beyond/
+  * https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP
 
 

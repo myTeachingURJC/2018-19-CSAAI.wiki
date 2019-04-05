@@ -46,6 +46,14 @@ API para permitir que navegadores y aplicaciones puedan intercambiar informació
 
 Proyecto open-source
 
+### API javascript
+
+Ofrece los siguientes servicios:
+* Acceso a dispositivos multimedia de la máquina (cámaras, micrófonos...)
+* Conexion Peer-peer para multimedia
+* Conexion de datos (peeer-peer) para intercambio de datos entre las dos partes. Se basa en websockets
+* Obtener estadístincas de las sesiones 
+
 
 
 

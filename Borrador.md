@@ -55,3 +55,10 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
 ## General
 
 * Contenido multimedia: Media(plano usuario) + señalización (control)
+
+
+## Mpeg-dash
+
+* DASH: Dynamic Adaptive Streaming over HTTP.  Objetivo: simplificar y unificar
+
+

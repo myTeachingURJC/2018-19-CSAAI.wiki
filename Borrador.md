@@ -54,7 +54,7 @@ Ofrece los siguientes servicios:
 * Conexion de datos (peeer-peer) para intercambio de datos entre las dos partes. Se basa en websockets
 * Obtener estadístincas de las sesiones 
 
-
+https://developer.mozilla.org/es/docs/Web/API/WebRTC_API
 
 
 

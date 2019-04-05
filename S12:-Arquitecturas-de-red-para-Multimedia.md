@@ -30,7 +30,10 @@ La información que está disponible en esta wiki es una **guía para el profeso
 * Ya la conocemos muy bien
 * Cliente envía solicitudes y obtiene respuestas
 * Web: Clientes independientes. No hay comunicación entre ellos
+* Arquitectura de protocolos: IP/TCP/HTTP
 * ¿Cómo haríamos una aplicación de un chat interactivo entre varios clientes?
+
+### Aplicación de chat interactivo
 
 
 (TODO)

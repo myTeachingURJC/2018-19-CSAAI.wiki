@@ -59,8 +59,15 @@ https://www.safaribooksonline.com/library/view/real-time-communication-with/9781
 
 ## Mpeg-dash
 
+* De: https://www.encoding.com/mpeg-dash/
 * DASH: Dynamic Adaptive Streaming over HTTP.  Objetivo: simplificar y unificar. Al ser http, puerto 80, puede llegar a todos los sitios
 * Es un estándar abierto
+* Arquitectura: Servidor multimedia. Al que se conectan clientes DASH
+* En el servidor hay dos tipos de contenido:
+  * MPD (Media presentation description): índice de contenidos disponibles, sus URLs
+  * Segmentos: Los bitstreams multimedia
+
+
 
 
 

@@ -46,7 +46,7 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 ## Arquitectura de igual a igual (peer-to-peer) 
 
-* Las dos aplicaciones intercambian información directamente (sin un servidor mediador)
+* Las dos aplicaciones intercambian información **directamente** (sin un servidor mediador)
 * ...
 
 (TODO)

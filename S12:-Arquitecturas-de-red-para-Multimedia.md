@@ -47,9 +47,20 @@ La información que está disponible en esta wiki es una **guía para el profeso
 ## Arquitectura de igual a igual (peer-to-peer) 
 
 * Las dos aplicaciones intercambian información **directamente** (sin un servidor mediador)
-* ...
+* Una arquitectura posible es IP/TCP. Sobre esa pila se implementa nuestra aplicación. Esto es válido para aplicaciones no interactivas
+* Para aplicaciones interactivas necesitamos IP/UDP y sobre ellas [RTP](https://en.wikipedia.org/wiki/Real-time_Transport_Protocol): Protocolo de transporte en tiempo real
 
-(TODO)
+## RTP
+
+* Capa de transporte en tiempo real, para multimedia
+* diseñado para poder ir sobre TCP, pero se usa sobre UDP
+* En realidad son dos protocolos que funcionan en paralelo:
+  * El propio RTP: para la información multimdia (es el "Gordo")
+  * El protocolo [RTCP](https://en.wikipedia.org/wiki/RTP_Control_Protocol): RTP Control Protocol. Lleva la señalización y la medida de la calidad del servicio, para implementar aplicaciones adaptativas
+* Información que lleva RTP:
+  * Marca de tiempo (para sincronización)
+  * Número de secuencia (para reordenar y colocar los paquetes)
+  * Formato de la información multimedia  
 
 ## WebRTC
 

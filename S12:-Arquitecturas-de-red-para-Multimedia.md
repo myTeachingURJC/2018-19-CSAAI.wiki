@@ -15,6 +15,7 @@
 * [Arquitectura de igual a igual: peer-to-peer](#arquitectura-de-igual-a-igual-peer-to-peer)
 * [RTP](#rtp)
 * [WebRTC](#webrtc)
+  * [Señalización](#se%C3%B1alizaci%C3%B3n)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)

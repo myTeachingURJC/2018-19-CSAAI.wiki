@@ -84,9 +84,6 @@ La información que está disponible en esta wiki es una **guía para el profeso
 * El servidor le da los datos a A
 * Se establece una conexión DIRECTA entre los dos clientes
 
-
-(TODO)
-
 ## MPEG-DASH
 
 (TODO)

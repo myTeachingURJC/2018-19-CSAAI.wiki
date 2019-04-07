@@ -65,6 +65,10 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 ## WebRTC
 
+* Queremos comunicar dos aplicaciones usando una arquitectura igual a igual, para intercambiar información multimedia 
+* Típicamente los fabricantes han hechos sus propias aplicaciones: Ej. skype
+* ¿No sería genial poder conectarse directamente usando dos navegadores? --> Para eso nació WebRTC: conjunto de APIs javascript para que dos navegadores se puedan conectar directamente e intercambiar información multimedia
+
 (TODO)
 
 ## MPEG-DASH

@@ -59,6 +59,7 @@ La información que está disponible en esta wiki es una **guía para el profeso
 ## Bibliografía y enlaces
 
 * Real-Time Communication with WebRTC,  by Simon Pietro Romano, Salvatore Loreto
+* [How does the webRTC works?](https://www.youtube.com/watch?v=2Z2PDsqgJP8). Vídeo en youtube (Inglés) de la Fullstack academy of code
 
 TODO
 

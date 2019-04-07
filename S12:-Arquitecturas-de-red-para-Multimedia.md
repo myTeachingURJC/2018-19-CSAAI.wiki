@@ -70,6 +70,20 @@ La información que está disponible en esta wiki es una **guía para el profeso
 * ¿No sería genial poder conectarse directamente usando dos navegadores? --> Para eso nació WebRTC: conjunto de **APIs javascript** para que dos navegadores se puedan conectar directamente e intercambiar información multimedia en **tiempo real**, sin necesidad de usar plugins
 * Proyecto Opensource
 
+### Señalización
+
+* ¿Cómo informa el cliente A al B que quiere establecer una comunicación con él?
+* Esto es la señalización. Para la señalización SÍ necesitamos un servidor intermedio
+* Un servidor intermedio se usa como mediador: es el que provee el servicio de contacto
+* Los clientes están conectados a este servidor (Ej. WhatsApp)
+* El cliente A le dice al servidor que quiere establecer una conexión con el cliente B y le pasa sus datos
+* El servidor le informa al cliente B que A quiere conectar con él
+* B acepta
+* B envía sus datos al servidor
+* El servidor le da los datos a A
+* Se establece una conexión DIRECTA entre los dos clientes
+
+
 (TODO)
 
 ## MPEG-DASH

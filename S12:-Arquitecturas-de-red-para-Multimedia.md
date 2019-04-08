@@ -86,6 +86,11 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 ## MPEG-DASH
 
+* Aplicaciones de streaming: MPEG-DASH. Ej. Youtube, Netflix
+* DASH: Dynamic Adaptive Streaming over HTTP
+* Es un estándar abierto
+* Arquitectura: Cliente-servidor. TCP/HTTP
+
 (TODO)
 
 ## Bibliografía y enlaces

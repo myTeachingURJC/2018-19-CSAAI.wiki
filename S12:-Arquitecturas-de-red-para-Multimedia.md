@@ -31,8 +31,6 @@
 
 La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fondo en las **clases presenciales**
 
-(TODO)
-
 ## Arquitectura Cliente-servidor
 
 * Ya la conocemos muy bien

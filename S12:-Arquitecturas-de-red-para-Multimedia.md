@@ -87,9 +87,12 @@ La información que está disponible en esta wiki es una **guía para el profeso
 ## MPEG-DASH
 
 * Aplicaciones de streaming: MPEG-DASH. Ej. Youtube, Netflix
-* DASH: Dynamic Adaptive Streaming over HTTP
+* DASH: Dynamic Adaptive Streaming over HTTP. Streaming adaptativo basado en HTTP
 * Es un estándar abierto
 * Arquitectura: Cliente-servidor. TCP/HTTP
+* Objetivo: Simplificar y unificar
+* Puerto 80: llega a todos sitios
+
 
 (TODO)
 
@@ -97,6 +100,7 @@ La información que está disponible en esta wiki es una **guía para el profeso
 
 * Real-Time Communication with WebRTC,  by Simon Pietro Romano, Salvatore Loreto
 * [How does the webRTC works?](https://www.youtube.com/watch?v=2Z2PDsqgJP8). Vídeo en youtube (Inglés) de la Fullstack academy of code
+* [MPEG-DASH](https://www.youtube.com/watch?v=d3vN7zkNGBY). UPV
 
 TODO
 

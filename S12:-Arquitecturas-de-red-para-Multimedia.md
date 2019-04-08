@@ -5,7 +5,10 @@
 * **Tiempo**: 50min + 50min
 * **Fecha**: Martes, 9 de Abril
 * **Objetivos**: 
-  * TODO
+  * Mostrar las posibilidades a nivel de Arquitectura para las aplicaciones multimedias
+  * Mostrar el funcionamiento de dos protocolos concretos:
+    * WebRTC: Aplicaciones interactivas
+    * MPEG-DASH: Streaming adaptativo
 
 ## Contenido
 

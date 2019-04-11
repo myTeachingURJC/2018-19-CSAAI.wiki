@@ -43,7 +43,7 @@ Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen origin
 
 La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
-* **NOTA DE ÚLTIMA HORA**: Dado que ayer fue un día muy épico en el que se presentó la primera imagen real de un agujero negro, vamos a improvisar los ejemplos y vamos a esar esta nueva image: [black-hole.jpg](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
+* **NOTA DE ÚLTIMA HORA**: Dado que ayer fue un día **muy épico** en el que se presentó la primera imagen real de un **agujero negro**, vamos a improvisar los ejemplos y usaremos esta nueva image: [black-hole.jpg](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg) (Aunque en esta documentación siga apareciendo la imagen anterior)
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
 

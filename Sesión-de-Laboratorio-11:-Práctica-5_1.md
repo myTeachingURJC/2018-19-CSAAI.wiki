@@ -41,11 +41,13 @@ El objetivo será practicar con la **manipulación de imágenes** en el **canvas
 
 Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos en los siguientes ejemplos a los **pixeles** de la imagen para realizar las manipulaciones
 
-El **código** html es este. La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
 * **NOTA DE ÚLTIMA HORA**: Dado que ayer fue un día muy épico en el que se presentó la primera imagen real de un agujero negro, vamos a improvisar los ejemplos y vamos a esar esta nueva image: [black-hole.jpg](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
+
+El **código** html es este:
 
 ```html
 <!DOCTYPE html>

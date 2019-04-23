@@ -17,7 +17,7 @@
 [S10: Comunicac. Multimedia (I)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))  
 [S11: Comunicac. Multimedia (II)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II))  
 [S12: Arquitecturas de red para Multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S12:-Arquitecturas-de-red-para-Multimedia)  
-S13: Ejercicios  
+[S13: Ejercicios](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S13:-Ejercicios)  
 
 ## Práctica 1: CV
 

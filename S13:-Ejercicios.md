@@ -10,6 +10,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Examen teoría convocatoria de Mayo 2019](#examen-teor%C3%ADa-convocatoria-mayo-2019)
+  * [Soluciones](#soluciones)
 * [Autor](#autor)
 * [Créditos](#creditos)
 * [Licencia](#licencia)

@@ -26,7 +26,7 @@ En esta sesión haremos el **examen de teoría** de la convocatorio del **18 de 
 
 Si te estás preparando el examen por tu cuenta, te recomiendo que hagas el examen **sin ver las soluciones**. Las preguntas que no sepas déjalas en blanco y al terminar el examen **busca la respuesta en los apuntes de teoría**. Como último paso, contrasta tus respuestas con las soluciones proporcionadas. Recuerda también que hay múltiples maneras de resolver algunas cuestiones
 
-En las preguntas que hay código javascript, html, css, etc, si no estás seguro de las repuestas, **¡pruébalas en el ordenador!**. Con el mismo código, plantéate preguntas nuevas: ¿Que pasaría si....?. Úsalo para fijar conceptos y aprender bien los fundamentos
+En las preguntas que hay código javascript, html, css, etc, si no estás seguro de las repuestas, **¡pruébalas en el ordenador!**. Con el mismo código, plantéate preguntas nuevas: ¿Que pasaría si....?. Úsalo para fijar conceptos y **aprender bien los fundamentos**
 
 * [2018-05-18-Ordinario-CSAAI-Teoria.pdf](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S13-examenes/2018-05-18-ordinario/Teoria/2018-05-18-Ordinario-CSAAI-Teoria.pdf)
 

@@ -18,11 +18,19 @@
 
 ## Introducción
 
-TODO
+En esta asignatura se evalúan por separados las dos partes: **teoría** y **práctica**. El examen de teoría consiste en una serie de **preguntas cortas** que se deben responder en 1h de tiempo
+
+En esta sesión haremos el **examen de teoría** de la convocatorio del **18 de Mayo del 2019** y repasaremos los conceptos relacionados
 
 # Examen teoría convocatoria Mayo-2019
 
+Si te estás preparando el examen por tu cuenta, te recomiendo que hagas el examen **sin ver las soluciones**. Las preguntas que no sepas déjalas en blanco y al terminar el examen **busca la respuesta en los apuntes de teoría**. Como último paso, contrasta tus respuestas con las soluciones proporcionadas. Recuerda también que hay múltiples maneras de resolver algunas cuestiones
+
 * [2018-05-18-Ordinario-CSAAI-Teoria.pdf](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S13-examenes/2018-05-18-ordinario/Teoria/2018-05-18-Ordinario-CSAAI-Teoria.pdf)
+
+## Soluciones
+
+* [2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S13-examenes/2018-05-18-ordinario/Teoria/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf)
 
 # Autor
 

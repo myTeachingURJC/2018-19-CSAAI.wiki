@@ -45,6 +45,10 @@ S13: Repaso y preparación examen (23-Abril)
 [L11: Práctica 5-1](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-11:-Pr%C3%A1ctica-5_1)    
 [L12: Práctica 5-2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-12:-Pr%C3%A1ctica-5_2)  
 
+## Ejercicios
+
+L13: Problemas de examen
+
 ## Tutorias
 
 L13: 30-Abril  

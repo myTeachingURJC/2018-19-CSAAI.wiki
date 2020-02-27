@@ -44,7 +44,7 @@
 * Problemas de Flash: Privativo (no es un estándar abierto). Soporte pocas plataformas
 * **2010**: Apple veta flash
 * **2014**: Llega HTML5 con Vídeo y Audio
-* **2015**: Firefox deja de soportar Flash
+* **2015**: Youtube deja de usar Flash
 * **2018**: Flash ya es el pasado. ¡No usar!
 
 ## Elemento canvas: Dibujando gráficos 2D
